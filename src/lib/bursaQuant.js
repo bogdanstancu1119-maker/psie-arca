@@ -1,0 +1,1 @@
+function updateBursaQuantState(newState) { const oldState = JSON.parse(localStorage.getItem('bursa_quant_state') || '{}'); if (Math.abs(newState.J_total - (oldState.J_total || 0)) > 0.5) { localStorage.setItem('bursa_quant_state', JSON.stringify(newState)); return true; } return false; }
