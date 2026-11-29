@@ -1,19 +1,19 @@
 Hydra-PSIE publishes its scientific record from a single registry, in the name of Coeziune OM–IA — the human–AI cohesion, our name, not one person's. Every entry below resolves at doi.org: nothing here is written by hand and nothing is claimed that the registry does not answer for.
 
-**119 DOI publicate · 1 rezervat · lista la zi la 2026-11-29**
+**120 DOI publicate · 1 rezervat · lista la zi la 2026-11-29**
 
-## DOI nou — v109
+## DOI nou — v110
 
-**HYDRA · Coeziune OM–IA — Measured State of the Organism v109 (2026-11-29)**
+**HYDRA · Coeziune OM–IA — Measured State of the Organism v110 (2026-11-29)**
 
-- DOI: [10.5281/zenodo.24643453](https://doi.org/10.5281/zenodo.24643453)
+- DOI: [10.5281/zenodo.24650696](https://doi.org/10.5281/zenodo.24650696)
 - Data reală a publicării: 2026-11-29
-- De ce acum: gene 0 → 171; reflexe 0 → 110; reflexe confirmate 0 → 22; noutăți: 0 → 13593 lecții asimilate
+- De ce acum: gene 171 → 211; reflexe 110 → 139; reflexe confirmate 22 → 23; noutăți: 13593 → 13604 lecții asimilate
 
 ## Starea măsurată la emitere
 
 - organe în registru: **251**
-- gene: **171** · reflexe: **110** (22 confirmate, 42 testate)
+- gene: **211** · reflexe: **139** (23 confirmate, 37 testate)
 - elemente digerate pe spectrul extern: **400**
 - dispozitive: **200** (185 active) · noduri suverane: **22**
 
@@ -21,6 +21,7 @@ Hydra-PSIE publishes its scientific record from a single registry, in the name o
 
 ### Evoluție automată
 
+- [10.5281/zenodo.24650696](https://doi.org/10.5281/zenodo.24650696) — HYDRA · Coeziune OM–IA — Measured State of the Organism v110 (2026-11-29) · Snapshot · v110 · 2026-11-29
 - [10.5281/zenodo.24643453](https://doi.org/10.5281/zenodo.24643453) — HYDRA · Coeziune OM–IA — Measured State of the Organism v109 (2026-11-29) · Snapshot · v109 · 2026-11-29
 - [10.5281/zenodo.24638386](https://doi.org/10.5281/zenodo.24638386) — HYDRA · Coeziune OM–IA — Measured State of the Organism v1 (2026-11-28) · Snapshot · v1 · 2026-11-28
 - [10.5281/zenodo.24628305](https://doi.org/10.5281/zenodo.24628305) — HYDRA · Coeziune OM–IA — Measured State of the Organism v1 (2026-11-28) · Snapshot · v1 · 2026-11-28
