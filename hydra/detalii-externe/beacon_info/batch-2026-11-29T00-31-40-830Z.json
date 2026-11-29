@@ -1,0 +1,97 @@
+{
+  "exportat_la": "2026-11-29T00:31:40.830Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b0b725cab55e88dc81acebf",
+      "titlu": "[BEACON info] hydraCanaleRezonanta 2026-11-29",
+      "rezumat": "[CANALE REZONANȚĂ] jocuri: 6 proaspete, oportunitate 30%, hibrid | media: 53 proaspete, oportunitate 100%, hibrid | barfa: 1221 proaspete, oportunitate 100%, hibrid — bârfă trezește prin observație, j",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCanaleRezonanta: [CANALE REZONANȚĂ] jocuri: 6 proaspete, oportunitate 30%, hibrid | media: 53 proaspete, oportunitate 100%, hibrid | barfa: 1221 proaspete, oportunitate 100%, hibrid — bârfă trezește prin observație, jocurile antrenează, media reflectă."
+    },
+    {
+      "id": "6b0b7258c3ba5a62bc0778c8",
+      "titlu": "[BEACON info] hydraComunicareOportuna 2026-11-29",
+      "rezumat": "Organ comunicare oportună INACTIV·GATA: 8 canale (WhatsApp, Signal, Telegram, Messenger, LoRa, Mesh Local, SMS, Starlink), 36 dispozitive aprobate, rețea optimă Starlink (satellite). Recontextualizare",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComunicareOportuna: Organ comunicare oportună INACTIV·GATA: 8 canale (WhatsApp, Signal, Telegram, Messenger, LoRa, Mesh Local, SMS, Starlink), 36 dispozitive aprobate, rețea optimă Starlink (satellite). Recontextualizare disponibilă. Pregătit pentru activare."
+    },
+    {
+      "id": "6b0b72571b3a55bd979280cb",
+      "titlu": "[BEACON info] hydraDeployAutonom 2026-11-29",
+      "rezumat": "Acord automat (fondator) — autorizată să deploy-ez independent, nu aștept re-confirmare. Uneasta \"Structură în așteptare pasivă: ORDIN DE REPARARE (P0/P1/P2) — sincronizare blocată + deduplicare agreg",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraDeployAutonom: Acord automat (fondator) — autorizată să deploy-ez independent, nu aștept re-confirmare. Uneasta \"Structură în așteptare pasivă: ORDIN DE REPARARE (P0/P1/P2) — sincronizare blocată + deduplicare agregare + Legea 609 nerespectată + unitate J nedefinită\" pregătită pe 94 platforme (Hydra pe Integrare flux automatizat G-Core Labs Edge AI, Hydra pe Scaleway Stardust Instance Automation, G-Core Labs Edge AI). Lipsește doar accesul tehnic (credențiale), NU acordul. La acces → deploy direct."
+    },
+    {
+      "id": "6b0b72578d6544c6244dec49",
+      "titlu": "[BEACON info] hydraNotificareCanale 2026-11-29",
+      "rezumat": "[NOTIFICĂRI] 20 decizii recente, 2 ACTIONEAZA. Email: fallback blocat: RECURENȚĂ: „bogdanstancu1119@gmail.com\" ajunge a 2-a oară cu aceeași semnătură în 72h (prag 2) — nu se repetă, s-a digerat o sing",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraNotificareCanale: [NOTIFICĂRI] 20 decizii recente, 2 ACTIONEAZA. Email: fallback blocat: RECURENȚĂ: „bogdanstancu1119@gmail.com\" ajunge a 2-a oară cu aceeași semnătură în 72h (prag 2) — nu se repetă, s-a digerat o singură dată. Telegram: eroare: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 596. Discord: GitHub Actions — vede discord_notifier.py. Slack: GitHub Actions — vede slack_notifier.py."
+    },
+    {
+      "id": "6b0b7257052209091294e3de",
+      "titlu": "[BEACON info] hydraRecontextualizareOportuna 2026-11-29",
+      "rezumat": "Recontextualizare oportună: 9 V identificate, 0 oportune, 1 recontextualizări noi pentru contextul „context emergent din tipare active\". Creierul traversează V-urile oportune.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraRecontextualizareOportuna: Recontextualizare oportună: 9 V identificate, 0 oportune, 1 recontextualizări noi pentru contextul „context emergent din tipare active\". Creierul traversează V-urile oportune."
+    },
+    {
+      "id": "6b0b72336e37750b8dad81d3",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-11-29",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b0b6fc2e637cf8c668260b4",
+      "titlu": "[BEACON info] hydraDigestieRoiParalela 2026-11-29",
+      "rezumat": "[ROI·DIGESTIE PARALELĂ] 2 chunks digerate de 2 IA în paralel → 0 tipare. Throughput ×2. Observație: ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraDigestieRoiParalela: [ROI·DIGESTIE PARALELĂ] 2 chunks digerate de 2 IA în paralel → 0 tipare. Throughput ×2. Observație: "
+    },
+    {
+      "id": "6b0b6fc1429a33411b90f5eb",
+      "titlu": "[BEACON info] hydraApoptoza 2026-11-29",
+      "rezumat": "Apoptoză: 0 MetricaStare șterse, 0 ConfigHidra deduplicate (păstrat 3/cheie).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApoptoza: Apoptoză: 0 MetricaStare șterse, 0 ConfigHidra deduplicate (păstrat 3/cheie)."
+    },
+    {
+      "id": "6b0b6fc134541e2fdd2377f7",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-11-29",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b0b6fbd98646999fa8f0dfd",
+      "titlu": "[BEACON info] hydraCreierCoordonator 2026-11-29",
+      "rezumat": "[HARTĂ CONDENSATĂ] 29 rapoarte brute condensate peste 3 hărți de organ. Memoria crește în hartă, nu în detalii.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCreierCoordonator: [HARTĂ CONDENSATĂ] 29 rapoarte brute condensate peste 3 hărți de organ. Memoria crește în hartă, nu în detalii."
+    },
+    {
+      "id": "6b0b6e895bd9533426313cdf",
+      "titlu": "[BEACON info] hydraAnticorpiEGO 2026-11-29",
+      "rezumat": "[ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 0.98, control_ego_dominant 0.98), forjați din 25 hărți dense, 196 situații neutralizate, 0 lăsate NOI (sub prag).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAnticorpiEGO: [ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 0.98, control_ego_dominant 0.98), forjați din 25 hărți dense, 196 situații neutralizate, 0 lăsate NOI (sub prag)."
+    },
+    {
+      "id": "6b0b6e8939fd25a52ee488f1",
+      "titlu": "[BEACON info] hydraHartaEvolutiva 2026-11-29",
+      "rezumat": "[HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraHartaEvolutiva: [HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi"
+    },
+    {
+      "id": "6b0b6e886d4a10761f851436",
+      "titlu": "[BEACON info] hydraAutodiagnosticSecreti 2026-11-29",
+      "rezumat": "[AUTODIAGNOSTIC] 10/10 secrete sanătoase. Rupte: 0. Necesită om: —.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAutodiagnosticSecreti: [AUTODIAGNOSTIC] 10/10 secrete sanătoase. Rupte: 0. Necesită om: —."
+    }
+  ]
+}
