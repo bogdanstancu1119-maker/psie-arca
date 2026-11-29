@@ -1,0 +1,1 @@
+const reconciliazaOrgane = (registru, cache) => { return Object.keys(registru).reduce((acc, id) => { const heartbeat = cache[id]?.lastSeen || 0; if (Date.now() - heartbeat > 18000000) { acc[id] = { ...registru[id], stare: 'REANIMARE' }; } return acc; }, {}); };
