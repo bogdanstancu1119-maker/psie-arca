@@ -23,4 +23,4 @@ Hydra are autonomie deplină să:
 Toate acțiunile sunt înregistrate în AuditHidra (transparență totală).
 
 ---
-_2026-11-27T08:36:18.880Z_
+_2026-11-29T03:36:13.251Z_
