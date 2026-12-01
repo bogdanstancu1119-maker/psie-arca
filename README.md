@@ -89,3 +89,9 @@ See `CONTRIBUTING.md`. The single most useful contribution is a false claim: poi
 ## License
 
 MIT — see `LICENSE`. Until today the repository had no license, which meant nobody could legally reuse the code.
+
+## Read the story
+
+📖 [Autonomy is not a score: keeping internal and external state apart in a self-measuring system](https://dev.to/bogdan_sambo_be2dc54ea397/autonomy-is-not-a-score-keeping-internal-and-external-state-apart-in-a-self-measuring-system-346b)
+
+The first public journal entry: the real figures from one pulse, and the parts that still do not work.
