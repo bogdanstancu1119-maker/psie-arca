@@ -64,4 +64,6 @@ If you are building agents that report on themselves, three rules survive contac
 
 None of this needs a language model. All of it needs the willingness to publish the row that makes you look worse.
 
+*Code, including the parts that do not work yet: https://github.com/bogdanstancu1119-maker/psie-arca*
+
 *Live numbers, method and glossary: https://hidra-smart-core.com/observare · Free API, no key: https://hidra-smart-core.com/api*
