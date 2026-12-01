@@ -18,11 +18,11 @@ Both are the same bug: **one number, no provenance.**
 The composite is declared, not discovered:
 
 ```
-composite = 0.6 × internal + at most 0.3 × everything external + 0.1 unattributed
-declared scale = 0.9
+composite = 2/3 × internal + at most 1/3 × everything external
+2/3 + 1/3 = 1 — nothing unattributed
 ```
 
-The 0.1 is not a rounding artifact. It stays unassigned so that the scale never looks full, and so nobody can read a 0.9 as a perfect score. Everything external — however many parts it has — is summed and capped at 0.3, because an API being up is not the same kind of fact as an organ producing evidence.
+Two thirds and one third close exactly at 1: the scale is the whole, not a rounded-down version of it. The external third is summed and capped, however many parts it has, because an API being up is not the same kind of fact as an organ producing evidence.
 
 **Missing is a value.** No metric defaults to zero. Each is either measured (with definition, formula, source, timestamp and pulse ID) or reported as *unmeasured* with the reason: stale source, empty registry, open circuit, missing instrument. Zero is a measurement; "we do not know" is not zero.
 
@@ -30,13 +30,13 @@ The 0.1 is not a rounding artifact. It stays unassigned so that the scale never 
 
 ## Real numbers, from one pulse
 
-At pulse `puls_20261201171324_itpy05` (2026-12-01, 17:13 UTC):
+At pulse `puls_20261201171845_mhecpx` (2026-12-01, 17:18 UTC):
 
 | Measurement | Value |
 | --- | --- |
-| Internal | 0.6944 (weight 0.6) |
-| External | 0.5236 (capped weight 0.3) |
-| Composite | 0.5737 on a declared 0.9 scale — 0.6374 over what could be measured |
+| Internal | 0.6944 (weight 2/3) |
+| External | 0.5236 (capped weight 1/3) |
+| Composite | 0.6375 on a scale of 1 (2/3 + 1/3) |
 | SDI | 0.11, inside its band |
 | Organs counted / with human-triggered evidence today | 127 / 12 |
 
