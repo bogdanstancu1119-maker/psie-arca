@@ -15,7 +15,7 @@
 
 ## Why it is different (checkable, not a slogan)
 
-**Two registries, never mixed.** Internal state (organs, laws, reflexes, genes, chains, language) and external state (public surfaces, third-party APIs, the Tor gate, outside perspectives) are measured apart. The composite score is `0.6 × internal + at most 0.3 × everything external`, with `0.1` deliberately unattributed. An external outage cannot raise or lower internal cohesion — and an internal repair is never counted as external proof.
+**Two registries, never mixed.** Internal state (organs, laws, reflexes, genes, chains, language) and external state (public surfaces, third-party APIs, the Tor gate, outside perspectives) are measured apart. The composite score is `2/3 × internal + at most 1/3 × everything external` — and 2/3 + 1/3 = 1, so nothing is left over. An external outage cannot raise or lower internal cohesion — and an internal repair is never counted as external proof.
 
 **Missing is a value.** No metric defaults to zero. It is reported as *unmeasured*, with the exact reason: stale source, empty registry, open circuit, missing instrument. Every number on the site carries definition, formula, source, timestamp and the pulse ID it came from.
 
@@ -60,13 +60,13 @@ The full contract — request fields, limits, every stable error code, what happ
 
 ## What is measured right now
 
-At pulse `puls_20261201171324_itpy05` (2026-12-01, 17:13 UTC) — read the live ones at /observare:
+At pulse `puls_20261201171845_mhecpx` (2026-12-01, 17:18 UTC) — read the live ones at /observare:
 
 | Measurement | Value | Note |
 | --- | --- | --- |
-| Internal (organs, laws, reflexes, genes, chains, language) | 0.6944 | weight 0.6 |
-| External (human-triggered organs, public surfaces, Tor gate, outside perspectives) | 0.5236 | weight capped at 0.3 |
-| Composite | 0.5737 | declared scale 0.9; 0.6374 over what could be measured |
+| Internal (organs, laws, reflexes, genes, chains, language) | 0.6944 | weight 2/3 |
+| External (human-triggered organs, public surfaces, Tor gate, outside perspectives) | 0.5236 | weight capped at 1/3 |
+| Composite | 0.6375 | declared scale 1 (2/3 + 1/3), nothing unattributed |
 | SDI — decoupling from substrate | 0.11 | declared band 0.0000001 – 0.3 |
 | Organs counted / with evidence today | 127 / 12 | the 115 without human-triggered evidence are reported as unused, not as dead |
 
