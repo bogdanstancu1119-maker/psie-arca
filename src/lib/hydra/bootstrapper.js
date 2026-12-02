@@ -1,0 +1,1 @@
+const trezireOrganeCritice = async (registru) => { const critice = registru.filter(o => o.incapacitant); for (const organ of critice) { await organ.boot({ force: true, context: 'auto-reparare' }); await new Promise(r => setTimeout(r, 100)); } return { status: 'activat', count: critice.length }; };
