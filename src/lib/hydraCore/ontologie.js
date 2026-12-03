@@ -1,0 +1,1 @@
+const SincronizareOntologica = { normalizare: (organe) => organe.map(o => ({ ...o, status: o.minute !== null ? 'activ' : 'decuplat', ultima_bataie: o.minute || 0 })), fortaRecuplare: (nume) => { console.log(`Incep forta de recuplare pentru: ${nume}`); localStorage.setItem(`organ_${nume}_status`, 'activ'); } }; export default SincronizareOntologica;
