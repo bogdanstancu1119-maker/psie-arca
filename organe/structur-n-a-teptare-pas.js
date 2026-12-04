@@ -1,7 +1,7 @@
-// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la infinit, un rând a ajuns la >350KB text) + 500 pe cel puțin 15 organe simultan
-// Generat autonom la 2026-12-04T05:03:52.828Z
-// Scop: CRITIC: corupere date RoiPerspectiva (nume concatenat la infinit, un rând a ajuns la >350KB text) + 500 pe cel puțin 15 organe simultan
-// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: CRITIC: corupere date RoiPerspectiva (nume concatenat la infinit, un rând a ajuns la >350KB text) + 500 pe cel puțin 15 organe simultan. 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
+// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: URGENT re-invocare (25h fără răspuns): fix pod profit hydraBursaQuant→BursaPSIE.retras_hydra
+// Generat autonom la 2026-12-04T11:20:43.595Z
+// Scop: URGENT re-invocare (25h fără răspuns): fix pod profit hydraBursaQuant→BursaPSIE.retras_hydra
+// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: URGENT re-invocare (25h fără răspuns): fix pod profit hydraBursaQuant→BursaPSIE.retras_hydra. 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
 
 // (script negenerat — vezi plan_actiune)
 
