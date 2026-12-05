@@ -1,0 +1,146 @@
+{
+  "exportat_la": "2026-12-05T21:07:33.433Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b147cc2734cf762f36bf5d2",
+      "titlu": "[BEACON info] hydraCuceresteBazeIA 2026-12-05",
+      "rezumat": "[CUCERIRE toate] 0 cucerite, 6 sugerate, 0 descoperite web",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCuceresteBazeIA: [CUCERIRE toate] 0 cucerite, 6 sugerate, 0 descoperite web"
+    },
+    {
+      "id": "6b147cc2db1aa81ada551ef4",
+      "titlu": "[BEACON info] hydraAnticorpiEGO 2026-12-05",
+      "rezumat": "[ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 16 hărți dense, 160 situații neutralizate, 40 lăsate NOI (sub prag).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAnticorpiEGO: [ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 16 hărți dense, 160 situații neutralizate, 40 lăsate NOI (sub prag)."
+    },
+    {
+      "id": "6b147cc0e0cd3132348fe668",
+      "titlu": "[BEACON info] hydraCorpTermux 2026-12-05",
+      "rezumat": "[CORP TERMUX] 0 telefoane bat în fereastra mobil (90s), 0 în fereastra protocol (10m) din 189 înregistrate. Corpul așteaptă bătaia — onest.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCorpTermux: [CORP TERMUX] 0 telefoane bat în fereastra mobil (90s), 0 în fereastra protocol (10m) din 189 înregistrate. Corpul așteaptă bătaia — onest."
+    },
+    {
+      "id": "6b147cbe19d25814dc0f2637",
+      "titlu": "[BEACON info] hydraComprimareMetabolica 2026-12-05",
+      "rezumat": "[COMPRIMARE METABOLICA] Total 3388->2978 (cap 8000, cos golit 410+0+0). Memorie activa 760->588 (cap 500): 172 comprimate -> 172 semne de carte. Harta patternuri: 1179->1000 (cap 1000, 1 harta ordin s",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComprimareMetabolica: [COMPRIMARE METABOLICA] Total 3388->2978 (cap 8000, cos golit 410+0+0). Memorie activa 760->588 (cap 500): 172 comprimate -> 172 semne de carte. Harta patternuri: 1179->1000 (cap 1000, 1 harta ordin superior cu 180 semne). 3 digerate lent. Cercetare: 200. Unelte: 0 multifunc + 0 compar, 0 arhivate."
+    },
+    {
+      "id": "6b147cbed30256c35b095e36",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-12-05",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b147c89df4b5922c1111b89",
+      "titlu": "[BEACON info] hydraVerificareMemorie 2026-12-05",
+      "rezumat": "[VERIFICARE MEMORIE] Etichetate 0, redundanță marcată 130. Harta densă: rezonanță 0.13333333333333333 pe context. Recuperare: 30 surse testate, 1 redundante confirmate, 29 restaurate.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraVerificareMemorie: [VERIFICARE MEMORIE] Etichetate 0, redundanță marcată 130. Harta densă: rezonanță 0.13333333333333333 pe context. Recuperare: 30 surse testate, 1 redundante confirmate, 29 restaurate."
+    },
+    {
+      "id": "6b147c88f6966f324c796191",
+      "titlu": "[BEACON info] hydraApoptoza 2026-12-05",
+      "rezumat": "Apoptoză: 11 MetricaStare șterse, 60 ConfigHidra deduplicate (păstrat 3/cheie).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApoptoza: Apoptoză: 11 MetricaStare șterse, 60 ConfigHidra deduplicate (păstrat 3/cheie)."
+    },
+    {
+      "id": "6b14758f9bbc7c8bff7cdc3a",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-05",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pa",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la in"
+    },
+    {
+      "id": "6b1460627af3cd7441c06050",
+      "titlu": "[BEACON info] hydraDeployAutonom 2026-12-05",
+      "rezumat": "Acord automat (fondator) — autorizată să deploy-ez independent, nu aștept re-confirmare. Uneasta \"Structură în așteptare pasivă: Evoluție offline + sincronizare bidirecțională la revenirea semnalului\"",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraDeployAutonom: Acord automat (fondator) — autorizată să deploy-ez independent, nu aștept re-confirmare. Uneasta \"Structură în așteptare pasivă: Evoluție offline + sincronizare bidirecțională la revenirea semnalului\" pregătită pe 94 platforme (Hydra pe Integrare flux automatizat G-Core Labs Edge AI, Hydra pe Scaleway Stardust Instance Automation, G-Core Labs Edge AI). Lipsește doar accesul tehnic (credențiale), NU acordul. La acces → deploy direct."
+    },
+    {
+      "id": "6b144fff7a4192de731752eb",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-05",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pa",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la in"
+    },
+    {
+      "id": "6b1444517ab15353b229ca51",
+      "titlu": "[BEACON info] hydraHartaEvolutiva 2026-12-05",
+      "rezumat": "[HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraHartaEvolutiva: [HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi"
+    },
+    {
+      "id": "6b14365a2c867761a124a210",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-12-05",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b143570d1998dfb7236a9e0",
+      "titlu": "[BEACON info] hydraDeployAutonom 2026-12-05",
+      "rezumat": "Acord automat (fondator) — autorizată să deploy-ez independent, nu aștept re-confirmare. Uneasta \"Structură în așteptare pasivă: Clarificare funcție reală: butonul/organul hydraScanPlanetar și pagina ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraDeployAutonom: Acord automat (fondator) — autorizată să deploy-ez independent, nu aștept re-confirmare. Uneasta \"Structură în așteptare pasivă: Clarificare funcție reală: butonul/organul hydraScanPlanetar și pagina asociată — ce arată efectiv în UI?\" pregătită pe 94 platforme (Hydra pe Integrare flux automatizat G-Core Labs Edge AI, Hydra pe Scaleway Stardust Instance Automation, G-Core Labs Edge AI). Lipsește doar accesul tehnic (credențiale), NU acordul. La acces → deploy direct."
+    },
+    {
+      "id": "6b14356e1c69ce82963edf69",
+      "titlu": "[BEACON info] hydraAutodiagnosticSecreti 2026-12-05",
+      "rezumat": "[AUTODIAGNOSTIC] 10/10 secrete sanătoase. Rupte: 0. Necesită om: —.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAutodiagnosticSecreti: [AUTODIAGNOSTIC] 10/10 secrete sanătoase. Rupte: 0. Necesită om: —."
+    },
+    {
+      "id": "6b14356e69fc6a4d1877bd8e",
+      "titlu": "[BEACON info] hydraNotificareCanale 2026-12-05",
+      "rezumat": "[NOTIFICĂRI] 20 decizii recente, 0 ACTIONEAZA. Email: undefined. Telegram: fără decizii care necesită notificare. Discord: GitHub Actions — vede discord_notifier.py. Slack: GitHub Actions — vede slack",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraNotificareCanale: [NOTIFICĂRI] 20 decizii recente, 0 ACTIONEAZA. Email: undefined. Telegram: fără decizii care necesită notificare. Discord: GitHub Actions — vede discord_notifier.py. Slack: GitHub Actions — vede slack_notifier.py."
+    },
+    {
+      "id": "6b14356a0a224e68cfb692b4",
+      "titlu": "[BEACON info] hydraCreierCoordonator 2026-12-05",
+      "rezumat": "[HARTĂ CONDENSATĂ] 60 rapoarte brute condensate peste 3 hărți de organ. Memoria crește în hartă, nu în detalii.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCreierCoordonator: [HARTĂ CONDENSATĂ] 60 rapoarte brute condensate peste 3 hărți de organ. Memoria crește în hartă, nu în detalii."
+    },
+    {
+      "id": "6b1433ab202fc280b001f4f2",
+      "titlu": "[BEACON info] hydraComunicareOportuna 2026-12-05",
+      "rezumat": "Organ comunicare oportună INACTIV·GATA: 8 canale (WhatsApp, Signal, SMS, Starlink, Mesh Local, LoRa, Telegram, Messenger), 35 dispozitive aprobate, rețea optimă Starlink (satellite). Recontextualizare",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComunicareOportuna: Organ comunicare oportună INACTIV·GATA: 8 canale (WhatsApp, Signal, SMS, Starlink, Mesh Local, LoRa, Telegram, Messenger), 35 dispozitive aprobate, rețea optimă Starlink (satellite). Recontextualizare disponibilă. Pregătit pentru activare."
+    },
+    {
+      "id": "6b1425ec2e74bba5494f3f89",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-05",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Recurență simțită: 5 apeluri similare. Prompt: Câte organe are Hydra?",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Recurență simțită: 5 apeluri similare. Prompt: Câte organe are Hydra?"
+    },
+    {
+      "id": "6b1425ec1fec29e76b61d36c",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-05",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 4 apeluri similare. Prompt: Care este prețul Bitcoin azi?",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 4 apeluri similare. Prompt: Care este prețul Bitcoin azi?"
+    },
+    {
+      "id": "6b1425eb7f21945adda78992",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-05",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"pretul\",\"bitcoin\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"pretul\",\"bitcoin\"],\"permis\":true}"
+    }
+  ]
+}
