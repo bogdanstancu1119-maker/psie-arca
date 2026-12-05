@@ -1,1 +1,1 @@
-const pulseAwakening = (registry) => { registry.filter(o => o.decuplat && o.critic).forEach(o => { console.log(`Invocare de urgență pentru: ${o.nume}`); o.initialize(); o.setStare('ACTIV'); }); };
+const syncState = (state) => { const heartbeat = { ...state, last_synced: new Date().toISOString(), integrity: 'verified' }; localStorage.setItem('PSI_GLOBAL_SYNC', JSON.stringify(heartbeat)); return heartbeat; }; window.dispatchEvent(new CustomEvent('PSI_SYNC_EVENT', { detail: syncState(currentConfig) }));
