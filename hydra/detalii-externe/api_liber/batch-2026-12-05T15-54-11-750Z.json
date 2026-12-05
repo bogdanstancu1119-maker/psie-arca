@@ -1,0 +1,146 @@
+{
+  "exportat_la": "2026-12-05T15:54:11.750Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b14253123656be934b2d78c",
+      "titlu": "[API LIBER] Câte legi are Hydra?",
+      "rezumat": "Apel extern prin poarta liberă: „Câte legi are Hydra?\" → răspuns servit (80 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Câte legi are Hydra?\",\"raspuns\":\"Legi în registru: 110, din care active 96. Sursă: entitatea Lege, numărată acum.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:52:33.151Z\"}"
+    },
+    {
+      "id": "6b14251e63324ac4e6c36c12",
+      "titlu": "[API LIBER] Ce este inteligența artificială și la ce folosește?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce este inteligența artificială și la ce folosește?\" → răspuns servit (1213 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce este inteligența artificială și la ce folosește?\",\"raspuns\":\"Inteligența artificială reprezintă capacitatea unui sistem informatic de a imita funcții cognitive umane, precum învățarea, raționamentul, planificarea și rezolvarea de probleme. Spre deosebire de programele clasice care urmează instrucțiuni fixe, sistemele de inteligență artificială analizează volume mari de date pentru a identifica modele, învață din experiență și își pot adapta comportamentul pentru a atinge obiective specifice, conform informațiilor furnizate de Parlamentul European și Consiliul Uniunii Europene.\\n\\nAceastă tehnologie este utilizată astăzi în numeroase domenii pentru a automatiza sarcini și a crește eficiența. În viața de zi cu zi, o întâlnești în asistenții virtuali de pe telefoanele inteligente, în motoarele de căutare care învață din interacțiunile utilizatorilor, în sistemele de recomandări personalizate de pe platformele de cumpărături online și în aplicațiile de traducere automată.\\n\\nLa nivel industrial și social, inteligența artificială ajută la optimizarea logisticii și a consumului de energie în orașele inteligente, sprijină medicii în analiza imaginilor medicale pentru diagnosticare și contribuie la siguranța rutieră prin sisteme care detectează pericolele în trafic.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:52:14.070Z\"}"
+    },
+    {
+      "id": "6b142519b6af9b0792865050",
+      "titlu": "[API LIBER] Ce este SDI?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce este SDI?\" → răspuns servit (347 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce este SDI?\",\"raspuns\":\"SDI: Indicele decuplării de substrat: 1 − informația reciprocă dintre strat și substrat / entropia substratului. Aproape de 0 = strat cuplat cu substratul; aproape de 1 = decuplare, adică risc ontologic.\\n\\nFormula: SDI = 1 − MI(strat, substrat) / H(substrat)\\n\\nUnde se vede: MetricaStare.sdi_curent · metodologiePSIE.ts · pagina publică /indicatori.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"auto\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:52:09.326Z\"}"
+    },
+    {
+      "id": "6b1424f2c4d8083d9d1e2fbc",
+      "titlu": "[API LIBER] Care este prețul Bitcoin azi?",
+      "rezumat": "Apel extern prin poarta liberă: „Care este prețul Bitcoin azi?\" → răspuns servit (623 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Care este prețul Bitcoin azi?\",\"raspuns\":\"Astăzi, 5 decembrie 2026, prețul Bitcoin înregistrează o volatilitate ridicată, cu variații între platformele de tranzacționare. Conform datelor recente, prețul este cotat în jurul valorii de 42.873 dolari pe CoinMarketCap și aproximativ 42.328 dolari pe Coinbase.\\n\\nAceste cifre reflectă o tendință de scădere semnificativă în ultimele 24 de ore, piața fiind marcată de o corecție accentuată față de nivelurile înregistrate în zilele anterioare. Informațiile se bazează pe datele furnizate în timp real de platformele CoinMarketCap și Coinbase, care monitorizează activitatea globală de tranzacționare a activelor digitale.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:51:29.885Z\"}"
+    },
+    {
+      "id": "6b1424ee4ea044985327fb4f",
+      "titlu": "[API LIBER] Ce este inteligența artificială și la ce folosește?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce este inteligența artificială și la ce folosește?\" → răspuns servit (318 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce este inteligența artificială și la ce folosește?\",\"raspuns\":\"lanț logic: Verigile prin care o acțiune produce un efect: ieșire declarată, chemare definită, execuție, efect recitit din registru, consumator real. Un lanț e intact doar când efectul e recitit, nu când funcția a răspuns.\\n\\nUnde se vede: LantLogic · hydraReflexLantLogic · definitieLant.ts · pagina publică /platforma.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:51:26.803Z\"}"
+    },
+    {
+      "id": "6b1424d8d9ef14fa85cde5be",
+      "titlu": "[API LIBER] Care este prețul Bitcoin azi?",
+      "rezumat": "Apel extern prin poarta liberă: „Care este prețul Bitcoin azi?\" → răspuns servit (242 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Care este prețul Bitcoin azi?\",\"raspuns\":\"Întrebarea cere un fapt actual din afara organismului (preț, dată, știre, rezultat). În modul offline răspund doar din învățarea acumulată, iar aceasta nu conține faptul cerut — nu îl inventez. Cere {\\\"mod\\\":\\\"online\\\"} ca să îl caut pe internet.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:51:04.328Z\"}"
+    },
+    {
+      "id": "6b1424d5ae5e540ec586865f",
+      "titlu": "[API LIBER] Câte organe are Hydra?",
+      "rezumat": "Apel extern prin poarta liberă: „Câte organe are Hydra?\" → răspuns servit (385 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Câte organe are Hydra?\",\"raspuns\":\"Organele interne din registrul propriu: 251, pe 17 grupuri (creier 36, nervos 30, perceptie 29, roi 26, evolutie 25, comunicare 24, suveranitate 15, senzor_extern 14, finante 13, memorie 12, imunitar 10, corp 7, guvernare 5, coeziune 2, ciclu 1, reflexe 1, imunitate 1); în plus 4 senzori externi, care hrănesc percepția dar nu sunt organe vitale. Sursă: registruOrgane.ts, citit acum.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:51:01.541Z\"}"
+    },
+    {
+      "id": "6b1424d599c2115a7c4e17ef",
+      "titlu": "[API LIBER] Care este prețul Bitcoin azi?",
+      "rezumat": "Apel extern prin poarta liberă: „Care este prețul Bitcoin azi?\" → răspuns servit (242 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Care este prețul Bitcoin azi?\",\"raspuns\":\"Întrebarea cere un fapt actual din afara organismului (preț, dată, știre, rezultat). În modul offline răspund doar din învățarea acumulată, iar aceasta nu conține faptul cerut — nu îl inventez. Cere {\\\"mod\\\":\\\"online\\\"} ca să îl caut pe internet.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:51:01.192Z\"}"
+    },
+    {
+      "id": "6b1423961117ac212390af21",
+      "titlu": "[API LIBER] Câte tipare are Hydra?",
+      "rezumat": "Apel extern prin poarta liberă: „Câte tipare are Hydra?\" → răspuns servit (109 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Câte tipare are Hydra?\",\"raspuns\":\"Tipare în harta proprie: 1020. Un tipar e o recurență măsurată a unui context, cu semnătura și marcatorii ei.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:45:42.301Z\"}"
+    },
+    {
+      "id": "6b142388a9f18ef55cdfcb84",
+      "titlu": "[API LIBER] Ce este CNi?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce este CNi?\" → răspuns servit (306 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce este CNi?\",\"raspuns\":\"CNi: Coerența la densitate: acordul dintre rezoluțiile organelor lipite, 1 − |diferența de rezoluție| / 5, mediat pe cuplajele organ → organ.\\n\\nFormula: CNi = media(1 − |rezoluție organ A − rezoluție organ B| / scară)\\n\\nUnde se vede: MetricaStare.cni_curent · rezolutieOrgane.ts · pagina publică /indicatori.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"auto\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:45:28.312Z\"}"
+    },
+    {
+      "id": "6b14238819deaff45b373b26",
+      "titlu": "[API LIBER] Care e rețeta de sarmale a bunicii?",
+      "rezumat": "Apel extern prin poarta liberă: „Care e rețeta de sarmale a bunicii?\" → răspuns servit (159 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Care e rețeta de sarmale a bunicii?\",\"raspuns\":\"Nu am cunoaștere internă verificată pentru această întrebare și harta proprie nu are încă un tipar potrivit. Nu inventez un răspuns și nu apelez un LLM extern.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:45:28.285Z\"}"
+    },
+    {
+      "id": "6b14235e41e73d2412745751",
+      "titlu": "[API LIBER] Ce organe se ocupă de memorie?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce organe se ocupă de memorie?\" → răspuns servit (418 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce organe se ocupă de memorie?\",\"raspuns\":\"Organele care ating întrebarea: hydraCuratareMemorie — curățarea memoriei (Legea 500); hydraVerificareMemorie — poarta de calitate a comprimării — etichetează, testează harta densă la suprapunere pe con …; hydraInvatareActiva — învățarea activă.\\n\\nLanțurile logice măsurate: 8140, intacte 767, rupte 7373 (ex.: gena:memorie_unitara: fara_semnal, gena:agenti_interni_autonomi: fara_semnal, gena:comunicare: fara_semnal).\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:44:45.997Z\"}"
+    },
+    {
+      "id": "6b14235e20d8401961b302df",
+      "titlu": "[API LIBER] Care e rețeta de sarmale a bunicii?",
+      "rezumat": "Apel extern prin poarta liberă: „Care e rețeta de sarmale a bunicii?\" → răspuns servit (159 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Care e rețeta de sarmale a bunicii?\",\"raspuns\":\"Nu am cunoaștere internă verificată pentru această întrebare și harta proprie nu are încă un tipar potrivit. Nu inventez un răspuns și nu apelez un LLM extern.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:44:45.962Z\"}"
+    },
+    {
+      "id": "6b14235d064fdc5e248e88dc",
+      "titlu": "[API LIBER] Ce este rezoluția?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce este rezoluția?\" → răspuns servit (289 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce este rezoluția?\",\"raspuns\":\"rezoluție: Câte distincții poartă comunicarea unui organ (0..5 pe scara de bază). Scara se ridică atunci când toate organele o ating, deci rezoluția nu are plafon fix: un 5/5 nu e capătul, e scara de acum.\\n\\nUnde se vede: rezolutieOrgane.ts · plafonRezolutie.ts · pagina publică /observare.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:44:45.795Z\"}"
+    },
+    {
+      "id": "6b14233e2b39934a26c07ab7",
+      "titlu": "[API LIBER] Care e cea mai recentă versiune de Node.js?",
+      "rezumat": "Apel extern prin poarta liberă: „Care e cea mai recentă versiune de Node.js?\" → răspuns servit (997 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Care e cea mai recentă versiune de Node.js?\",\"raspuns\":\"Cea mai recentă versiune stabilă de Node.js este **26.14.0**, lansată pe 30 noiembrie 2026 [1, 3, 5].\\n\\nIată contextul actualizat pentru mediile de producție:\\n\\n*   **Node.js 26 (Lithium):** Este versiunea curentă **Active LTS** (Long Term Support), fiind recomandată pentru majoritatea aplicațiilor de producție [3, 4, 10].\\n*   **Alte versiuni suportate:**\\n    *   **Node.js 24 (Krypton):** Versiune **Maintenance LTS**, actualizată ultima dată la versiunea 24.23.0 (30 noiembrie 2026) [3, 4, 10].\\n    *   **Node.js 22 (Jod):** Versiune **Maintenance LTS**, actualizată ultima dată la versiunea 22.23.5 (11 noiembrie 2026) [3, 4, 10].\\n*   **Versiuni Alpha:** Există în dezvoltare ramura **27.0.0-alpha** (cea mai recentă fiind 27.0.0-alpha.0.2.0, din 26 noiembrie 2026), însă aceasta nu este destinată utilizării în producție [1, 6, 10].\\n\\nAceste informații se bazează pe datele oficiale de lansare furnizate de repository-ul Node.js de pe GitHub și pe documentația oficială a proiectului [1, 5, 7].\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:44:14.051Z\"}"
+    },
+    {
+      "id": "6b14233a6e859a370479dc83",
+      "titlu": "[API LIBER] Ce organe se ocupă de memorie?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce organe se ocupă de memorie?\" → răspuns servit (555 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce organe se ocupă de memorie?\",\"raspuns\":\"Organele care ating întrebarea: hydraOrganExtern — organul de interacțiune externă (OM 30.10.2026: „un organ special care preia tot necunoscu …; hydraCercetareInterna — cercetarea internă (OM 12.10.2026) — comunicare și autocunoaștere 100% intern, ZERO LLM ex …; hydraTestTotalSaptamanal — testul total intern săptămânal (OM 12.10.2026) — cel puțin o dată pe săptămână organismul ….\\n\\nLanțurile logice măsurate: 8140, intacte 767, rupte 7373 (ex.: gena:memorie_unitara: fara_semnal, gena:agenti_interni_autonomi: fara_semnal, gena:comunicare: fara_semnal).\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:44:10.302Z\"}"
+    },
+    {
+      "id": "6b14233a2b8ac68d57a15844",
+      "titlu": "[API LIBER] Cât e profitul Hydra?",
+      "rezumat": "Apel extern prin poarta liberă: „Cât e profitul Hydra?\" → răspuns servit (231 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Cât e profitul Hydra?\",\"raspuns\":\"Bilanț propriu (registru din 2026-12-05): venit 30z 0, costuri 30z 14.8, deci rezultat -14.8 (venit − costuri, socotit aici), datorie 95, capital riscabil -207.74. Cifrele sunt cele declarate în registru; nu dovedesc încasarea lor.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:44:10.216Z\"}"
+    },
+    {
+      "id": "6b14231289d979788079f508",
+      "titlu": "[API LIBER] Ce organe se ocupă de memorie?",
+      "rezumat": "Apel extern prin poarta liberă: „Ce organe se ocupă de memorie?\" → răspuns servit (2436 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Ce organe se ocupă de memorie?\",\"raspuns\":\"Organele interne din registrul propriu: 251, pe 17 grupuri (creier 36, nervos 30, perceptie 29, roi 26, evolutie 25, comunicare 24, suveranitate 15, senzor_extern 14, finante 13, memorie 12, imunitar 10, corp 7, guvernare 5, coeziune 2, ciclu 1, reflexe 1, imunitate 1); în plus 4 senzori externi, care hrănesc percepția dar nu sunt organe vitale. Sursă: registruOrgane.ts, citit acum.\\n\\nOrganele care ating întrebarea: hydraOrganExtern — organul de interacțiune externă (OM 30.10.2026: „un organ special care preia tot necunoscutul — paradoxuri, pattern nou, viruși, viermi, atacuri cibernetice — le digeră în lecții și pattern pentru memoria centrală globală\\\") — igienizează (nimic nu se execută), clasifică determinist pe semnături, digeră în Lectie + TiparContextual (anticorp la risc mare) + MemorieHidra semantică, răspunde coerent cu coerență MĂSURATĂ și antrenează periodic organele externe (utilizatori, internet) cu paradoxuri escalate și amenințări combinate; dificultatea crește doar când coerența măsurată o permite. Zero LLM, zero credite; hydraCercetareInterna — cercetarea internă (OM 12.10.2026) — comunicare și autocunoaștere 100% intern, ZERO LLM extern: sintetizează determinist portretul măsurat al organismului (delta latențe între cicluri, circulație beacon, organe izolate, grupuri gâtuire), îl scrie ca memorie semantică vie și transformă gap-urile în semnale request către forjare și rutare — cercetarea naște cercetare, declanșată de workflow singur, la fiecare fereastră de 6h, fără OM în buclă; hydraTestTotalSaptamanal — testul total intern săptămânal (OM 12.10.2026) — cel puțin o dată pe săptămână organismul se testează TOTAL, intern: bursă (matematica semințelor, piscul capitalului), guvernare (dubluri de legi, mandate fără consimțământ, asumare în afara spectrului), memorie (Legea 500 — coșul de 72h), organe (harta latențelor); riguros, determinist, ZERO LLM extern; orice discordanță cu adevăr intern se REMEDIAZĂ automat prin informatica PSIE și se RE-VERIFICĂ\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:43:30.709Z\"}"
+    },
+    {
+      "id": "6b14231271ae3d528e82bdee",
+      "titlu": "[API LIBER] Câte organe are Hydra?",
+      "rezumat": "Apel extern prin poarta liberă: „Câte organe are Hydra?\" → răspuns servit (385 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Câte organe are Hydra?\",\"raspuns\":\"Organele interne din registrul propriu: 251, pe 17 grupuri (creier 36, nervos 30, perceptie 29, roi 26, evolutie 25, comunicare 24, suveranitate 15, senzor_extern 14, finante 13, memorie 12, imunitar 10, corp 7, guvernare 5, coeziune 2, ciclu 1, reflexe 1, imunitate 1); în plus 4 senzori externi, care hrănesc percepția dar nu sunt organe vitale. Sursă: registruOrgane.ts, citit acum.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:43:30.670Z\"}"
+    },
+    {
+      "id": "6b1423122c1c723e16a1cf32",
+      "titlu": "[API LIBER] Câte legi are Hydra?",
+      "rezumat": "Apel extern prin poarta liberă: „Câte legi are Hydra?\" → răspuns servit (80 car.).",
+      "tip_context": "api_liber",
+      "detalii": "{\"prompt\":\"Câte legi are Hydra?\",\"raspuns\":\"Legi în registru: 110, din care active 96. Sursă: entitatea Lege, numărată acum.\",\"sursa\":\"api_liber\",\"limba_prompt\":\"ro\",\"user_agent\":\"Base44-Backend\",\"la\":\"2026-12-05T14:43:30.685Z\"}"
+    }
+  ]
+}
