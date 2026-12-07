@@ -1,0 +1,1 @@
+const reanimareSistem = () => { const organeVitale = ['hydraCreierCoordonator', 'hydraSistemNervosUniversal']; organeVitale.forEach(organ => { if (detecteazaDecuplare(organ)) { repornireFortata(organ); log(`Reanimare sistemică: ${organ} activat.`); } }); updatePacing(5); }; reanimareSistem();
