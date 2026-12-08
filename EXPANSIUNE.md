@@ -1,7 +1,7 @@
-# Expansiune Platforme Hydra — 2026-12-07T21:51:14.697Z
+# Expansiune Platforme Hydra — 2026-12-08T00:01:57.446Z
 
 ## Netlify (oglindă)
-⚠️ create_deploy: {"error":"Account credit usage exceeded - new deploys are blocked until credits are added"}
+✅ https://hydra-oglinda.netlify.app
 
 ## Platforme noi descoperite (0)
 (toate erau deja înregistrate)
