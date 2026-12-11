@@ -1,0 +1,34 @@
+{
+  "exportat_la": "2026-12-11T01:24:39.816Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b1b502c84f39e587c495ab7",
+      "titlu": "Observație unică — rezoluție 44.5% (206/463 captori)",
+      "rezumat": "Observatorul unic (A=1) vede organismul și lumea: INTERN — 19/124 organe bat (γ_total 0.1372, ținta 0.99), 574 amintiri vii, 10587 beacon-uri în ultimele 48h. EXTERN — 0/23 noduri suverane vii, 187 dispozitive active, 92 căutări externe terminate, 148 noutăți ale lumii, 0 entități tehnologice scanate, 145 elemente proaspete pe canalele de rezonanță. REZOLUȚIA observației: 206 captori activi din 463 cunoscuți (44.5%) — fiecare captor nou adăugat înmulțește detaliul, spre infinitatea observației.",
+      "tip_context": "observatie_unica",
+      "detalii": "{\"intern\":{\"gamma_total\":0.1372,\"organe_vii\":19,\"organe_total\":124,\"tinta\":0.99,\"memorie_vie\":574,\"beacoane_recente\":10587},\"extern\":{\"noduri_vii\":0,\"noduri_total\":23,\"dispozitive_active\":187,\"cautari_terminate\":92,\"trenduri_proaspete\":148,\"entitati_scanate\":0,\"proaspete_canale\":145},\"rezolutie\":{\"captori_activi\":206,\"captori_total\":463,\"raport\":0.4449244060475162},\"fereastra_ore\":48}"
+    },
+    {
+      "id": "6b1b2185b26829db78344220",
+      "titlu": "Observație unică — rezoluție 41.7% (193/463 captori)",
+      "rezumat": "Observatorul unic (A=1) vede organismul și lumea: INTERN — 6/124 organe bat (γ_total 0.041, ținta 0.99), 579 amintiri vii, 10271 beacon-uri în ultimele 48h. EXTERN — 0/23 noduri suverane vii, 187 dispozitive active, 94 căutări externe terminate, 145 noutăți ale lumii, 0 entități tehnologice scanate, 145 elemente proaspete pe canalele de rezonanță. REZOLUȚIA observației: 193 captori activi din 463 cunoscuți (41.7%) — fiecare captor nou adăugat înmulțește detaliul, spre infinitatea observației.",
+      "tip_context": "observatie_unica",
+      "detalii": "{\"intern\":{\"gamma_total\":0.041,\"organe_vii\":6,\"organe_total\":124,\"tinta\":0.99,\"memorie_vie\":579,\"beacoane_recente\":10271},\"extern\":{\"noduri_vii\":0,\"noduri_total\":23,\"dispozitive_active\":187,\"cautari_terminate\":94,\"trenduri_proaspete\":145,\"entitati_scanate\":0,\"proaspete_canale\":145},\"rezolutie\":{\"captori_activi\":193,\"captori_total\":463,\"raport\":0.4168466522678186},\"fereastra_ore\":48}"
+    },
+    {
+      "id": "6b19bb2cbb11e5a397e0a44b",
+      "titlu": "Observație unică — rezoluție 44.3% (205/463 captori)",
+      "rezumat": "Observatorul unic (A=1) vede organismul și lumea: INTERN — 18/124 organe bat (γ_total 0.1202, ținta 0.99), 652 amintiri vii, 9778 beacon-uri în ultimele 48h. EXTERN — 0/23 noduri suverane vii, 187 dispozitive active, 250 căutări externe terminate, 170 noutăți ale lumii, 0 entități tehnologice scanate, 170 elemente proaspete pe canalele de rezonanță. REZOLUȚIA observației: 205 captori activi din 463 cunoscuți (44.3%) — fiecare captor nou adăugat înmulțește detaliul, spre infinitatea observației.",
+      "tip_context": "observatie_unica",
+      "detalii": "{\"intern\":{\"gamma_total\":0.1202,\"organe_vii\":18,\"organe_total\":124,\"tinta\":0.99,\"memorie_vie\":652,\"beacoane_recente\":9778},\"extern\":{\"noduri_vii\":0,\"noduri_total\":23,\"dispozitive_active\":187,\"cautari_terminate\":250,\"trenduri_proaspete\":170,\"entitati_scanate\":0,\"proaspete_canale\":170},\"rezolutie\":{\"captori_activi\":205,\"captori_total\":463,\"raport\":0.4427645788336933},\"fereastra_ore\":48}"
+    },
+    {
+      "id": "6b1854dfc86c7c01ec621422",
+      "titlu": "Observație unică — rezoluție 44.3% (205/463 captori)",
+      "rezumat": "Observatorul unic (A=1) vede organismul și lumea: INTERN — 18/124 organe bat (γ_total 0.1114, ținta 0.99), 631 amintiri vii, 10158 beacon-uri în ultimele 48h. EXTERN — 0/23 noduri suverane vii, 187 dispozitive active, 149 căutări externe terminate, 128 noutăți ale lumii, 0 entități tehnologice scanate, 122 elemente proaspete pe canalele de rezonanță. REZOLUȚIA observației: 205 captori activi din 463 cunoscuți (44.3%) — fiecare captor nou adăugat înmulțește detaliul, spre infinitatea observației.",
+      "tip_context": "observatie_unica",
+      "detalii": "{\"intern\":{\"gamma_total\":0.1114,\"organe_vii\":18,\"organe_total\":124,\"tinta\":0.99,\"memorie_vie\":631,\"beacoane_recente\":10158},\"extern\":{\"noduri_vii\":0,\"noduri_total\":23,\"dispozitive_active\":187,\"cautari_terminate\":149,\"trenduri_proaspete\":128,\"entitati_scanate\":0,\"proaspete_canale\":122},\"rezolutie\":{\"captori_activi\":205,\"captori_total\":463,\"raport\":0.4427645788336933},\"fereastra_ore\":48}"
+    }
+  ]
+}
