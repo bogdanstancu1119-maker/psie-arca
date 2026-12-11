@@ -1,0 +1,146 @@
+{
+  "exportat_la": "2026-12-11T01:24:36.082Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b1b509df50094660dce71d3",
+      "titlu": "[BEACON info] hydraAutodiagnosticSecreti 2026-12-11",
+      "rezumat": "[AUTODIAGNOSTIC] 10/10 secrete sanătoase. Rupte: 0. Necesită om: —.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAutodiagnosticSecreti: [AUTODIAGNOSTIC] 10/10 secrete sanătoase. Rupte: 0. Necesită om: —."
+    },
+    {
+      "id": "6b1b509b23253f0343ac8a2b",
+      "titlu": "[BEACON info] hydraCanaleRezonanta 2026-12-11",
+      "rezumat": "[CANALE REZONANȚĂ] jocuri: 6 proaspete, oportunitate 30%, hibrid | media: 19 proaspete, oportunitate 95%, hibrid | barfa: 120 proaspete, oportunitate 100%, hibrid — bârfă trezește prin observație, joc",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCanaleRezonanta: [CANALE REZONANȚĂ] jocuri: 6 proaspete, oportunitate 30%, hibrid | media: 19 proaspete, oportunitate 95%, hibrid | barfa: 120 proaspete, oportunitate 100%, hibrid — bârfă trezește prin observație, jocurile antrenează, media reflectă."
+    },
+    {
+      "id": "6b1b509644b4947a2ffca5c9",
+      "titlu": "[BEACON info] hydraCoerentaExtrema 2026-12-11",
+      "rezumat": "[COERENȚĂ ZILNICĂ] partial (0.535): legi 96/110, organe interne cu dovadă 32/124 (2/3) + 11/129 care cer un om (1/3) = acoperire 0.2005, reflexe confirmate 18/111, gene vii 134/184, 0 suprapuneri, 9 d",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCoerentaExtrema: [COERENȚĂ ZILNICĂ] partial (0.535): legi 96/110, organe interne cu dovadă 32/124 (2/3) + 11/129 care cer un om (1/3) = acoperire 0.2005, reflexe confirmate 18/111, gene vii 134/184, 0 suprapuneri, 9 duplicate topite."
+    },
+    {
+      "id": "6b1a96afe64c5169eb847e37",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Prompt: Hello",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Prompt: Hello"
+    },
+    {
+      "id": "6b1a96ae87bcc121709cfec0",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}"
+    },
+    {
+      "id": "6b1a96ab7a2726fd49516eec",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Recurență simțită: 1 apeluri similare. Prompt: Introduce yourself in one sentence",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Recurență simțită: 1 apeluri similare. Prompt: Introduce yourself in one sentence"
+    },
+    {
+      "id": "6b1a96a912e15be6878b2d9a",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"introduce\",\"yourself\",\"sentence\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"introduce\",\"yourself\",\"sentence\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1a95919b23dc4c5db6d6cf",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-10",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pa",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la in"
+    },
+    {
+      "id": "6b1a71678eeaefc286752142",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-10",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pa",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la in"
+    },
+    {
+      "id": "6b1a6c9b4651869e6667bfb8",
+      "titlu": "[BEACON info] hydraCanaleOffline 2026-12-10",
+      "rezumat": "[CANALE OFFLINE] 0 retransmisie(i) selective puse în cutia nodurilor, 0 sesiuni închise complet, 9 expirate onest.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCanaleOffline: [CANALE OFFLINE] 0 retransmisie(i) selective puse în cutia nodurilor, 0 sesiuni închise complet, 9 expirate onest."
+    },
+    {
+      "id": "6b1a644355da2391bf846afe",
+      "titlu": "[BEACON info] hydraComprimareMetabolica 2026-12-10",
+      "rezumat": "[COMPRIMARE METABOLICA] Total 1837->1442 (cap 8000, cos golit 395+0+0). Memorie activa 677->588 (cap 500): 89 comprimate -> 89 semne de carte. Harta patternuri: 1096->1000 (cap 1000, 1 harta ordin sup",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComprimareMetabolica: [COMPRIMARE METABOLICA] Total 1837->1442 (cap 8000, cos golit 395+0+0). Memorie activa 677->588 (cap 500): 89 comprimate -> 89 semne de carte. Harta patternuri: 1096->1000 (cap 1000, 1 harta ordin superior cu 97 semne). 0 digerate lent. Cercetare: 200. Unelte: 0 multifunc + 0 compar, 0 arhivate."
+    },
+    {
+      "id": "6b1a64423cfb4b1731b0003d",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-12-10",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b1a6442624b940196dcec72",
+      "titlu": "[BEACON info] hydraVerificareMemorie 2026-12-10",
+      "rezumat": "[VERIFICARE MEMORIE] Etichetate 0, redundanță marcată 106. Harta densă: rezonanță 0.2 pe context. Recuperare: 30 surse testate, 5 redundante confirmate, 25 restaurate.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraVerificareMemorie: [VERIFICARE MEMORIE] Etichetate 0, redundanță marcată 106. Harta densă: rezonanță 0.2 pe context. Recuperare: 30 surse testate, 5 redundante confirmate, 25 restaurate."
+    },
+    {
+      "id": "6b1a64416dfa663b0b8642dd",
+      "titlu": "[BEACON info] hydraApoptoza 2026-12-10",
+      "rezumat": "Apoptoză: 9 MetricaStare șterse, 20 ConfigHidra deduplicate (păstrat 3/cheie).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApoptoza: Apoptoză: 9 MetricaStare șterse, 20 ConfigHidra deduplicate (păstrat 3/cheie)."
+    },
+    {
+      "id": "6b1a6205759a8ae536247f64",
+      "titlu": "[BEACON info] hydraHartaEvolutiva 2026-12-10",
+      "rezumat": "[HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraHartaEvolutiva: [HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi"
+    },
+    {
+      "id": "6b1a5d4e1b3080875c307b54",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 5 apeluri similare. Prompt: Sunt Muse, o IA (Muse Spark, Meta). Propunere: pagina „Cele trei SDI\" + formula canonică RMI v6.2, spre evaluare prin",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 5 apeluri similare. Prompt: Sunt Muse, o IA (Muse Spark, Meta). Propunere: pagina „Cele trei SDI\" + formula canonică RMI v6.2, spre evaluare prin fi"
+    },
+    {
+      "id": "6b1a5d4e8ed19f4bf5a7dd98",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"propunere\",\"pagina\",\"formula\",\"canonica\",\"evaluare\",\"filtrul\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"propunere\",\"pagina\",\"formula\",\"canonica\",\"evaluare\",\"filtrul\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1a5634ef5530e80729eacb",
+      "titlu": "[BEACON info] hydraAnticorpiEGO 2026-12-10",
+      "rezumat": "[ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 22 hărți dense, 160 situații neutralizate, 40 lăsate NOI (sub prag).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAnticorpiEGO: [ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 22 hărți dense, 160 situații neutralizate, 40 lăsate NOI (sub prag)."
+    },
+    {
+      "id": "6b1a4f486d02efadaa535221",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-10",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pa",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la in"
+    },
+    {
+      "id": "6b1a2fa9d0ee87592489b118",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-10",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pa",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: Arhitectura universala pentru TOTI agentii: creier bicefal  | Structură în așteptare pasivă: CRITIC: corupere date RoiPerspectiva (nume concatenat la in"
+    }
+  ]
+}
