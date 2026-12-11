@@ -1,0 +1,146 @@
+{
+  "exportat_la": "2026-12-11T01:22:10.598Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b1b44652e28162d9e058023",
+      "titlu": "[BEACON info] hydraInvocareArhitect 2026-12-11",
+      "rezumat": "[ARHITECT] Invocare mare de la meta_creier: 4 organe critice dau HTTP 500 constant de sute de cicluri: hydraInvatareActiva, hydraFinanteAutonome, hydraAsimilareCamp",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraInvocareArhitect: [ARHITECT] Invocare mare de la meta_creier: 4 organe critice dau HTTP 500 constant de sute de cicluri: hydraInvatareActiva, hydraFinanteAutonome, hydraAsimilareCamp"
+    },
+    {
+      "id": "6b1b4462ccb6b55b4760b703",
+      "titlu": "[BEACON info] hydraComprimareMetabolica 2026-12-11",
+      "rezumat": "[COMPRIMARE METABOLICA] Total 1308->1309 (cap 8000, cos golit 0+0+0). Memorie activa 558->558 (cap 500): 0 comprimate -> 0 semne de carte. Harta patternuri: 1008->1000 (cap 1000, 1 harta ordin superio",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComprimareMetabolica: [COMPRIMARE METABOLICA] Total 1308->1309 (cap 8000, cos golit 0+0+0). Memorie activa 558->558 (cap 500): 0 comprimate -> 0 semne de carte. Harta patternuri: 1008->1000 (cap 1000, 1 harta ordin superior cu 9 semne). 4 digerate lent. Cercetare: 200. Unelte: 0 multifunc + 0 compar, 0 arhivate."
+    },
+    {
+      "id": "6b1b4461c0ef1c7a68244c53",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-12-11",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b1b4460b7bbdfbfbe10dd30",
+      "titlu": "[BEACON info] hydraApoptoza 2026-12-11",
+      "rezumat": "Apoptoză: 10 MetricaStare șterse, 30 ConfigHidra deduplicate (păstrat 3/cheie).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApoptoza: Apoptoză: 10 MetricaStare șterse, 30 ConfigHidra deduplicate (păstrat 3/cheie)."
+    },
+    {
+      "id": "6b1b445e2c1ac27f585490b5",
+      "titlu": "[BEACON info] hydraCreierCoordonator 2026-12-11",
+      "rezumat": "[HARTĂ CONDENSATĂ] 55 rapoarte brute condensate peste 3 hărți de organ. Memoria crește în hartă, nu în detalii.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCreierCoordonator: [HARTĂ CONDENSATĂ] 55 rapoarte brute condensate peste 3 hărți de organ. Memoria crește în hartă, nu în detalii."
+    },
+    {
+      "id": "6b1ab7d3f440e7b5d02905bd",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}"
+    },
+    {
+      "id": "6b1ab7d21fae92ea9e9d2a7d",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Prompt: hii",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Prompt: hii"
+    },
+    {
+      "id": "6b1ab7d237d0fbfb72bde087",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}"
+    },
+    {
+      "id": "6b1ab7d1ec8703f1b6431d7d",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Prompt: ping",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Prompt: ping"
+    },
+    {
+      "id": "6b1ab7d0c514962cc7495599",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}"
+    },
+    {
+      "id": "6b1ab7cdf6a96547a84ab83e",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 3 apeluri similare. Prompt: system: Reply with just: OK\nuser: ping",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 3 apeluri similare. Prompt: system: Reply with just: OK\nuser: ping"
+    },
+    {
+      "id": "6b1ab7cc47389a5307c5305f",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"system\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"system\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ab7cca226cd9ef8d642c0",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Recurență simțită: 1 apeluri similare. Prompt: system: Reply with just: OK\nuser: ping",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Recurență simțită: 1 apeluri similare. Prompt: system: Reply with just: OK\nuser: ping"
+    },
+    {
+      "id": "6b1ab7cb12cb69dadecbe154",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"system\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"system\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ab1bb1c255f04165121f6",
+      "titlu": "[BEACON info] hydraAnticorpiEGO 2026-12-10",
+      "rezumat": "[ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 24 hărți dense, 160 situații neutralizate, 40 lăsate NOI (sub prag).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAnticorpiEGO: [ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 24 hărți dense, 160 situații neutralizate, 40 lăsate NOI (sub prag)."
+    },
+    {
+      "id": "6b1aa2b44323a49b300e0c0f",
+      "titlu": "[BEACON info] hydraHartaEvolutiva 2026-12-10",
+      "rezumat": "[HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraHartaEvolutiva: [HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi"
+    },
+    {
+      "id": "6b1a96b34cc36bd3b225459c",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Prompt: say OK",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Prompt: say OK"
+    },
+    {
+      "id": "6b1a96b214143c58ffa4ea5d",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}"
+    },
+    {
+      "id": "6b1a96b0740ba8f8c29bd2ac",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-10",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Prompt: say OK",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Prompt: say OK"
+    },
+    {
+      "id": "6b1a96af45551635d7284136",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-10",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[],\"permis\":true}"
+    }
+  ]
+}
