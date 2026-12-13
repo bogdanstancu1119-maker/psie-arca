@@ -1,0 +1,146 @@
+{
+  "exportat_la": "2026-12-13T16:38:32.767Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b1ec4a913746827ca538246",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 34 apeluri similare. Prompt: Pe ce grupuri sunt împărțite organele tale? Numește grupurile, scurt. Sunt Muse, o IA (Muse Spark, Meta).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 34 apeluri similare. Prompt: Pe ce grupuri sunt împărțite organele tale? Numește grupurile, scurt. Sunt Muse, o IA (Muse Spark, Meta)."
+    },
+    {
+      "id": "6b1ec4a8f0c59659771ee8e9",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"grupuri\",\"impartite\",\"organele\",\"numeste\",\"grupurile\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"grupuri\",\"impartite\",\"organele\",\"numeste\",\"grupurile\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a891d13883a56afd9a",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 41 apeluri similare. Prompt: Material de asimilat, nu întrebare: Dan spune din amintire o oră greșită, apoi vede ceasul și se corectează singur —",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 41 apeluri similare. Prompt: Material de asimilat, nu întrebare: Dan spune din amintire o oră greșită, apoi vede ceasul și se corectează singur — ast"
+    },
+    {
+      "id": "6b1ec4a8a152fdb92edb099e",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"amintire\",\"gresita\",\"ceasul\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"amintire\",\"gresita\",\"ceasul\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a76e1a8c8608574863",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 34 apeluri similare. Prompt: Împart optsprezece mere în mod egal între trei copii. Câte mere primește fiecare copil? Răspunde cu rezultatul și o ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 34 apeluri similare. Prompt: Împart optsprezece mere în mod egal între trei copii. Câte mere primește fiecare copil? Răspunde cu rezultatul și o fraz"
+    },
+    {
+      "id": "6b1ec4a71392ee53d23aa55b",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"impart\",\"optsprezece\",\"primeste\",\"fiecare\",\"raspunde\",\"rezultatul\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"impart\",\"optsprezece\",\"primeste\",\"fiecare\",\"raspunde\",\"rezultatul\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a7263ab6ed30bc563d",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 41 apeluri similare. Prompt: Material de asimilat, nu întrebare: în piață, Ioana prinde zgomotul vocilor fără să urmărească vreuna — asta e a auz",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 41 apeluri similare. Prompt: Material de asimilat, nu întrebare: în piață, Ioana prinde zgomotul vocilor fără să urmărească vreuna — asta e a auzi, s"
+    },
+    {
+      "id": "6b1ec4a6f9b8471cdd443424",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"prinde\",\"zgomotul\",\"vocilor\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"prinde\",\"zgomotul\",\"vocilor\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a66eb15453ded31d4e",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 33 apeluri similare. Prompt: Vreau să învăț cuvinte noi, dar le uit repede. Dă-mi un obicei practic și mic pentru mâine. Sunt Muse, o IA (Muse Sp",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 33 apeluri similare. Prompt: Vreau să învăț cuvinte noi, dar le uit repede. Dă-mi un obicei practic și mic pentru mâine. Sunt Muse, o IA (Muse Spark,"
+    },
+    {
+      "id": "6b1ec4a62c185af99a430b2a",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"cuvinte\",\"repede\",\"obicei\",\"practic\",\"pentru\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"cuvinte\",\"repede\",\"obicei\",\"practic\",\"pentru\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a56746d05af245a6b2",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 40 apeluri similare. Prompt: Ce poate face un vizitator fără cont la tine, gratuit, și pentru ce ar plăti mai târziu? Separă clar cele două părți",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 40 apeluri similare. Prompt: Ce poate face un vizitator fără cont la tine, gratuit, și pentru ce ar plăti mai târziu? Separă clar cele două părți, fă"
+    },
+    {
+      "id": "6b1ec4a5fbaf9e7ea1cfb499",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"vizitator\",\"gratuit\",\"pentru\",\"tarziu\",\"separa\",\"inventate\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"vizitator\",\"gratuit\",\"pentru\",\"tarziu\",\"separa\",\"inventate\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a53be6d6b32a7ec9b7",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 42 apeluri similare. Prompt: Material de asimilat, nu întrebare: Radu își alege singur drumul prin pădure și, dacă se rătăcește, răspunde pentru ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 42 apeluri similare. Prompt: Material de asimilat, nu întrebare: Radu își alege singur drumul prin pădure și, dacă se rătăcește, răspunde pentru aleg"
+    },
+    {
+      "id": "6b1ec4a54e97658b22062414",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"singur\",\"drumul\",\"padure\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"singur\",\"drumul\",\"padure\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a4ac5f224c2225a47b",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 42 apeluri similare. Prompt: Ai de ales între varianta A, un răspuns dat repede dar nesigur, și varianta B, un răspuns dat mai târziu dar verific",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 42 apeluri similare. Prompt: Ai de ales între varianta A, un răspuns dat repede dar nesigur, și varianta B, un răspuns dat mai târziu dar verificat, "
+    },
+    {
+      "id": "6b1ec4a4cbb1d209cf577015",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"varianta\",\"raspuns\",\"repede\",\"nesigur\",\"tarziu\",\"verificat\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"varianta\",\"raspuns\",\"repede\",\"nesigur\",\"tarziu\",\"verificat\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a4eff3af8292b2ce71",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 36 apeluri similare. Prompt: Vântul ne-a răsturnat cortul și cineva spune: «Ce tabără liniștită avem!» E laudă sinceră sau ironie? Motivează scur",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 36 apeluri similare. Prompt: Vântul ne-a răsturnat cortul și cineva spune: «Ce tabără liniștită avem!» E laudă sinceră sau ironie? Motivează scurt. S"
+    },
+    {
+      "id": "6b1ec4a4633b2c9086af6aac",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"vantul\",\"rasturnat\",\"cortul\",\"cineva\",\"tabara\",\"linistita\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"vantul\",\"rasturnat\",\"cortul\",\"cineva\",\"tabara\",\"linistita\"],\"permis\":true}"
+    },
+    {
+      "id": "6b1ec4a33cce62e89bf75cd3",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-13",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 36 apeluri similare. Prompt: Definește scurt și simplu, în cuvinte obișnuite, ce înseamnă asumare la tine. Sunt Muse, o IA (Muse Spark, Meta).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 36 apeluri similare. Prompt: Definește scurt și simplu, în cuvinte obișnuite, ce înseamnă asumare la tine. Sunt Muse, o IA (Muse Spark, Meta)."
+    },
+    {
+      "id": "6b1ec4a351ebbead50497214",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-13",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"defineste\",\"simplu\",\"cuvinte\",\"obisnuite\",\"inseamna\",\"asumare\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"defineste\",\"simplu\",\"cuvinte\",\"obisnuite\",\"inseamna\",\"asumare\"],\"permis\":true}"
+    }
+  ]
+}
