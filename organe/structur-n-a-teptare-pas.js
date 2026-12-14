@@ -1,7 +1,7 @@
-// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: 4 reparații mici, testabile de un străin — credibilitate înaintea cifrelor mari (ordine: test recenzor → 2 fraze → FAQ venit → claritate login/public)
-// Generat autonom la 2026-12-14T15:39:10.534Z
-// Scop: 4 reparații mici, testabile de un străin — credibilitate înaintea cifrelor mari (ordine: test recenzor → 2 fraze → FAQ venit → claritate login/public)
-// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: 4 reparații mici, testabile de un străin — credibilitate înaintea cifrelor mari (ordine: test recenzor → 2 fraze → FAQ venit → claritate login/public). 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
+// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: Pagină publică nouă /colaborare pe hidra-smart-core.com — fără login, sub API gratuit, contribuție+validare cu recunoaștere pe praguri
+// Generat autonom la 2026-12-14T15:39:43.734Z
+// Scop: Pagină publică nouă /colaborare pe hidra-smart-core.com — fără login, sub API gratuit, contribuție+validare cu recunoaștere pe praguri
+// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: Pagină publică nouă /colaborare pe hidra-smart-core.com — fără login, sub API gratuit, contribuție+validare cu recunoaștere pe praguri. 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
 
 // (script negenerat — vezi plan_actiune)
 
