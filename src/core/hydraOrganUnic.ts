@@ -1,0 +1,1 @@
+const persistentaOrgane = async (numeOrgan, stare) => { const heartbeat = { status: 'activ', timestamp: new Date().toISOString(), ...stare }; await localStorage.setItem(`organ_${numeOrgan}`, JSON.stringify(heartbeat)); console.log(`[PERSISTENȚĂ] Organul ${numeOrgan} stabilizat.`); };
