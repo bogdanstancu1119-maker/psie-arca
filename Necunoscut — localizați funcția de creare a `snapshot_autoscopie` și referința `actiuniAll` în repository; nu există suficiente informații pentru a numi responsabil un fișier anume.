@@ -1,0 +1,12 @@
+// În funcția care construiește snapshotul, înainte de primul folos al lui actiuniAll:
+const actiuniAll = Array.isArray(actiuni) ? actiuni : [];
+
+// Exemplu sigur pentru metrici care agregă acțiunile:
+const totalActiuni = actiuniAll.length;
+const actiuniCuSDI = actiuniAll.filter(
+  (actiune) => Number.isFinite(Number(actiune?.sdi)),
+).length;
+
+// Test minim (adaptează cadrul de testare al proiectului):
+// expect(calculeazaMetrici([]).totalActiuni).toBe(0);
+// expect(calculeazaMetrici([{ sdi: 0.2 }]).actiuniCuSDI).toBe(1);
