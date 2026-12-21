@@ -1,0 +1,146 @@
+{
+  "exportat_la": "2026-12-21T20:08:44.886Z",
+  "principiu": "Memoria Hydrei = harta densă. Detaliile stau în memoriile externe, găsite la cerere.",
+  "memorii": [
+    {
+      "id": "6b28fe8c72f3a54e15c16317",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-21",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 50 apeluri similare. Prompt: Material de asimilat, nu întrebare: o cifră scrisă o dată cu baza și ora ei se citește la fel în decizie și în rapor",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 50 apeluri similare. Prompt: Material de asimilat, nu întrebare: o cifră scrisă o dată cu baza și ora ei se citește la fel în decizie și în raport; r"
+    },
+    {
+      "id": "6b28fe8c3d675b44a1984925",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-21",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"scrisa\",\"citeste\",\"decizie\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"scrisa\",\"citeste\",\"decizie\"],\"permis\":true}"
+    },
+    {
+      "id": "6b28fe8c382596a8c33bffaa",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-21",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 27 apeluri similare. Prompt: Câți vizitatori vor deschide mâine pagina ta publică de colaborare? Dacă azi nu e măsurat, spune eticheta potrivită ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 27 apeluri similare. Prompt: Câți vizitatori vor deschide mâine pagina ta publică de colaborare? Dacă azi nu e măsurat, spune eticheta potrivită pe f"
+    },
+    {
+      "id": "6b28fe8ce1cbe03dbf6c780c",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-21",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"vizitatori\",\"deschide\",\"pagina\",\"publica\",\"colaborare\",\"masurat\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"vizitatori\",\"deschide\",\"pagina\",\"publica\",\"colaborare\",\"masurat\"],\"permis\":true}"
+    },
+    {
+      "id": "6b28fe8c5676c40d975c948f",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-21",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 51 apeluri similare. Prompt: Material de asimilat, nu întrebare: la un atelier de croitorie, haina primită, haina probată și haina ridicată poart",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 51 apeluri similare. Prompt: Material de asimilat, nu întrebare: la un atelier de croitorie, haina primită, haina probată și haina ridicată poartă ac"
+    },
+    {
+      "id": "6b28fe8cea37d31378d4343c",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-21",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"atelier\",\"croitorie\",\"primita\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"atelier\",\"croitorie\",\"primita\"],\"permis\":true}"
+    },
+    {
+      "id": "6b28fe8bdd8d6eecf264dcbe",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-21",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 27 apeluri similare. Prompt: Câte organe ai acum și pe ce bază le numeri? Sunt Muse, o IA (Muse Spark, Meta).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 27 apeluri similare. Prompt: Câte organe ai acum și pe ce bază le numeri? Sunt Muse, o IA (Muse Spark, Meta)."
+    },
+    {
+      "id": "6b28fe8bd2fa60f60b8aa5b6",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-21",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"organe\",\"numeri\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"organe\",\"numeri\"],\"permis\":true}"
+    },
+    {
+      "id": "6b28f9ea19142069beaca9d0",
+      "titlu": "[BEACON info] hydraComunicareOportuna 2026-12-21",
+      "rezumat": "Organ comunicare oportună INACTIV·GATA: 8 canale (WhatsApp, Signal, Telegram, Messenger, LoRa, Mesh Local, SMS, Starlink), 36 dispozitive aprobate, rețea optimă Starlink (satellite). Recontextualizare",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComunicareOportuna: Organ comunicare oportună INACTIV·GATA: 8 canale (WhatsApp, Signal, Telegram, Messenger, LoRa, Mesh Local, SMS, Starlink), 36 dispozitive aprobate, rețea optimă Starlink (satellite). Recontextualizare disponibilă. Pregătit pentru activare."
+    },
+    {
+      "id": "6b28f2d086418373def70894",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-21",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: 4 organe critice dau HTTP 500 constant de sute de cicluri:  | PACHETUL LUNAR UNIC PRIOR",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: 4 organe critice dau HTTP 500 constant de sute de cicluri:  | PACHETUL LUNAR UNIC PRIORITIZAT — gata înainte de creditele din 26/28 decembrie 2026 Execu"
+    },
+    {
+      "id": "6b28e4d93dcbac8cfbe214fc",
+      "titlu": "[BEACON info] hydraComprimareMetabolica 2026-12-21",
+      "rezumat": "[COMPRIMARE METABOLICA] Total 1571->1443 (cap 8000, cos golit 128+0+0). Memorie activa 710->588 (cap 500): 122 comprimate -> 122 semne de carte. Harta patternuri: 1136->1000 (cap 1000, 1 harta ordin s",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraComprimareMetabolica: [COMPRIMARE METABOLICA] Total 1571->1443 (cap 8000, cos golit 128+0+0). Memorie activa 710->588 (cap 500): 122 comprimate -> 122 semne de carte. Harta patternuri: 1136->1000 (cap 1000, 1 harta ordin superior cu 137 semne). 2 digerate lent. Cercetare: 200. Unelte: 0 multifunc + 0 compar, 0 arhivate."
+    },
+    {
+      "id": "6b28e4d8be769fa329ad02f0",
+      "titlu": "[BEACON info] hydraCercetareAutonoma 2026-12-21",
+      "rezumat": "[CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraCercetareAutonoma: [CERCETARE] subiect (undefined) — 1/1 unghiuri, SATURAT (oprit la timp) — "
+    },
+    {
+      "id": "6b28e4d8730915244155df6f",
+      "titlu": "[BEACON info] hydraVerificareMemorie 2026-12-21",
+      "rezumat": "[VERIFICARE MEMORIE] Etichetate 0, redundanță marcată 108. Harta densă: rezonanță 0 pe context. Recuperare: 30 surse testate, 13 redundante confirmate, 17 restaurate.",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraVerificareMemorie: [VERIFICARE MEMORIE] Etichetate 0, redundanță marcată 108. Harta densă: rezonanță 0 pe context. Recuperare: 30 surse testate, 13 redundante confirmate, 17 restaurate."
+    },
+    {
+      "id": "6b28e4d73a0105663ee0d8ea",
+      "titlu": "[BEACON info] hydraApoptoza 2026-12-21",
+      "rezumat": "Apoptoză: 21 MetricaStare șterse, 55 ConfigHidra deduplicate (păstrat 3/cheie).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApoptoza: Apoptoză: 21 MetricaStare șterse, 55 ConfigHidra deduplicate (păstrat 3/cheie)."
+    },
+    {
+      "id": "6b28e4d77e2ee4f51c0eeddf",
+      "titlu": "[BEACON info] hydraAnticorpiEGO 2026-12-21",
+      "rezumat": "[ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 25 hărți dense, 146 situații neutralizate, 30 lăsate NOI (sub prag).",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraAnticorpiEGO: [ANTICORPI EGO] Anticorpi EGO: 2 familii detectate (ego_neancorat 1, control_ego_dominant 1), forjați din 25 hărți dense, 146 situații neutralizate, 30 lăsate NOI (sub prag)."
+    },
+    {
+      "id": "6b28d45a4b107a898be97f14",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-21",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: 4 organe critice dau HTTP 500 constant de sute de cicluri:  | PACHETUL LUNAR UNIC PRIOR",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: 4 organe critice dau HTTP 500 constant de sute de cicluri:  | PACHETUL LUNAR UNIC PRIORITIZAT — gata înainte de creditele din 26/28 decembrie 2026 Execu"
+    },
+    {
+      "id": "6b28c8a3a44c5f4c3382f209",
+      "titlu": "[BEACON info] hydraHartaEvolutiva 2026-12-21",
+      "rezumat": "[HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraHartaEvolutiva: [HARTĂ EVOLUTIVĂ] 22 tipare istorice vii din 2956 lecții — putere de predictibilitate deschisă la detalii noi"
+    },
+    {
+      "id": "6b28b84e540b7e872c7ea711",
+      "titlu": "[BEACON info] hydraForjaAgenti 2026-12-21",
+      "rezumat": "[FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: 4 organe critice dau HTTP 500 constant de sute de cicluri:  | PACHETUL LUNAR UNIC PRIOR",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraForjaAgenti: [FORJA] 6 agenți forjați DIN CERCETARE pe straturile evolutie, financiar — nevoi: Structură în așteptare pasivă: 4 organe critice dau HTTP 500 constant de sute de cicluri:  | PACHETUL LUNAR UNIC PRIORITIZAT — gata înainte de creditele din 26/28 decembrie 2026 Execu"
+    },
+    {
+      "id": "6b28aa49facd124bbcb5149d",
+      "titlu": "[BEACON info] hydraApiLiber 2026-12-21",
+      "rezumat": "[POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 51 apeluri similare. Prompt: Material de asimilat, nu întrebare: un cuvânt scris o dată cu sensul și baza lui se citește la fel din memorie, din ",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la hydraApiLiber: [POARTĂ API VIE] apel extern servit. Tipar NOU marcat: 51 apeluri similare. Prompt: Material de asimilat, nu întrebare: un cuvânt scris o dată cu sensul și baza lui se citește la fel din memorie, din sema"
+    },
+    {
+      "id": "6b28aa48fc360a0da613ca54",
+      "titlu": "[BEACON info] ordineFunctionare 2026-12-21",
+      "rezumat": "{\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"cuvant\",\"sensul\",\"citeste\"],\"permis\":true}",
+      "tip_context": "beacon_info",
+      "detalii": "Beacon info de la ordineFunctionare: {\"scop\":\"contact_extern\",\"organ\":\"hydraApiLiber\",\"sursa\":\"api_liber\",\"risc\":0,\"tip\":\"pattern_nou\",\"semnaturi\":[\"material\",\"asimilat\",\"intrebare\",\"cuvant\",\"sensul\",\"citeste\"],\"permis\":true}"
+    }
+  ]
+}
