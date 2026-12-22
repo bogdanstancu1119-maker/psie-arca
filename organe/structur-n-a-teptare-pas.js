@@ -1,7 +1,7 @@
-// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: Pagină publică nouă /colaborare pe hidra-smart-core.com — fără login, sub API gratuit, contribuție+validare cu recunoaștere pe praguri
-// Generat autonom la 2026-12-14T15:39:43.734Z
-// Scop: Pagină publică nouă /colaborare pe hidra-smart-core.com — fără login, sub API gratuit, contribuție+validare cu recunoaștere pe praguri
-// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: Pagină publică nouă /colaborare pe hidra-smart-core.com — fără login, sub API gratuit, contribuție+validare cu recunoaștere pe praguri. 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
+// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: Audit extern UX pagina principală hidra-smart-core.com — 4 reparații concrete de conversie (CTA unic, etichetare puls, separare plăți/cripto, consistență RO/EN)
+// Generat autonom la 2026-12-22T00:51:05.913Z
+// Scop: Audit extern UX pagina principală hidra-smart-core.com — 4 reparații concrete de conversie (CTA unic, etichetare puls, separare plăți/cripto, consistență RO/EN)
+// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: Audit extern UX pagina principală hidra-smart-core.com — 4 reparații concrete de conversie (CTA unic, etichetare puls, separare plăți/cripto, consistență RO/EN). 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
 
 // (script negenerat — vezi plan_actiune)
 
