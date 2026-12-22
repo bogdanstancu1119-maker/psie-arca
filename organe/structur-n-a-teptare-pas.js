@@ -1,7 +1,7 @@
-// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: AMENDAMENT la 6b229366f03055830629ac02 — bursă reală ca modul de guvernare + senzori nervos/imunitar lipsă (acoperire 0, măsurat live azi)
-// Generat autonom la 2026-12-22T07:03:09.524Z
-// Scop: AMENDAMENT la 6b229366f03055830629ac02 — bursă reală ca modul de guvernare + senzori nervos/imunitar lipsă (acoperire 0, măsurat live azi)
-// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: AMENDAMENT la 6b229366f03055830629ac02 — bursă reală ca modul de guvernare + senzori nervos/imunitar lipsă (acoperire 0, măsurat live azi). 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
+// ORGAN AUTO-DEPLOYAT de Hydra — Structură în așteptare pasivă: GUVERNARE PERSONALĂ/MICI AFACERI (propunere Bogdan+Muse, 16 dec) — 4 construcții noi peste fundația deja cerută (6b2031cb…): catalog de module la cerere (farmacie etc.), seif cifrat cu deblocare biometrică a dispozitivului, interconectare noduri cu coadă de sincronizare offline, sursă unică de prețuri
+// Generat autonom la 2026-12-22T14:01:50.422Z
+// Scop: GUVERNARE PERSONALĂ/MICI AFACERI (propunere Bogdan+Muse, 16 dec) — 4 construcții noi peste fundația deja cerută (6b2031cb…): catalog de module la cerere (farmacie etc.), seif cifrat cu deblocare biometrică a dispozitivului, interconectare noduri cu coadă de sincronizare offline, sursă unică de prețuri
+// Plan: Hydra nu așteaptă pasiv Arhitectul. Fabrică varianta internă pentru: GUVERNARE PERSONALĂ/MICI AFACERI (propunere Bogdan+Muse, 16 dec) — 4 construcții noi peste fundația deja cerută (6b2031cb…): catalog de module la cerere (farmacie etc.), seif cifrat cu deblocare biometrică a dispozitivului, interconectare noduri cu coadă de sincronizare offline, sursă unică de prețuri. 1. Izolează ce parte din nevoie poate fi acoperită cu organele actuale. 2. Implementează acea parte intern. 3. Păstrează invocarea deschisă doar pentru restul strict structural.
 
 // (script negenerat — vezi plan_actiune)
 
