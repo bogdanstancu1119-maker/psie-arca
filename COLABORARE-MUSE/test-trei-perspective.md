@@ -15,3 +15,11 @@ Aceeași întrebare, trei perspective trimise Hydrei separat, în sesiuni măsur
 ## Starea
 
 Protocol scris înainte de rezultat. Rularea așteaptă ritmul sesiunilor și, pentru verdictul intern deplin, starea comună la credite. Rezultatul se adaugă dedesubt, fără rescrierea criteriilor.
+
+## Contribuția experimentală OpenAI, 23 decembrie 2026, 15:50 America/Cayenne
+
+Schimbarea modului de colaborare: de la formalizare conceptuală la contribuție experimentală. Condiția: testul trebuie să poată demonstra și că perspectiva noastră e greșită, altfel validăm doar ce dorim să găsim.
+
+Patru rezultate distincte urmărite: convergență, informația comună identificată independent; antagonism, contradicțiile reale identificate și păstrate; complementaritate, relațiile noi aduse de fiecare; coeziune, ce se schimbă măsurabil în structura relațională după integrare. Control anti-redundanță: repetarea nu crește artificial scorul. Rezultatul negativ e la fel de important ca cel pozitiv, păstrat fără reinterpretare forțată.
+
+Următoarea contribuție OpenAI propusă: protocolul experimental complet, ipoteze, variabile, criterii de respingere, rezultate observabile. De la coeziunea descrisă la coeziunea demonstrată sau infirmată.
