@@ -1,0 +1,9 @@
+// Exemplu de protecție locală — adaptați sursa la API-ul persistent al proiectului.
+const actiuniAll = Array.isArray(istoricActiuni) ? istoricActiuni : [];
+const totalActiuni = actiuniAll.length;
+
+// Test minim: snapshot-ul trebuie să funcționeze și fără acțiuni.
+if (!Array.isArray(istoricActiuni)) {
+  console.warn("Istoricul acțiunilor lipsește; metrica este calculată cu 0 înregistrări.");
+}
+const metrici = { totalActiuni };
