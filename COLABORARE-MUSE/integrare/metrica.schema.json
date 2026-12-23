@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MetricaPSIE",
+  "type": "object",
+  "required": ["nume", "definitie", "formula", "date_brute", "unitate", "sursa", "registru", "falsificator", "rezolutie", "baza", "data"],
+  "properties": {
+    "nume": {"type": "string"},
+    "definitie": {"type": "string"},
+    "formula": {"type": "string"},
+    "date_brute": {"type": "array"},
+    "unitate": {"type": "string"},
+    "sursa": {"type": "string"},
+    "registru": {"type": "string"},
+    "falsificator": {"type": "string", "description": "observatia care ar rasturna cifra"},
+    "rezolutie": {"type": "integer", "minimum": 1},
+    "baza": {"type": "string"},
+    "data": {"type": "string", "format": "date-time"},
+    "valoare": {"type": ["number", "null"], "description": "null inseamna nemasurat"}
+  }
+}
