@@ -2,18 +2,72 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "RelatiePSIE",
   "type": "object",
-  "required": ["id", "de_la", "catre", "tip", "valoare", "acoperire", "toleranta", "rezolutie", "baza", "data", "provenienta"],
+  "required": [
+    "id",
+    "de_la",
+    "catre",
+    "tip",
+    "valoare",
+    "acoperire",
+    "toleranta",
+    "rezolutie",
+    "baza",
+    "data",
+    "provenienta"
+  ],
   "properties": {
-    "id": {"type": "string"},
-    "de_la": {"type": "string"},
-    "catre": {"type": "string"},
-    "tip": {"type": "string", "enum": ["citire", "scriere", "suprapunere", "antagonism", "sprijin", "iesire_declarata"]},
-    "valoare": {"type": ["number", "null"], "description": "null inseamna nemasurat, niciodata zero inventat"},
-    "acoperire": {"type": "number", "minimum": 0, "maximum": 1},
-    "toleranta": {"type": "number", "minimum": 0},
-    "rezolutie": {"type": "integer", "minimum": 1, "description": "scara curenta, urca la prag, niciodata 0 sau 1 raportat ca perfectiune"},
-    "baza": {"type": "string"},
-    "data": {"type": "string", "format": "date-time"},
-    "provenienta": {"type": "string"}
+    "id": {
+      "type": "string"
+    },
+    "de_la": {
+      "type": "string"
+    },
+    "catre": {
+      "type": "string"
+    },
+    "tip": {
+      "type": "string",
+      "enum": [
+        "citire",
+        "scriere",
+        "suprapunere",
+        "antagonism",
+        "sprijin",
+        "iesire_declarata"
+      ]
+    },
+    "valoare": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0,
+      "exclusiveMaximum": 1,
+      "description": "null explicit nemasurat; 0 si 1 nu se raporteaza ca perfectiune"
+    },
+    "acoperire": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "toleranta": {
+      "type": "number",
+      "minimum": 0
+    },
+    "rezolutie": {
+      "type": "integer",
+      "minimum": 5,
+      "description": "scara curenta de la 5 distinctii, urca la prag"
+    },
+    "baza": {
+      "type": "string"
+    },
+    "data": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "provenienta": {
+      "type": "string"
+    }
   }
 }
