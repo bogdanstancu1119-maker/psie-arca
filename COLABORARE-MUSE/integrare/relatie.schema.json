@@ -46,13 +46,21 @@
       "description": "null explicit nemasurat; 0 si 1 nu se raporteaza ca perfectiune"
     },
     "acoperire": {
-      "type": "number",
+      "type": [
+        "number",
+        "null"
+      ],
       "minimum": 0,
-      "maximum": 1
+      "maximum": 1,
+      "description": "null explicit inseamna acoperire nemasurata, niciodata zero inventat"
     },
     "toleranta": {
-      "type": "number",
-      "minimum": 0
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "null explicit inseamna toleranta nemasurata, niciodata zero inventat"
     },
     "rezolutie": {
       "type": "integer",
