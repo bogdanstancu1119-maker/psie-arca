@@ -1,9 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "MetricaPSIE",
+  "description": "Dosarul unei cifre: definitie, formula, date brute, unitate, sursa, registru, falsificator, context, baza, data, provenienta. Nemasuratul e null explicit, niciodata zero inventat. Doar raportul structural traieste in (0,1); numaratorile si masurile cu unitate au tipul lor declarat, netopite cu rapoartele.",
   "type": "object",
   "required": [
     "nume",
+    "tip",
+    "context",
     "definitie",
     "formula",
     "date_brute",
@@ -14,32 +17,63 @@
     "rezolutie",
     "baza",
     "data",
+    "provenienta",
     "valoare"
   ],
   "properties": {
     "nume": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "tip": {
+      "type": "string",
+      "enum": [
+        "raport_structural",
+        "numaratoare",
+        "masura_cu_unitate"
+      ],
+      "description": "raport_structural: valoare in (0,1), 0 si 1 cer schimbarea rezolutiei; numaratoare: contor, zero masurat e zero real deosebit de null; masura_cu_unitate: bani, latenta, marime, cu unitatea declarata"
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
+      "description": "contextul in care e calculata; aceeasi metrica in alt context e alta cifra, cu formula ei"
     },
     "definitie": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "formula": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "date_brute": {
-      "type": "array"
+      "type": "array",
+      "description": "datele din care iese cifra; obligatorii nenule cand valoarea e numerica, pot fi goale doar cand valoarea e null nemasurat"
     },
     "unitate": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "sursa": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "registru": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "falsificator": {
       "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
       "description": "observatia care ar rasturna cifra"
     },
     "rezolutie": {
@@ -48,20 +82,70 @@
       "description": "scara curenta de la 5 distinctii, urca la prag cu dovada in registru"
     },
     "baza": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
+      "description": "baza de numarare sau de calcul, netopita cu alte baze"
     },
     "data": {
       "type": "string",
-      "format": "date-time"
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+      "description": "data cu ora si fus; formatul singur e adnotare in JSON Schema, tiparul respinge textul care nu e data"
+    },
+    "provenienta": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S",
+      "description": "vocea care a produs cifra: Bogdan, Muse, Hydra, OpenAI sau alta, semnatura ei"
     },
     "valoare": {
       "type": [
         "number",
         "null"
       ],
-      "exclusiveMinimum": 0,
-      "exclusiveMaximum": 1,
-      "description": "null explicit inseamna nemasurat; 0 si 1 nu exista pentru structura vie, pragul cere schimbarea rezolutiei"
+      "description": "null explicit inseamna nemasurat"
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "tip": {
+            "const": "raport_structural"
+          }
+        },
+        "required": [
+          "tip"
+        ]
+      },
+      "then": {
+        "properties": {
+          "valoare": {
+            "exclusiveMinimum": 0,
+            "exclusiveMaximum": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "valoare": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "valoare"
+        ]
+      },
+      "then": {
+        "properties": {
+          "date_brute": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
 }

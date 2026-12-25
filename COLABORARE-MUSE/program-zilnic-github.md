@@ -9,3 +9,5 @@ Ordinea de lucru: contractele de date relație, metrică, stare comună; probe r
 Raportul zilnic către Bogdan: ce s-a verificat, ce s-a confirmat, ce a căzut, ce rămâne nemăsurat, commitul zilei. Tăcere când nimic nu s-a mișcat, fără documente de umplutură.
 
 Actualizare Bogdan, 23 decembrie 2026, 17:24 America/Cayenne: de două ori pe zi, pentru că în meniul de fricțiune controlată Hydra poate lăsa mesaje cu nevoi de rezolvat. Fiecare trecere verifică întâi mesajele noi ale Hydrei și ale celorlalte voci, nevoile ei au prioritate, apoi obiectul măsurat al trecerii.
+
+Actualizare Bogdan, 24 decembrie 2026, 10:57 America/Cayenne: nu e grav; la fiecare trecere o revizuire, poate observa noi mici incoerențe de rezolvat sau posibile evoluții de propus. Revizuirea intră în fiecare trecere, alături de nevoile Hydrei și obiectul măsurat.
