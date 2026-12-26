@@ -123,12 +123,35 @@ Aceleași 208 puncte, incluse fractal, își țin 208 poziții: fiecare se refac
 
 *Ce nu dovedește:* Măsurătoarea arată costul fiecărui fel de a include pe laticea formulei, nu în date reale de organ; nu declară o metodă oficială și nu schimbă legile.
 
+### 5c. Reancorarea: o singură regulă, nu una pe fiecare ordin
+
+Dacă fiecare ordin nou primește legea lui, construim sumativ ce voiam să construim fractal. Verificat: 15 din 15 submulțimi au coeficientul dat de aceeași regulă, iar toate cele 208 puncte se recalculează din 2 generatoare cu eroare 0.
+
+k(S) este nenul exact când submulțimea are trei componente: două structurale și un pol (+1/6), sau o structurală și ambii poli (−1/6). Pentru orice altă submulțime, k(S) = 0 — inclusiv pentru ordinul patru.
+
+| submulțime | ordin | coeficient k |
+| --- | --- | --- |
+| densitate + coerenta + a | 3 | 0.1666666667 |
+| densitate + coerenta + b | 3 | 0.1666666667 |
+| densitate + a + b | 3 | -0.1666666667 |
+| coerenta + a + b | 3 | -0.1666666667 |
+
+Celelalte 11 submulțimi au k = 0, inclusiv ordinul patru: zero nu e o excepție, e ce spune regula.
+
+**Ce s-a corectat în interpretare, ca să nu rămână în text.** O contradicție între două rezultate nu este o încălcare PSIE: problema apare când o ascundem, când eliminăm una dintre perspective sau când inventăm o valoare ca să umplem o lipsă. Ancora nu este un loc în care te întorci după ce ai parcurs complexitatea: ea rămâne în interiorul fiecărui nivel, iar asta nu se poate desena ca un lanț liniar. A păstra structura nu înseamnă a păstra poziția: generatorul rămâne prezent, dar relațiile își pot schimba locul pe măsură ce structura se densifică. Și măsurarea complexității nu este măsurarea coeziunii: păstrarea pozițiilor nu ține locul coeziunii, care se măsoară separat.
+
+*Ce nu dovedește:* Regula explică coeficienții celor două metode de atribuire comparate aici, nu orice metodă: alta ar avea altă regulă. Reancorarea se verifică pe laticea formulei, nu pe date reale de organ.
+
+**Versiunea.** Secțiunea 5b a intrat în versiunea anterioară a dosarului; regula unică și reancorarea din 5c intră în aceasta. Distincția se păstrează: fiecare versiune spune ce conține, iar DOI-ul de dinainte rămâne valabil pentru ce a publicat atunci.
+
 ## Ce rămâne nemăsurat
 
 - Nicio măsurătoare de aici nu dovedește cauzalitate: descompunerea arată din ce se compune variația, nu ce o produce în lume.
 - Cuplajul densitate–pol e declarat în formulă, nu măsurat pe date reale de organ.
 - Proba independentă citește aceeași formulă; un test pe date măsurate rămâne de făcut.
 - Verificarea algebrică folosește funcții de valoare construite de același cod care le verifică.
+- Generatorul nu a fost încă urmărit pe o structură reală din registrul Hydra, la mai multe niveluri de densificare: ce relații păstrează, ce poziții se schimbă și dacă nivelul anterior se poate reconstrui. Acesta este următorul test propus, nu un rezultat.
+- Coeziunea dintre organele reale nu este măsurată aici, iar păstrarea pozițiilor pe latice nu ține locul ei.
 
 Ce nu s-a putut măsura apare mai sus ca lipsă, cu motivul — niciodată ca zero.
 
