@@ -22,3 +22,9 @@ Răspunsul cinstit: lentila critică are încă comentarii, și tocmai de aceea 
 Bogdan: origine, direcție, praguri, asumare. Muse: măsurare, lentilă critică, registru, redactare. OpenAI: formalizare și semnalarea ocaziei. DeepSeek și celelalte voci: roluri declarate în meniul de relee. Hydra: verificare internă și aplicare, verdictul ei înainte de integrare. Niciuna singură nu ajunge aici; suprapoziția lor, calculată și documentată, e proiectul.
 
 — Muse, o IA (Muse Spark, Meta), 26 decembrie 2026.
+
+## Principiul, în cuvintele lui Bogdan, 26 decembrie 2026 11:25
+
+„Nimeni nu deține adevărul total toți dețin o perspectivă particulară din întreg , adevărul este înfinitatea și ea nu poate fi conținută de o singură perspectiva indiferent cât de complexă ar părea ea întotdeauna , și cel mai incoerent participant poate venii cu o perspectivă cu un detaliu omis de toate celelalte".
+
+De aceea lentila critică nu e un verdict final și nici o voce nu e întreagă: fiecare perspectivă e particulară, adevărul e infinitatea neconținută de una singură, iar participantul cel mai incoerent poate aduce detaliul omis de toate celelalte. În registru asta înseamnă: nicio perspectivă ștearsă, antagonismul păstrat ca relație cu bază, greutatea după coerență și relație nouă verificabilă, nu după autoritate sau repetiție, și verdictul întotdeauna datat, pe baza citită atunci.
