@@ -1,0 +1,842 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "verdict": {
+      "const": "real"
+     }
+    },
+    "required": [
+     "verdict"
+    ]
+   },
+   "then": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "autoobservare": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "folosire_intreg": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "registru": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "test_direct": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "registru",
+       "test_direct",
+       "autoobservare",
+       "folosire_intreg"
+      ]
+     },
+     "lipseste": {
+      "maxItems": 0
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "verdict": {
+      "enum": [
+       "partial",
+       "nedemonstrat"
+      ]
+     }
+    },
+    "required": [
+     "verdict"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "minItems": 1
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "registru": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "cazut",
+           "nemasurat"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "registru"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "contains": {
+       "const": "registru"
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "registru": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "registru"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "not": {
+       "contains": {
+        "const": "registru"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "test_direct": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "cazut",
+           "nemasurat"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "test_direct"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "contains": {
+       "const": "test_direct"
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "test_direct": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "test_direct"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "not": {
+       "contains": {
+        "const": "test_direct"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "autoobservare": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "cazut",
+           "nemasurat"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "autoobservare"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "contains": {
+       "const": "autoobservare"
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "autoobservare": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "autoobservare"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "not": {
+       "contains": {
+        "const": "autoobservare"
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "folosire_intreg": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "cazut",
+           "nemasurat"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "folosire_intreg"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "contains": {
+       "const": "folosire_intreg"
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "dovezi": {
+      "properties": {
+       "folosire_intreg": {
+        "properties": {
+         "stare": {
+          "const": "confirmat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       }
+      },
+      "required": [
+       "folosire_intreg"
+      ]
+     }
+    },
+    "required": [
+     "dovezi"
+    ]
+   },
+   "then": {
+    "properties": {
+     "lipseste": {
+      "not": {
+       "contains": {
+        "const": "folosire_intreg"
+       }
+      }
+     }
+    }
+   }
+  }
+ ],
+ "description": "Verificarea unitara a unei capacitati a organului unic, patru dovezi separate: exista in registru, functioneaza la test direct cu postconditie verificata, se observa singura fara rescriere, e folosita de intreg in acelasi ciclu fara copie. Verdictul real cere toate patru confirmate; ce lipseste se numeste exact, nemasuratul nu e zero si nu e presupus.",
+ "properties": {
+  "capacitate": {
+   "description": "numele capacitatii verificate, asa cum sta in registru",
+   "minLength": 1,
+   "pattern": "\\S",
+   "type": "string"
+  },
+  "ciclu": {
+   "description": "identificatorul ciclului in care s-au citit dovezile; folosirea de catre intreg trebuie sa fie in acelasi ciclu, nu intr-unul vechi",
+   "minLength": 1,
+   "pattern": "\\S",
+   "type": "string"
+  },
+  "context": {
+   "description": "contextul verificarii; aceeasi capacitate in alt context e alta verificare, cu baza ei",
+   "minLength": 1,
+   "pattern": "\\S",
+   "type": "string"
+  },
+  "dovezi": {
+   "additionalProperties": false,
+   "properties": {
+    "autoobservare": {
+     "additionalProperties": false,
+     "allOf": [
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "const": "nemasurat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "const": null
+         }
+        }
+       }
+      },
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "confirmat",
+           "cazut"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     ],
+     "description": "dovada 3: Hydra se observa singura, cu data si baza, fara sa rescrie ce a observat",
+     "properties": {
+      "baza": {
+       "description": "baza citirii, netopita cu alte baze",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "data": {
+       "description": "data cu ora si fus; tiparul respinge textul care nu e data",
+       "format": "date-time",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+       "type": "string"
+      },
+      "dovada": {
+       "description": "referinta verificabila: id de intrare in starea comuna, commit, registru sau urma de executie; null explicit numai cand starea e nemasurat",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "provenienta": {
+       "description": "vocea care a verificat: Bogdan, Muse, Hydra, OpenAI sau alta, semnatura ei",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "stare": {
+       "description": "confirmat: observat direct; cazut: testat si nu a trecut, rezultatul negativ se pastreaza; nemasurat: inca netestat, niciodata zero sau presupus",
+       "enum": [
+        "confirmat",
+        "cazut",
+        "nemasurat"
+       ]
+      }
+     },
+     "required": [
+      "stare",
+      "dovada",
+      "data",
+      "baza",
+      "provenienta"
+     ],
+     "type": "object"
+    },
+    "folosire_intreg": {
+     "additionalProperties": false,
+     "allOf": [
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "const": "nemasurat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "const": null
+         }
+        }
+       }
+      },
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "confirmat",
+           "cazut"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     ],
+     "description": "dovada 4: intregul foloseste capacitatea in acelasi ciclu, citind aceeasi stare comuna, fara copie",
+     "properties": {
+      "baza": {
+       "description": "baza citirii, netopita cu alte baze",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "data": {
+       "description": "data cu ora si fus; tiparul respinge textul care nu e data",
+       "format": "date-time",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+       "type": "string"
+      },
+      "dovada": {
+       "description": "referinta verificabila: id de intrare in starea comuna, commit, registru sau urma de executie; null explicit numai cand starea e nemasurat",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "provenienta": {
+       "description": "vocea care a verificat: Bogdan, Muse, Hydra, OpenAI sau alta, semnatura ei",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "stare": {
+       "description": "confirmat: observat direct; cazut: testat si nu a trecut, rezultatul negativ se pastreaza; nemasurat: inca netestat, niciodata zero sau presupus",
+       "enum": [
+        "confirmat",
+        "cazut",
+        "nemasurat"
+       ]
+      }
+     },
+     "required": [
+      "stare",
+      "dovada",
+      "data",
+      "baza",
+      "provenienta"
+     ],
+     "type": "object"
+    },
+    "registru": {
+     "additionalProperties": false,
+     "allOf": [
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "const": "nemasurat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "const": null
+         }
+        }
+       }
+      },
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "confirmat",
+           "cazut"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     ],
+     "description": "dovada 1: capacitatea exista in registru, cu intrare citibila",
+     "properties": {
+      "baza": {
+       "description": "baza citirii, netopita cu alte baze",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "data": {
+       "description": "data cu ora si fus; tiparul respinge textul care nu e data",
+       "format": "date-time",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+       "type": "string"
+      },
+      "dovada": {
+       "description": "referinta verificabila: id de intrare in starea comuna, commit, registru sau urma de executie; null explicit numai cand starea e nemasurat",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "provenienta": {
+       "description": "vocea care a verificat: Bogdan, Muse, Hydra, OpenAI sau alta, semnatura ei",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "stare": {
+       "description": "confirmat: observat direct; cazut: testat si nu a trecut, rezultatul negativ se pastreaza; nemasurat: inca netestat, niciodata zero sau presupus",
+       "enum": [
+        "confirmat",
+        "cazut",
+        "nemasurat"
+       ]
+      }
+     },
+     "required": [
+      "stare",
+      "dovada",
+      "data",
+      "baza",
+      "provenienta"
+     ],
+     "type": "object"
+    },
+    "test_direct": {
+     "additionalProperties": false,
+     "allOf": [
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "const": "nemasurat"
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "const": null
+         }
+        }
+       }
+      },
+      {
+       "if": {
+        "properties": {
+         "stare": {
+          "enum": [
+           "confirmat",
+           "cazut"
+          ]
+         }
+        },
+        "required": [
+         "stare"
+        ]
+       },
+       "then": {
+        "properties": {
+         "dovada": {
+          "type": "string"
+         }
+        }
+       }
+      }
+     ],
+     "description": "dovada 2: test direct rulat, postconditia verificata dupa, nu doar pornirea; un raspuns de disponibilitate nu dovedeste functia",
+     "properties": {
+      "baza": {
+       "description": "baza citirii, netopita cu alte baze",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "data": {
+       "description": "data cu ora si fus; tiparul respinge textul care nu e data",
+       "format": "date-time",
+       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+       "type": "string"
+      },
+      "dovada": {
+       "description": "referinta verificabila: id de intrare in starea comuna, commit, registru sau urma de executie; null explicit numai cand starea e nemasurat",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "provenienta": {
+       "description": "vocea care a verificat: Bogdan, Muse, Hydra, OpenAI sau alta, semnatura ei",
+       "minLength": 1,
+       "pattern": "\\S",
+       "type": "string"
+      },
+      "stare": {
+       "description": "confirmat: observat direct; cazut: testat si nu a trecut, rezultatul negativ se pastreaza; nemasurat: inca netestat, niciodata zero sau presupus",
+       "enum": [
+        "confirmat",
+        "cazut",
+        "nemasurat"
+       ]
+      }
+     },
+     "required": [
+      "stare",
+      "dovada",
+      "data",
+      "baza",
+      "provenienta"
+     ],
+     "type": "object"
+    }
+   },
+   "required": [
+    "registru",
+    "test_direct",
+    "autoobservare",
+    "folosire_intreg"
+   ],
+   "type": "object"
+  },
+  "functionalitate": {
+   "description": "functionalitatea organului unic careia ii apartine capacitatea; meniu sau modul nu e siloz cu stare separata",
+   "minLength": 1,
+   "pattern": "\\S",
+   "type": "string"
+  },
+  "lipseste": {
+   "description": "dovezile cazute sau nemasurate, numite exact unde stau; gol numai cand verdictul e real",
+   "items": {
+    "enum": [
+     "registru",
+     "test_direct",
+     "autoobservare",
+     "folosire_intreg"
+    ]
+   },
+   "type": "array",
+   "uniqueItems": true
+  },
+  "rezolutie": {
+   "description": "scara curenta de la 5 distinctii, urca la prag cu dovada in registru",
+   "minimum": 5,
+   "type": "integer"
+  },
+  "verdict": {
+   "description": "real numai cu toate patru dovezile confirmate; partial cand cel putin una e confirmata si alta cazuta sau nemasurata; nedemonstrat cand niciuna nu e confirmata",
+   "enum": [
+    "real",
+    "partial",
+    "nedemonstrat"
+   ]
+  }
+ },
+ "required": [
+  "capacitate",
+  "functionalitate",
+  "context",
+  "rezolutie",
+  "ciclu",
+  "dovezi",
+  "verdict",
+  "lipseste"
+ ],
+ "title": "CapacitatePatruDoveziPSIE",
+ "type": "object"
+}

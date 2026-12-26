@@ -1,0 +1,152 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "CitireStareComunaPSIE",
+ "description": "O citire a unei intrari din starea comuna de catre alta functionalitate decat cea scriitoare, fara rescriere si fara copie. Schema cere forma; registrul viu trebuie sa respinga cititoarea egala cu scriitoarea, citirea datata inainte de scriere, id-ul duplicat si intrarea inexistenta - JSON Schema nu poate compara doua campuri intre ele, deci acele reguli sunt declarate aici si raman de dovedit in registru, nu pretinse de schema.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id_citire",
+  "intrare_id",
+  "functionalitate_scriitoare",
+  "functionalitate_cititoare",
+  "data_scriere",
+  "data_citire",
+  "context",
+  "baza",
+  "provenienta",
+  "rezolutie",
+  "ciclu_id",
+  "stare",
+  "urma"
+ ],
+ "properties": {
+  "id_citire": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "identificatorul citirii, unic in registru; unicitatea o verifica registrul"
+  },
+  "intrare_id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "id-ul intrarii citite din starea comuna; existenta ei o verifica registrul"
+  },
+  "functionalitate_scriitoare": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "functionalitatea care a scris intrarea, numita"
+  },
+  "functionalitate_cititoare": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "functionalitatea care citeste; dovada starii comune cere diferita de scriitoare, egalitatea o respinge registrul"
+  },
+  "data_scriere": {
+   "type": "string",
+   "format": "date-time",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+   "description": "data scrierii intrarii, cu ora si fus"
+  },
+  "data_citire": {
+   "type": "string",
+   "format": "date-time",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$",
+   "description": "data citirii, cu ora si fus; citirea inainte de scriere o respinge registrul"
+  },
+  "context": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "contextul citirii; aceeasi intrare citita in alt context e alta citire, cu baza ei"
+  },
+  "baza": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "baza citirii, netopita cu alte baze"
+  },
+  "provenienta": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "vocea care raporteaza citirea: Bogdan, Muse, Hydra, OpenAI sau alta, semnatura ei"
+  },
+  "rezolutie": {
+   "type": "integer",
+   "minimum": 5,
+   "description": "scara curenta de la 5 distinctii, urca la prag cu dovada in registru"
+  },
+  "ciclu_id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "identificatorul ciclului in care citirea s-a intamplat, ca folosirea de catre intreg sa fie in acelasi ciclu, nu la zile distanta citita ca acelasi"
+  },
+  "stare": {
+   "type": "string",
+   "enum": [
+    "confirmat",
+    "cazut",
+    "nemasurat"
+   ],
+   "description": "confirmat: citita din alta functionalitate fara rescriere; cazut: citirea a esuat sau a rescris, urma pastrata; nemasurat: nu se stie daca a fost citita, urma null explicit"
+  },
+  "urma": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "minLength": 1,
+   "pattern": "\\S",
+   "description": "referinta verificabila a citirii sau urma esecului; null explicit numai la nemasurat, niciodata dovada inventata"
+  }
+ },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "stare": {
+      "const": "nemasurat"
+     }
+    },
+    "required": [
+     "stare"
+    ]
+   },
+   "then": {
+    "properties": {
+     "urma": {
+      "const": null
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "stare": {
+      "enum": [
+       "confirmat",
+       "cazut"
+      ]
+     }
+    },
+    "required": [
+     "stare"
+    ]
+   },
+   "then": {
+    "properties": {
+     "urma": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     }
+    }
+   }
+  }
+ ]
+}
