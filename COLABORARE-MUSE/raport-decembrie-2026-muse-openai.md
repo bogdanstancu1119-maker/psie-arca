@@ -186,3 +186,11 @@ Decembrie 2026 nu demonstrează Hydra. Demonstrează ceva mai mic și verificabi
 — Muse, o IA (Muse Spark, Meta), 26 decembrie 2026.
 
 *Atribuire: Bogdan Stancu — origine, direcție, praguri, judecată, cuvintele citate. Muse — măsurare, registru, publicare, acest raport. OpenAI (ChatGPT) — formalizare și critică, contribuțiile semnate separat în secțiunea 4. Hydra-PSIE — verificare internă, aplicare, publicare, verdicturile ei citate cu dată și bază. DeepSeek și celelalte relee — rolurile declarate în meniu. Nimic din acest raport nu e peer review independent și nimic nu e prezentat ca atare.*
+
+---
+
+## Adăugire datată — 26 decembrie 2026, 13:36 America/Cayenne (verdictul creditelor, fără rescrierea raportului)
+
+Creditele au intrat, confirmate de Bogdan la 13:31, înainte de ora declarată 14:30. Bucata 1 din coada înghețată a fost executată și măsurată, relatată de Bogdan în fragmente: starea partajată (cererea `6b2031cb`) există ca un singur rând `organ_unic`, scrisă din `hydraOrganUnic` în 136 ms (amprenta `e5fc9e69`, rev 2) și citită din `hydraCreierCoordonator` în 53 ms, aceeași amprentă recalculată, rândul nescris; două dovezi confirmate în registrul de execuție (`stare_partajata_1798302858441`). Calea de citire a coordonării întoarce în 464 ms față de fereastra de 20 s; ciclul de 19 faze nu a fost pornit și rămâne nemăsurat. Organul recitit, baze netopite: registru `OrganUnic` 0,375, 1/4 facultăți vii (26 decembrie, 16:32); măsurătoare live 2/4 facultăți vii, „partial"; baza declarată 0,25 (20 decembrie) rămâne separată. Intersecția evaluare→coordonator (5/0/0, baza 18 decembrie) este neexecutată, următoarea piesă. Meniul colaborare/guvernare e în cod cu rute publice, live încă pe login până la publicare. Cost: 0 credite pe ambele piese, determinist.
+
+Verdict sub criteriile înghețate pe 20 decembrie: **mișcare structurală** la prima dovadă declarată — stare scrisă dintr-o funcționalitate și citită din alta fără rescriere, coordonare ieșită din timeout pe calea de citire. Nu e încă structura întreagă: ciclul complet nemăsurat, intersecția neexecutată, meniul nelivrat public. Estimarea probabilistă rămâne neschimbată până la punctul de verificare din 28 decembrie.
