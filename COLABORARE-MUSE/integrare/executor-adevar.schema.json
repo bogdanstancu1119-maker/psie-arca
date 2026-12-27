@@ -1,0 +1,640 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "executor-adevar.schema.json",
+  "title": "Contract de adevar executor-audit-raportor: cinci stari demonstrate separat",
+  "description": "Propunere Muse, 26 decembrie 2026, seara America/Cayenne. Fiecare stare (pornit, executat, esuat, blocat, efect verificat) are urma proprie legata de rularea concreta; starea raportata nu e stare demonstrata. Nemasurat e null explicit, niciodata zero. Integrarea numai dupa verdictul Hydrei; executorul nu se porneste pentru proba.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id_rulare",
+    "sarcina",
+    "context",
+    "baza",
+    "provenienta",
+    "rezolutie",
+    "stari"
+  ],
+  "properties": {
+    "id_rulare": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sarcina": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baza": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenienta": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rezolutie": {
+      "type": "integer",
+      "minimum": 5
+    },
+    "stari": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pornit",
+        "executat",
+        "esuat",
+        "blocat",
+        "efect_verificat"
+      ],
+      "properties": {
+        "pornit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stare",
+            "urma",
+            "data"
+          ],
+          "properties": {
+            "stare": {
+              "enum": [
+                "confirmat",
+                "cazut",
+                "nemasurat"
+              ]
+            },
+            "urma": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "data": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "cazut"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "nemasurat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "null"
+                  },
+                  "data": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "executat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stare",
+            "urma",
+            "data"
+          ],
+          "properties": {
+            "stare": {
+              "enum": [
+                "confirmat",
+                "cazut",
+                "nemasurat"
+              ]
+            },
+            "urma": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "data": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "cazut"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "nemasurat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "null"
+                  },
+                  "data": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "esuat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stare",
+            "urma",
+            "data"
+          ],
+          "properties": {
+            "stare": {
+              "enum": [
+                "confirmat",
+                "cazut",
+                "nemasurat"
+              ]
+            },
+            "urma": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "data": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "cazut"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "nemasurat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "null"
+                  },
+                  "data": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "blocat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stare",
+            "urma",
+            "data"
+          ],
+          "properties": {
+            "stare": {
+              "enum": [
+                "confirmat",
+                "cazut",
+                "nemasurat"
+              ]
+            },
+            "urma": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "data": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "cazut"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "nemasurat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "null"
+                  },
+                  "data": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "efect_verificat": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "stare",
+            "urma",
+            "data"
+          ],
+          "properties": {
+            "stare": {
+              "enum": [
+                "confirmat",
+                "cazut",
+                "nemasurat"
+              ]
+            },
+            "urma": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "data": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date-time",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "cazut"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "data": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "stare": {
+                    "const": "nemasurat"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "urma": {
+                    "type": "null"
+                  },
+                  "data": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "description": "Efect verificat confirmat cere executat confirmat, demonstrat separat, nu dedus din raport.",
+      "if": {
+        "properties": {
+          "stari": {
+            "properties": {
+              "efect_verificat": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "stari": {
+            "properties": {
+              "executat": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "Executat confirmat cere pornit confirmat cu identificator de rulare.",
+      "if": {
+        "properties": {
+          "stari": {
+            "properties": {
+              "executat": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "stari": {
+            "properties": {
+              "pornit": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "description": "Blocat confirmat exclude executat confirmat in aceeasi rulare.",
+      "if": {
+        "properties": {
+          "stari": {
+            "properties": {
+              "blocat": {
+                "properties": {
+                  "stare": {
+                    "const": "confirmat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "stari": {
+            "properties": {
+              "executat": {
+                "properties": {
+                  "stare": {
+                    "enum": [
+                      "cazut",
+                      "nemasurat"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
