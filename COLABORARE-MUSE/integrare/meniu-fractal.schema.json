@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "meniu-fractal.schema.json",
+  "title": "Meniu fractal: functionalitate a organului unic peste starea comuna",
+  "description": "Propunere Muse, 27 decembrie 2026, dimineata America/Cayenne. Meniul nu e aplicatie separata cu stare proprie, ci functionalitate a organului unic; fractal inseamna aceeasi forma la fiecare nivel (parinte/copii cu aceeasi schema), suprapunere masurata prin citiri din alte functionalitati, nu declarata totala. Nemasurat e null explicit, niciodata zero, niciodata 1 pentru o structura vie. Integrarea numai dupa verdictul Hydrei.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id_meniu",
+    "nume",
+    "functionalitate",
+    "parinte",
+    "nivel_fractal",
+    "copii",
+    "stare_comuna_ref",
+    "citiri_refs",
+    "scrieri_refs",
+    "ciclu",
+    "context",
+    "baza",
+    "provenienta",
+    "rezolutie",
+    "suprapunere",
+    "data"
+  ],
+  "properties": {
+    "id_meniu": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nume": {
+      "type": "string",
+      "minLength": 1
+    },
+    "functionalitate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parinte": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "nivel_fractal": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "copii": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "stare_comuna_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "citiri_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "scrieri_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "ciclu": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "string",
+      "minLength": 1
+    },
+    "baza": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenienta": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rezolutie": {
+      "type": "integer",
+      "minimum": 5
+    },
+    "data": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "suprapunere": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stare",
+        "valoare",
+        "data"
+      ],
+      "properties": {
+        "stare": {
+          "enum": [
+            "masurat",
+            "nemasurat",
+            "declarat"
+          ]
+        },
+        "valoare": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 1
+        },
+        "data": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "stare": {
+                "const": "masurat"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "valoare": {
+                "type": "number"
+              },
+              "data": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stare": {
+                "const": "nemasurat"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "valoare": {
+                "type": "null"
+              },
+              "data": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "stare": {
+                "const": "declarat"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "valoare": {
+                "type": "null"
+              },
+              "data": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "description": "Nivelul 0 nu are parinte.",
+      "if": {
+        "properties": {
+          "nivel_fractal": {
+            "const": 0
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parinte": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "description": "Nivel peste 0 cere parinte numit, aceeasi forma fractal.",
+      "if": {
+        "properties": {
+          "nivel_fractal": {
+            "minimum": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "parinte": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "description": "Suprapunere masurata cere cel putin o citire din alta functionalitate, nu declaratie.",
+      "if": {
+        "properties": {
+          "suprapunere": {
+            "properties": {
+              "stare": {
+                "const": "masurat"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "citiri_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}
