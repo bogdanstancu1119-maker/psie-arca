@@ -17,13 +17,33 @@
   ],
   "properties": {
     "id": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "de_la": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "enum": [
+          "altul",
+          "necunoscut",
+          "nespecificat",
+          "fara-tinta"
+        ]
+      }
     },
     "catre": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "enum": [
+          "altul",
+          "necunoscut",
+          "nespecificat",
+          "fara-tinta"
+        ]
+      },
+      "description": "capăt numit din registrul de organe sau domeniu explicit; gol, altul sau necunoscut nu intră în graf ca nod fantomă (P4 Hydra, 27 dec 2026)"
     },
     "tip": {
       "type": "string",
@@ -68,7 +88,8 @@
       "description": "scara curenta de la 5 distinctii, urca la prag"
     },
     "baza": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
     "data": {
       "type": "string",
@@ -77,7 +98,9 @@
       "description": "data cu ora si fus; formatul singur e adnotare in JSON Schema, tiparul respinge textul care nu e data"
     },
     "provenienta": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     }
-  }
+  },
+  "additionalProperties": false
 }
