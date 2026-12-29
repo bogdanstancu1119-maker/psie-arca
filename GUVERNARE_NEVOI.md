@@ -1,6 +1,6 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2026-12-29T20:08:07.411Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2026-12-29T20:08:48.943Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
