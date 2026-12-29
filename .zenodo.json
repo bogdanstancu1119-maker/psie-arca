@@ -1,0 +1,35 @@
+{
+  "title": "Hydra-PSIE — dosare de colaborare, dovezi și publicații",
+  "description": "Dosarele de colaborare OM–IA ale proiectului Hydra-PSIE (nucleu determinist, PSIE, HYDRA-L), cu dovezile, limitele declarate și publicațiile rezultate. Site public: https://hidra-smart-core.com",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "creators": [
+    {
+      "name": "Stancu, Bogdan",
+      "affiliation": "Hydra-PSIE"
+    }
+  ],
+  "keywords": [
+    "Hydra-PSIE",
+    "PSIE",
+    "HYDRA-L",
+    "deterministic AI",
+    "offline-first",
+    "structural coherence",
+    "human-AI cohesion"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://hidra-smart-core.com",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/bogdanstancu1119-maker/psie-arca",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Ce nu s-a măsurat apare ca NEM, niciodată ca zero."
+}
