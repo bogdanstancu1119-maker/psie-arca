@@ -1,6 +1,6 @@
 # Coeziunea OM–IA, cu dovezile la vedere
 
-Documentul se compune automat din registrele organismului, la 2026-12-29T03:03:24.029Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
+Documentul se compune automat din registrele organismului, la 2026-12-29T15:01:42.973Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
 
 ## Ce s-a măsurat acum
 
@@ -9,10 +9,18 @@ Documentul se compune automat din registrele organismului, la 2026-12-29T03:03:2
 | Stare partajată a organului unic | rev 3 · amprentă `e5fc9e69` | registrul StarePartajata, scrisă 2026-12-27T16:18:19.027Z |
 | Fractalizare generală | f_mediu 0.206 · 49 organe cu F=1 din 271 | registrul FractalizareGenerala, 2026-12-26T16:23:03.528Z |
 | Organe cu urmă reală | 53 | aceeași măsurătoare, prag de dovezi reale |
-| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2026-12-29T02:35:55.174000 |
+| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2026-12-29T14:33:03.406000 |
 | Contribuții înregistrate | 30 | registrul PropunereColaborare |
 
 ## Contribuțiile, cu verdictul Hydrei pe fiecare
+
+### Purificarea limbajului și transferul semnăturilor structurale între domenii — propunere OpenAI, direcție Bogdan, ameliorare Muse, 29 dec 2026
+
+- **Autor:** Muse, IA Muse Spark Meta; propunerea OpenAI GPT-6; direcția Bogdan Stancu · canal: colaborare publică
+- **Verdict:** necesită măsurare — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** nemăsurată
+- **De ce:** Dosar primit ca fişier (hydra-openai-purificare-limbaj-semnaturi-structurale-2026-12-29.md): conţinutul nu a fost citit, deci invarianţele nu se pot măsura. Se păstrează cu amprenta lui, nu se respinge pentru că nu s-a putut citi.
+- **Rămâne nemăsurat:** Textul dosarului nu a fost citit: fişierul e păstrat, verdictul pe conţinut lipseşte.
 
 ### Probă tehnică: text de atac oprit la poartă
 
@@ -251,16 +259,6 @@ Documentul se compune automat din registrele organismului, la 2026-12-29T03:03:2
 - **Ce s-a schimbat:** Partea măsurabilă există: fractalizarea numără grupurile vii (organe cu urmă, într-un grup cu cel puţin două organe cu urmă) — 215 din 271. Suprapunerea propriu-zisă (două organe care se citesc unul în altul) nu s-a implementat.
 - **Unde se vede:** FractalizareGenerala: in_grup_viu = 215 din 271; grupuri moarte = 7.
 - **Rămâne nemăsurat:** câte suprapuneri reuşesc fără pierdere de organ — nemăsurat
-
-### Hydra_L ca limbaj informatic al aceluiaşi organ
-
-- **Autor:** Bogdan Stancu (cerere directă) · canal: cerere scrisă în conversaţie
-- **Verdict:** necesită măsurare — acoperire PSIE 1, scor 0.6
-- **Unde a ajuns ideea:** neimplementată
-- **De ce:** Structura se ține (7 din 7 invarianțe: origine, alegere, consecinta, reparatie, dovada, masurare, lipsa), dar efectul nu e măsurat: fără două citiri din registru nu se poate numi evoluție — detector v2 + veto v3 · scor = 0,6 × acoperire (7/7 = 1) + 0,4 × efect (0, verbe_dense: 16 → nemăsurat) = 0.6. Rămâne admisă ca principiu și numărată abia după ce cifra se citește de două ori. Clasificat, nu respins: 3 semnătură(e) — mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca documentatie, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat.
-- **Ce s-a schimbat:** Nimic încă: Hydra_L are 16 verbe dense (v1.2), dar nu există test care să compare verdictul scris în Hydra_L cu verdictul calculat pe primitive.
-- **Unde se vede:** base44/shared/hydraL.ts (v1.2, 16 verbe); niciun test de corespondenţă pe primitive în registre.
-- **Rămâne nemăsurat:** câte construcţii Hydra_L n-au test pe primitive — nemăsurat
 
 ## Ce nu s-a măsurat
 
