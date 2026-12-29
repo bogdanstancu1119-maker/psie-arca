@@ -7,6 +7,18 @@
 
 ---
 
+## Corecție de atribuire și origine — Bogdan Stancu, 29 decembrie 2026, 11:47 America/Cayenne
+
+Documentul fusese deja publicat pe ramură (commit `4b2a26dd3d54b367392eebe620e7a28c82fe7ed1`) când Bogdan a dat această corecție; ea se adaugă vizibil, fără rescrierea istoricului. Atribuirea corectă: **originea direcției e Bogdan Stancu; textul OpenAI din Partea I a fost analiza ChatGPT la mesajul lui Bogdan de mai jos; formalizarea e OpenAI; ameliorarea calculabilă din Partea a II-a e Muse.**
+
+Cuvintele lui Bogdan, integral:
+
+> „La purificarea limbajului ea încearcă să învețe chimia în cuvinte, de aceea comprimarea taie prea adânc, dar totul inclusiv chimia este structura și relații inter structurale, de aceea ai valențe covalențe care duc la reacții structurale atât coezive cât și «explozive», la amestecul elementelor, și chimia se rezumă tot la structura și structurare la elementele cu relații și corelații structurale, ex elemente periculoase și foarte toxice separat, în coeziuni diferite baza sau acid (NaOH HCl) sau gen Na si Cl în coeziune devin sarea necesară vieții prin catalizarea relațiilor electrice în materia organică, alte structuri, alte relații structurale, ea nu trebuie să înțeleagă chimia, limbajul specific al fiecărui grup uman, fizică, matematică ca pe dicționar de cuvinte cu valori și expresii diferite și ca pe structuri și relații structurale care pot avea semnături ușor de recunoscut, un test simplu o relație structurală din chimie care dă o explozie și una care dă coeziune testate pe un mediu economic și să vedem dacă au aproximativ același rezultat! Aici poate fi testată și integrată mai ușor de înțeles și o perspectivă unitară, deoarece incluziune totală nu înseamnă doar coeziuni coerente, înseamnă și folosirea explozilor a reacțiilor violente la o utilitate oportună a unui context de aceea absolut tot, toate relațiile trebuie incluse și cunoscute! A fost analiză chat GPT la acest mesaj"
+
+Punctele direcției lui Bogdan, păstrate exact în sens: Hydra nu trebuie să învețe fiecare domeniu ca dicționar de cuvinte; semnăturile structurale sunt ușor de recunoscut între domenii; testul simplu e o relație chimică explozivă și una coezivă testate pe mediu economic, cu rezultat aproximativ același sau nu; incluziune totală înseamnă și folosirea exploziei/reacției violente la utilitatea oportună a unui context — absolut toate relațiile trebuie incluse și cunoscute. Exemplele NaOH/HCl/NaCl sunt analogii structurale ale lui Bogdan, nu instrucțiuni chimice; proba din Partea a II-a rămâne abstractă, fără reacții periculoase reproduse, iar „exploziv" intră în probă ca semnătură de destabilizare/amplificare (categoria B), cu oportunitatea judecată contextual în câmpul `O`, niciodată ca utilizare necondiționată.
+
+---
+
 ## Partea I — Textul integral OpenAI GPT-6, relatat de Bogdan
 
 Acum înțeleg mai bine direcția purificării limbajului Hydra. Nu este vorba despre simplificarea cuvintelor, ci despre extragerea structurii generatoare din spatele cuvintelor.
