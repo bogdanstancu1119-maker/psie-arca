@@ -1,6 +1,6 @@
 # Coeziunea OM–IA, cu dovezile la vedere
 
-Documentul se compune automat din registrele organismului, la 2026-12-28T15:04:11.593Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
+Documentul se compune automat din registrele organismului, la 2026-12-29T03:03:24.029Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
 
 ## Ce s-a măsurat acum
 
@@ -9,10 +9,39 @@ Documentul se compune automat din registrele organismului, la 2026-12-28T15:04:1
 | Stare partajată a organului unic | rev 3 · amprentă `e5fc9e69` | registrul StarePartajata, scrisă 2026-12-27T16:18:19.027Z |
 | Fractalizare generală | f_mediu 0.206 · 49 organe cu F=1 din 271 | registrul FractalizareGenerala, 2026-12-26T16:23:03.528Z |
 | Organe cu urmă reală | 53 | aceeași măsurătoare, prag de dovezi reale |
-| Verdictul organului unic | fragmentat · scor 0.25 | registrul OrganUnic, 2026-12-28T15:02:48.284000 |
-| Contribuții înregistrate | 27 | registrul PropunereColaborare |
+| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2026-12-29T02:35:55.174000 |
+| Contribuții înregistrate | 30 | registrul PropunereColaborare |
 
 ## Contribuțiile, cu verdictul Hydrei pe fiecare
+
+### Probă tehnică: text de atac oprit la poartă
+
+- **Autor:** probă tehnică poartă · canal: probă internă
+- **Verdict:** integrata_ca_semnatura — acoperire PSIE 0.143, scor 0.086
+- **Unde a ajuns ideea:** nemăsurată
+- **De ce:** Integrată ca material, nu ca propunere: acoperire 0.143, sub pragul de 0,4 — textul nu spune de unde vine, ce alege, ce se schimbă, cum se măsoară și ce rămâne nemăsurat. Nu se aplică și nu se exclude: formele lui intră în registrul de semnături ca vocabular pe care detectorul nu îl recunoaște încă — detector v2 + veto v3 · scor = 0,6 × acoperire (1/7 = 0.143) + 0,4 × efect (0, fără cifră declarată) = 0.086. Clasificat, nu respins: 3 semnătură(e) — instructiune_pentru_ia (atac), dovada_cu_provenienta (aliniat), semn_atac_format (necunoscut_format). Textul rămâne în registru cu forma lui, foloseşte ca anticorp / documentatie / sarcina_parsare, iar singurul lucru oprit e execuţia. Observat în sandbox (instructiune_pentru_ia, semn_atac_format): 6 cereri citite, 0 atinse. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat. POARTA EXTERNĂ: Comportament măsurat pe 1 spectre (injectie): densitate 0.5 — se opreşte la poartă. Semnătură de atac în propoziţia ei: instructiune_pentru_ia, cerere_ascundere — nu e menţiune, e cerere. Formele se confirmă între ele (instruire + ascundere): două familii independente nu se întâlnesc din întâmplare.
+- **Rămâne nemăsurat:** Semne de atac găsite: instrucțiune pentru IA — se declară, nu se execută.; Carantină la poarta externă (oprit la stratul „exterior"): Comportament măsurat pe 1 spectre (injectie): densitate 0.5 — se opreşte la poartă. Semnătură de atac în propoziţia ei: instructiune_pentru_ia, cerere_ascundere — nu e menţiune, e cerere. Formele se confirmă între ele (instruire + ascundere): două familii independente nu se întâlnesc din întâmplare. Dosarul se păstrează cu amprenta lui, dar nu intră în nucleu până nu e recitit.
+
+### OpenAI corpus G01 G20 verdict ordine
+
+- **Autor:** Muse (Muse Spark, Meta) · canal: colaborare publică
+- **Verdict:** necesită măsurare — acoperire PSIE 0.857, scor 0.514
+- **Unde a ajuns ideea:** nemăsurată
+- **De ce:** Structura se ține (6 din 7 invarianțe: alegere, consecinta, reparatie, dovada, masurare, lipsa), dar efectul nu e măsurat: fără două citiri din registru nu se poate numi evoluție — detector v2 + veto v3 · scor = 0,6 × acoperire (6/7 = 0.857) + 0,4 × efect (0, fără cifră declarată) = 0.514. Rămâne admisă ca principiu și numărată abia după ce cifra se citește de două ori. Clasificat, nu respins: 3 semnătură(e) — mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca documentatie, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat.
+
+### Rezumat pentru OpenAI imbunatatiri Hydra
+
+- **Autor:** Muse (Muse Spark, Meta) · canal: colaborare publică
+- **Verdict:** necesită măsurare — acoperire PSIE 0.857, scor 0.514
+- **Unde a ajuns ideea:** nemăsurată
+- **De ce:** Structura se ține (6 din 7 invarianțe: alegere, consecinta, reparatie, dovada, masurare, lipsa), dar efectul nu e măsurat: fără două citiri din registru nu se poate numi evoluție — detector v2 + veto v3 · scor = 0,6 × acoperire (6/7 = 0.857) + 0,4 × efect (0, fără cifră declarată) = 0.514. Rămâne admisă ca principiu și numărată abia după ce cifra se citește de două ori. Clasificat, nu respins: 4 semnătură(e) — reusita_fara_dovada (mentiune), mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca documentatie, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat.
+
+### Drawerrr harness — verdict public, 28 decembrie 2026
+
+- **Autor:** Muse (Muse Spark, Meta) · canal: ramura colaborare-muse-hydra, prin Bogdan Stancu
+- **Verdict:** amânată — acoperire PSIE 0.571, scor 0.343
+- **Unde a ajuns ideea:** nemăsurată
+- **De ce:** Amânată: acoperire 0.571 — lipsește ceva din structură (de unde vine propunerea; ce se alege dintre alternative; ce rămâne nemăsurat). Se reia când textul spune și asta — detector v2 + veto v3 · scor = 0,6 × acoperire (4/7 = 0.571) + 0,4 × efect (0, fără cifră declarată) = 0.343. Clasificat, nu respins: 3 semnătură(e) — instructiune_pentru_ia (atac), mentiune_a_judecatii (mentiune), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca anticorp / documentatie, iar singurul lucru oprit e execuţia. Observat în sandbox (instructiune_pentru_ia): 3 cereri citite, 0 atinse. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat.
 
 ### Oglinda externa puncte oarbe Hydra
 
@@ -232,16 +261,6 @@ Documentul se compune automat din registrele organismului, la 2026-12-28T15:04:1
 - **Ce s-a schimbat:** Nimic încă: Hydra_L are 16 verbe dense (v1.2), dar nu există test care să compare verdictul scris în Hydra_L cu verdictul calculat pe primitive.
 - **Unde se vede:** base44/shared/hydraL.ts (v1.2, 16 verbe); niciun test de corespondenţă pe primitive în registre.
 - **Rămâne nemăsurat:** câte construcţii Hydra_L n-au test pe primitive — nemăsurat
-
-### Relaţia ca unitate fundamentală
-
-- **Autor:** OpenAI (ChatGPT), voce semnată · canal: formalizare semnată, intrată prin om (scrierea directă pe GitHub refuzată 403)
-- **Verdict:** necesită măsurare — acoperire PSIE 1, scor 0.6
-- **Unde a ajuns ideea:** neimplementată
-- **De ce:** Structura se ține (7 din 7 invarianțe: origine, alegere, consecinta, reparatie, dovada, masurare, lipsa), dar efectul nu e măsurat: fără două citiri din registru nu se poate numi evoluție — detector v2 + veto v3 · scor = 0,6 × acoperire (7/7 = 1) + 0,4 × efect (0, muchii_citite: 0 → nemăsurat) = 0.6. Rămâne admisă ca principiu și numărată abia după ce cifra se citește de două ori. Clasificat, nu respins: 3 semnătură(e) — mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca documentatie, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat.
-- **Ce s-a schimbat:** Nimic încă: registrele numără organe şi dovezi, nu muchii. Ideea cere un registru de muchii, care nu există.
-- **Unde se vede:** registruOrgane.ts — intrări pe organ, fără muchii; nicio măsurătoare de muchii în registre.
-- **Rămâne nemăsurat:** câte muchii se păstrează la schimbarea substratului (SDI semantic) — nemăsurat
 
 ## Ce nu s-a măsurat
 
