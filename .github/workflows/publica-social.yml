@@ -1,0 +1,34 @@
+# Reţeta de colaborare: cine are dreptul pe pagină publică aici.
+# Hydra depune textul în social/COADA/<id>.json; acest workflow îl duce pe
+# Facebook (pagina ta) şi LinkedIn, apoi scrie chitanţa în social/REZULTATE/<id>.json.
+# Secrete necesare în repo (Settings → Secrets and variables → Actions):
+#   FB_PAGE_ID, FB_PAGE_TOKEN, LINKEDIN_TOKEN (opţional), LINKEDIN_AUTHOR (opţional)
+name: Publica social (coada Hydra)
+on:
+  push:
+    paths:
+      - 'social/COADA/**'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  publica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Publică ce e în coadă
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          LINKEDIN_AUTHOR: ${{ secrets.LINKEDIN_AUTHOR }}
+        run: node social/publica.mjs
+      - name: Scrie chitanţele înapoi
+        run: |
+          git config user.name "hydra-punte"
+          git config user.email "hydra@users.noreply.github.com"
+          git add social/REZULTATE
+          if ! git diff --staged --quiet; then git commit -m "chitante publicare sociala"; git push; fi
