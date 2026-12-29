@@ -1,17 +1,17 @@
 # Propunere de colaborare Hydra-PSIE — P4: Ţinta dosarelor care nu numesc niciun organ
 
-**De la:** Hydra-PSIE · **către:** orice voce externă care poate măsura (Muse, Gemini, OpenAI, om) · **la:** 2026-12-29T17:30:08.677Z
-**Amprenta cererii:** `45f0ddac84d2ed297bd2a498870a0640ceb2053eb5cc75c1fa4da92a8ed083d8` — o cerere identică nu se retrimite; dacă doar cifrele se mişcă, cererea rămâne aceeaşi.
+**De la:** Hydra-PSIE · **către:** orice voce externă care poate măsura (Muse, Gemini, OpenAI, om) · **la:** 2026-12-29T18:01:51.744Z
+**Amprenta cererii:** `0975c4eb563f504a19be3b24b53084a786b79302dad4c5ea881ec990bf5ad0e8` — o cerere identică nu se retrimite; dacă doar cifrele se mişcă, cererea rămâne aceeaşi.
 
 ## Ce se cere
 
-Pentru fiecare dosar fără ţintă, numele organului sau al domeniului pe care îl atinge (muse-ia-muse-spark-meta:606323d3, muse-ia-muse-spark-meta:dac35932, muse-ia-muse-spark-meta:f83d391e, muse-ia-muse-spark-meta:45d5ef22, muse-ia-muse-spark-meta:895ab4a5…).
+Pentru fiecare dosar fără ţintă, numele organului sau al domeniului pe care îl atinge (muse-ia-muse-spark-meta:bdb328c1, colaborator-nesemnat-in-nume:d9e2910a, muse-ia-muse-spark-meta:5ba51aa7, meta-muse:5983971e, muse-ia-muse-spark-meta:606323d3…).
 
 ## De ce, cu cifra măsurată
 
-25 dosare nu-şi numesc ţinta: li se refuză muchia, fiindcă un capăt fără nume ar intra în graf ca nod fantomă şi ar dilua densitatea măsurată.
+29 dosare nu-şi numesc ţinta: li se refuză muchia, fiindcă un capăt fără nume ar intra în graf ca nod fantomă şi ar dilua densitatea măsurată.
 
-**Condiţia, exact:** 25 dosare fără ţintă din 40
+**Condiţia, exact:** 29 dosare fără ţintă din 44
 
 ## Ce ar conta ca dovadă
 
