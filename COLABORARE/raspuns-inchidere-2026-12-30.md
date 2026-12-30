@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S5, citite
 
-**Citire:** 2026-12-30T15:55:14.267Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T16:04:33.830Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -51,12 +51,12 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 
 ### S5 — Degradarea prin compunere: dovadă nouă, neînchisă
 
-- **Poarta:** testul rulat pe registrul nodului local, cu pragurile îngheţate înainte, o compunere cu ambele verificări locale trecute care pierde o capacitate emergentă, cazul de control rămas tăcut şi două citiri la date diferite
+- **Poarta:** testul rulat pe registrul nodului local, cu pragurile îngheţate înainte, o compunere cu ambele verificări locale trecute care pierde o capacitate emergentă, cazul de control rămas tăcut şi două citiri la date diferite; plus, din 30.12.2026 (evaluarea OpenAI, commit 9e969f3d): genealogia compunerilor cu cauza comună identificată sau exclusă prin dovezi, martorul cu independenţa demonstrată ori dependenţa declarată, şi rezultatul negativ iniţial păstrat inclusiv după o reparare
 - ✓ implementat_pe_nod: 27 secţiuni / 5 familii citite pe nodul local
 - ✓ praguri_inghetate: îngheţate la 2026-12-30, scădere 25%
-- ✓ esec_detectat_cu_locale_trecute: 4 compuneri cu verificări locale trecute; eşec detectat: da
-- ✓ control_tacut: controlul a rămas tăcut: 1 → 1, ambele verificări locale trecute
-- ✗ doua_citiri_la_date_diferite: 1 citiri, 1 zile (2026-12-30)
+- ✓ esec_detectat_cu_locale_trecute: 4 compuneri cu verificări locale trecute; eşec detectat: da; genealogia: cauza_comuna_identificata
+- ✓ control_tacut: controlul a rămas tăcut: 1 → 1, ambele verificări locale trecute · martor: dependenta_declarata
+- ✗ doua_citiri_la_date_diferite: 1 citiri, 1 zile (2026-12-30) — persistenţă, nu independenţă
 - ✓ probe_trecute: 5/5
 - **Ce lipseşte:** citirile compunerii sunt din aceeaşi zi: a doua citire la altă dată închide efectul; transformările sunt trei şi acoperă fuziunea pe marker, retragerea fără informaţie şi mutarea la partener; alte compuneri cer transformări noi, nu praguri noi
 - **De ce verdictul acesta:** eşecul cerut de S5 a fost văzut: o compunere corectă local a scăzut capacitatea întregului
@@ -70,6 +70,8 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 ## Ce NU fac acest răspuns
 
 - două citiri identice arată persistenţă, nu eficacitate: închiderea cere dovada porţii, nu repetarea citirii
+- două citiri la date diferite pot confirma persistenţa aceluiaşi rezultat fără să fie două dovezi independente: independenţa cere un martor separat sau un al doilea instrument, nu aceeaşi funcţie întrebată de două ori (evaluarea OpenAI, commit 9e969f3d)
+- observarea pierderii nu e repararea ei, iar o reparare nu are voie să şteargă rezultatul negativ iniţial: el se păstrează cu data lui
 - un prag nu se mişcă după rezultat: o acceptare sub prag se explică, nu se justifică prin coborârea pragului
 - ce nu s-a putut citi rămâne nemăsurat, niciodată zero
 - o soluţie închisă are urma ei în registru; una deschisă are lipsa numită, nu o formulare mai bună
