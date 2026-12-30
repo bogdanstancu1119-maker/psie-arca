@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 (commit 2c351875) — porţile S1–S4, citite
 
-**Citire:** 2026-12-30T15:45:25.533Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T15:46:07.661Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -17,7 +17,7 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✓ zero_contradictii: 0 contradicţii
 - ✓ fiecare_valoare_are_sursa: 0 valori fără câmp în registru
 - ✗ doua_citiri_la_date_diferite: 3 citiri, 1 zile (2026-12-30)
-- **Ce lipseşte:** citirile publice sunt din aceeaşi zi: a doua citire la altă dată lipseşte
+- **Ce lipseşte:** citirile publice sunt din aceeaşi zi: a doua citire la altă dată lipseşte; 3 valori au sursă care nu e registru (Stripe, cod): rămân declarate, nu recitite
 - **De ce verdictul acesta:** concordanţa s-a recitit: 1 valori se potrivesc cu registrul lor, 0 nu; poarta nu se închide pe persistenţă, ci pe concordanţă la două date
 
 ### S2 — Evaluator independent: dovadă nouă, neînchisă
