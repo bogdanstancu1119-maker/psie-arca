@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S5, citite
 
-**Citire:** 2026-12-30T16:04:33.830Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T16:05:04.167Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -57,7 +57,7 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✓ esec_detectat_cu_locale_trecute: 4 compuneri cu verificări locale trecute; eşec detectat: da; genealogia: cauza_comuna_identificata
 - ✓ control_tacut: controlul a rămas tăcut: 1 → 1, ambele verificări locale trecute · martor: dependenta_declarata
 - ✗ doua_citiri_la_date_diferite: 1 citiri, 1 zile (2026-12-30) — persistenţă, nu independenţă
-- ✓ probe_trecute: 5/5
+- ✓ probe_trecute: 9/9
 - **Ce lipseşte:** citirile compunerii sunt din aceeaşi zi: a doua citire la altă dată închide efectul; transformările sunt trei şi acoperă fuziunea pe marker, retragerea fără informaţie şi mutarea la partener; alte compuneri cer transformări noi, nu praguri noi
 - **De ce verdictul acesta:** eşecul cerut de S5 a fost văzut: o compunere corectă local a scăzut capacitatea întregului
 
