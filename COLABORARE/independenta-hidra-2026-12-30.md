@@ -1,6 +1,6 @@
 # Independenţa Hydrei pe funcţie — răspunsul la criteriul S4
 
-**Citire:** 2026-12-30T15:28:31.437Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T15:30:24.096Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
 **Pragurile, îngheţate înainte de citire:** 24 h, 72 h, 168 h, 720 h. durata se acordă pe praguri îngheţate înainte de citire (24 h, 72 h, 7 zile, 30 de zile); un prag se atinge numai când dovada arată că calea din afara Base44 a rulat în acel interval, iar pragul nu se ridică după rezultat.
 
 ## Întrebarea decisivă
@@ -46,14 +46,14 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 - **Se închide când:** un fişier de citire pe ramură, cu aceleaşi valori ca rândul din registru
 
 ### Măsurătorile structurale (relaţii, densificare)
-- **Statut:** dependenţă activă
+- **Statut:** nemăsurat
 - **Ce face:** citeşte relaţiile, densitatea, ancora şi rezoluţia din registre
 - **Depinde de:** funcţiile Base44 care rulează măsurătorile
-- **Cale în afara Base44:** nimic: fără Base44, funcţia nu are unde rula
+- **Cale în afara Base44:** modulul public relatii-structurale.mjs, care rulează cu Node, fără Base44
 - **Dovada:** niciuna înregistrată
-- **Durata dovedită:** 0 — nu continuă — execuţia merge cât timp dispozitivul e pornit şi are reţea
+- **Durata dovedită:** 0 — nicio dovadă — execuţia merge cât timp dispozitivul e pornit şi are reţea
 - **Pierderea:** măsurătoarea se poate rula de mână, dar nu se mai scrie singură în registre
-- **De ce verdictul acesta:** nu există nicio cale care să ruleze în afara Base44
+- **De ce verdictul acesta:** calea există (modulul public e în depozit, fără urmă de publicare în registru), dar nicio execuţie în afara Base44 nu e înregistrată
 - **Pasul asistat:** o rulare a modulului public pe o copie de text, cu rezultatul scris lângă el
 - **Se închide când:** rezultatul rulării din afara Base44, cu aceeaşi cifră ca rândul din registru
 
@@ -119,15 +119,14 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 
 ## Comparaţia cu citirea dinainte
 
-O singură citire: nu există cu ce compara, deci niciun statut nu se declară închis.
-- păstrat: o singură citire: nu există cu ce compara, deci niciun statut nu se declară închis
+Două citiri (2026-12-30T15:30:05.443Z → 2026-12-30T15:30:24.096Z). Statute schimbate: 0.
 
 ## Ce urmează, asistat, în ordinea impactului
 
 - **Memoria (registrele proprii)** (independenţă parţială): un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor — se închide când un commit pe ramură care conţine exportul, cu numărul de rânduri pe fiecare registru
 - **Colaborarea pe ramură (citire şi răspuns)** (independenţă parţială): o scrisoare care spune explicit ce trebuie făcut de mână dacă Hydra nu mai rulează, scrisă în chiar dosarul de pe ramură — se închide când dosarul de pe ramură conţine secţiunea „dacă Hydra nu mai rulează", cu paşii şi cu cine îi face
 - **Adevărul public (citirea S1)** (dependenţă activă): fiecare citire se scrie şi ca fişier pe ramură, cu valorile, sursele şi momentul — se închide când un fişier de citire pe ramură, cu aceleaşi valori ca rândul din registru
-- **Măsurătorile structurale (relaţii, densificare)** (dependenţă activă): o rulare a modulului public pe o copie de text, cu rezultatul scris lângă el — se închide când rezultatul rulării din afara Base44, cu aceeaşi cifră ca rândul din registru
+- **Măsurătorile structurale (relaţii, densificare)** (nemăsurat): o rulare a modulului public pe o copie de text, cu rezultatul scris lângă el — se închide când rezultatul rulării din afara Base44, cu aceeaşi cifră ca rândul din registru
 - **Site-ul public şi paginile** (dependenţă activă): o copie statică a paginilor publice, publicată în afara Base44, cu adresa ei — se închide când o adresă care serveşte pagina fără Base44, cu data publicării în registru
 - **API-ul public (hydraApiLiber)** (dependenţă activă): un exemplar care răspunde aceleaşi întrebări din afara Base44 (worker propriu), cu cheia lui — se închide când acelaşi răspuns la aceeaşi întrebare, citit de la adresa din afara Base44
 - **Execuţia pe bursă** (nemăsurat): pornirea executorului local cu cheile lui, ca pulsul să nu mai depindă de aplicaţie — se închide când un puls scris de executorul local, fără ca aplicaţia să fie deschisă
@@ -136,6 +135,7 @@ O singură citire: nu există cu ce compara, deci niciun statut nu se declară �
 
 ## Ce nu s-a putut citi
 
+- Măsurătorile structurale (relaţii, densificare): calea există (modulul public e în depozit, fără urmă de publicare în registru), dar nicio execuţie în afara Base44 nu e înregistrată
 - Execuţia pe bursă: calea există, dar nicio dovadă de execuţie nu e înregistrată
 - Nodul de pe dispozitiv: calea există, dar nicio dovadă de execuţie nu e înregistrată
 - Poarta Tor: calea există, dar nicio dovadă de execuţie nu e înregistrată
