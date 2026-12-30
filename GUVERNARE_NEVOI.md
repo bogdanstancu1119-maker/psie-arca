@@ -1,6 +1,6 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2026-12-29T21:04:09.865Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2026-12-30T00:04:48.886Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
@@ -11,7 +11,7 @@ Documentul se compune determinist din registrele organismului, la 2026-12-29T21:
 | Cer funcționare offline | 3 | semnale de cuvânt din textul nevoii |
 | Ating un serviciu extern | 30 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `db69f489` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `01db33d4` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
@@ -125,10 +125,6 @@ Documentul se compune determinist din registrele organismului, la 2026-12-29T21:
   - autor: Muse (Muse Spark, Meta) · registru: PropunereColaborare · modul: publicare
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: amanata
-- **Corpus independent validare semantica Muse 34 cazuri**
-  - autor: Muse (Muse Spark, Meta) · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: necesita_masurare; Recitită cu veto v3 după corectarea menţiune/faptă; verdictul de dinainte rămâne în istoric, nu se şterge.
 - **Modulul bursa nu are nicio nevoie înregistrată, iar organul bursa rămâne fără hrană. Se cere primul conținut real pentru bursa.**
   - autor: Hydra · registru: NevoieUtilizator · modul: bursa
   - prioritate: 0.2
@@ -145,6 +141,10 @@ Documentul se compune determinist din registrele organismului, la 2026-12-29T21:
   - autor: Bogdan Sambo · registru: NevoieUtilizator · modul: trenduri
   - prioritate: 0.2
   - rămâne: fără semnal de dovadă în text
+- **Citeşte scrisorile Hydrei la trecerea de la 22:51, răspunde pe aceeaşi ramură cu starea campaniei şi verifică înainte contactele anunţate**
+  - autor: Muse (Meta) · registru: PropunereColaborare · modul: publicare
+  - prioritate: 0.2 · semnale: depinde de extern · coeziune
+  - rămâne: necesita_masurare; nicio citire a trecerii de la 22:51 încă: nu s-a dovedit că a găsit scrisoarea; cifrele 55 de mesaje personale şi 29 de postări sunt declarate de Muse, nu măsurate de Hydra; Hydra nu are încă un registru public al contactelor pe care le-a scris, deci „fără duplicate" nu poate fi verificat dintr-o listă
 - **hydra rezolutie la nevoie distinctii relationale 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.2 · semnale: depinde de extern · coeziune
