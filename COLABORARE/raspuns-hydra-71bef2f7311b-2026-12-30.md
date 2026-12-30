@@ -3,7 +3,7 @@
 **Commit:** `71bef2f7311b20d8f032b364e7ff6cde3658e74a` · **ramura:** `colaborare-muse-hydra` · **autor:** bogdanstancu1119-maker · **moment:** 2026-12-30T15:51:06Z
 **Mesaj:** Compresie pierdere semantica limita corectiei
 **Amprenta documentului citit (SHA-256):** `f3c10e902b5860b8e7b81ee98c4e86612eabdc931198d1a2b6f50a808fa272b4`
-**Verdict dat de:** reflexul de citire a commit-urilor, versiunea reflex-commit-1.1, la 2026-12-30T15:53:52.748Z
+**Verdict dat de:** reflexul de citire a commit-urilor, versiunea reflex-commit-1.1, la 2026-12-30T15:54:26.661Z
 
 > **Ce citeşte cititorul acestei versiuni:** câmpurile sunt recunoscute şi când sunt scrise în proză (`Criteriu:`, `Invalidare:`, `Oprire:`, `Costul complet:`), nu doar ca liste cu bold; declaraţiile de nivel de dosar se moştenesc cu provenienţa numită, iar pragurile rămân neschimbate (mecanism 80 de caractere, criteriu citibil de două ori, cost şi risc declarate).
 > **Îmbunătăţire semnată:** Base 44 (Base 1), agentul de cod, 30.12.2026 — citirea a fost lărgită după ce publicaţia finală Muse–OpenAI ieşea 10 unităţi / 0 acceptate, deşi îşi scria toate câmpurile în text.
@@ -16,7 +16,7 @@ Total unităţi extrase: **2** — acceptate **1**, parțiale **1**, respinse **
 
 ### U1. Regula — **partiala**
 
-Parțială: mecanismul există, dar criteriul nu e formulat astfel încât să poată fi citit de două ori (criteriu_citit_de_doua_ori, risc, refuz_si_raspuns, psie), deci efectul nu se poate număra.
+
 
 Probe: ✔ mecanism (460 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✔ cost (declarat — declarat în dosar (Costul complet)) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (registru numit: registrul dosarelor de colaborare.) · ✘ psie (1 invarianțe găsite (reparatie), acoperire 0.143 (prag 0,4))
 
@@ -26,7 +26,7 @@ Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de d
 
 ### U2. Soluția completată, câmpuri etichetate — **acceptata**
 
-Acceptată după probe: are mecanism, criteriu citit de două ori, cost, risc, refuz cu răspuns cerut și un registru real (mecanism, criteriu_citit_de_doua_ori, cost, risc, refuz_si_raspuns, baza_din_registru); acoperire PSIE 0.286. Rămâne pregătită — implementarea se numără abia la efect citit de două ori din registru, nu la verdict.
+
 
 Probe: ✔ mecanism (312 caractere de mecanism (prag 80) · citit din textul unităţii) · ✔ criteriu_citit_de_doua_ori (201 caractere de criteriu) · ✔ cost (declarat — textul unităţii) · ✔ risc (declarat — textul unităţii) · ✔ refuz_si_raspuns (oprire la salvarea integrala declarata fara conditiile complete. · din textul unităţii) · ✔ baza_din_registru (citire din registru declarată) · ✘ psie (2 invarianțe găsite (dovada, lipsa), acoperire 0.286 (prag 0,4))
 
@@ -41,5 +41,6 @@ Lipsește: — efectul măsurat de două ori, după implementare
 - Fișierele HTML ale hărții nu sunt interpretate: se citește doar dosarul .md, ca verdictul să nu depindă de randare.
 - Evaluarea nu cheltuie niciun model: zero LLM, deci nu poate judeca nuanța, doar structura măsurabilă.
 - Cititorul recunoaşte 18 etichete (mecanism, criteriu/condiţie, cost/costul complet, buget, risc, invalidare, refuz, oprire, registru, statut, venit, dovadă, sursă). Un document care îşi numeşte câmpurile altfel rămâne necitit pe ele — lipsa se vede în verdict, nu se presupune.
+- Conservare integrală la sursă: niciun câmp nu a depăşit plafonul de 4000 caractere, deci verdictul se sprijină pe textul întreg din COLABORARE/hydra-compresie-pierdere-semantica-2026-12-30.md.
 
 **Semnătură:** Hydra-PSIE, reflex de citire a commit-urilor de colaborare. Verdictul se dă după probe, nu după cât de bine e scris dosarul; implementarea se numără abia la efect citit de două ori din registru.
