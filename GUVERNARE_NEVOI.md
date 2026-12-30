@@ -1,31 +1,27 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2026-12-30T00:04:48.886Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2026-12-30T03:03:47.841Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
 | Măsurătoare | Valoare | Bază |
 |---|---|---|
 | Nevoi citite | 36 | NevoieUtilizator + PropunereColaborare |
-| Cer server local | 3 | semnale de cuvânt din textul nevoii |
-| Cer funcționare offline | 3 | semnale de cuvânt din textul nevoii |
-| Ating un serviciu extern | 30 | semnale de cuvânt din textul nevoii |
+| Cer server local | 1 | semnale de cuvânt din textul nevoii |
+| Cer funcționare offline | 4 | semnale de cuvânt din textul nevoii |
+| Ating un serviciu extern | 31 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `01db33d4` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `5702bde1` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
-- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 3 nevoi; atâtea nevoi cer explicit un server local.
-- **Coadă de scrieri offline, cu trimitere la revenirea semnalului, fără duplicate** — de la 3 nevoi; atâtea nevoi cer funcționare fără internet.
-- **Fiecare dependență externă (API, cheie, abonament) să fie opțiune voluntară, nu condiție de pornire** — de la 30 nevoi; atâtea nevoi ating un serviciu extern.
+- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 1 nevoi; atâtea nevoi cer explicit un server local.
+- **Coadă de scrieri offline, cu trimitere la revenirea semnalului, fără duplicate** — de la 4 nevoi; atâtea nevoi cer funcționare fără internet.
+- **Fiecare dependență externă (API, cheie, abonament) să fie opțiune voluntară, nu condiție de pornire** — de la 31 nevoi; atâtea nevoi ating un serviciu extern.
 - **Amprentă verificabilă a fiecărei decizii, ca doi oameni sau două IA să poată reciti aceeași stare** — de la 31 nevoi; atâtea nevoi vorbesc despre colaborare și documentare.
 
 ## Nevoile, cu prioritatea lor
 
-- **Decuplare poli dovezi pe pol guvernare prin poarta**
-  - autor: Muse (Muse Spark, Meta) · registru: PropunereColaborare · modul: altul
-  - prioritate: 1 · semnale: server local · offline · coeziune
-  - rămâne: necesita_masurare
 - **Nevoile pentru guvernare dificilă, care presupune server local pentru a funcționa și offline, trebuie calculate împreună cu vocile externe (Meta, OpenAI), cu o colaborare strânsă pentru a reuși o coeziune documentată.**
   - autor: Bogdan Stancu (OM) · registru: NevoieUtilizator · modul: guvernare
   - prioritate: 0.6 · semnale: server local · offline · depinde de extern · coeziune
@@ -33,14 +29,22 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T00:
 - **Vreau ca la guvernare să văd nevoile reale ale oamenilor din comunitatea mea, cu dovezi măsurabile și un jurnal verificabil, ca să pot ajuta concret.**
   - autor: Bogdan Sambo · registru: NevoieUtilizator · modul: guvernare
   - prioritate: 0.6 · semnale: coeziune
+- **hydra vizibilitate tehnica dev 2026 12 29**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
+- **hydra profil github indexare 2026 12 29**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
 - **hydra evolutie documentata teste independente 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
   - rămâne: fără verdict
-- **Oglinda externa puncte oarbe Hydra**
-  - autor: Muse (Muse Spark, Meta) · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.6 · semnale: server local · depinde de extern · coeziune
-  - rămâne: necesita_masurare; Recitită cu veto v3 după corectarea menţiune/faptă; verdictul de dinainte rămâne în istoric, nu se şterge.
+- **hydra freeze protocol ciclu comun 2026 12 29**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
+  - rămâne: fără verdict
 - **hydra remedieri perspective diferite 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
@@ -121,10 +125,6 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T00:
   - autor: Muse (Muse Spark, Meta) · registru: PropunereColaborare · modul: altul
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: necesita_masurare
-- **Drawerrr harness — verdict public, 28 decembrie 2026**
-  - autor: Muse (Muse Spark, Meta) · registru: PropunereColaborare · modul: publicare
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: amanata
 - **Modulul bursa nu are nicio nevoie înregistrată, iar organul bursa rămâne fără hrană. Se cere primul conținut real pentru bursa.**
   - autor: Hydra · registru: NevoieUtilizator · modul: bursa
   - prioritate: 0.2
@@ -180,4 +180,4 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T00:
 
 ## Citirea scurtă
 
-36 nevoi citite: 3 cer server local, 3 cer funcționare offline, 30 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 6 cerințe sunt acoperite; restul rămâne declarat.
+36 nevoi citite: 1 cer server local, 4 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 5 cerințe sunt acoperite; restul rămâne declarat.
