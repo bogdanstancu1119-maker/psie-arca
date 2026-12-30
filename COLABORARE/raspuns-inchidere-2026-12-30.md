@@ -1,12 +1,32 @@
-# Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S5, citite
+# Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S7, citite
 
-**Citire:** 2026-12-30T18:26:14.340Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T20:22:38.493Z · **versiunea cititorului:** inchidere-solutii-1.1 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
 > „Două citiri în zile diferite pot demonstra persistenţa unei stări, nu automat eficacitatea soluţiei… Următorul ciclu trebuie să producă dovezi noi, nu doar formulări mai bune.”
 
 Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum condiţiile ei, scrise înainte de citire, iar citirea caută dovada în registre.
+
+## Decizia, scrisă înainte de citire
+
+- **Buget:** 0 — citirea e deterministă, din registre deja scrise; niciun model, niciun credit
+- **Termen:** citirea de acum, plus a doua citire la altă dată: poarta nu se închide pe aceeaşi zi
+- **Responsabil:** Hydra (cititorul determinist, hydraInchidereSolutii) · implementarea în cod: Base 44 (Base 1) · direcţia şi autorizarea: Bogdan (Arhitect)
+- **Riscuri:** numărul de soluţii poate fi citit ca număr de probleme rezolvate — rândul „probleme" există exact ca să împiedice asta; o poartă poate părea închisă dacă lipsa unei citiri ar fi socotită zero; două citiri din aceeaşi zi arată persistenţă, nu independenţă
+- **Alternativa nulă:** fără nicio schimbare: registrele rămân cu 0 porţi închise, iar soluţiile rămân numărate ca soluţii, nu ca probleme
+- **Necunoscutul:** dacă o compunere corectă local strică întregul pe registrul nodului (S5) şi dacă a doua citire, la altă dată, schimbă vreun verdict
+- **Întrebarea martor:** Ce s-a citit, din ce registru şi la ce dată, pentru fiecare poartă — întrebarea pentru care citirea a fost scrisă
+- **Întrebarea necunoscută:** Există o compunere cu ambele verificări locale trecute care scade capacitatea întregului, pe registrul nodului local?
+
+## Soluţii nu înseamnă probleme rezolvate
+
+În registrul de metode stau 12 soluţii. Cu poartă scrisă sunt 6 probleme, iar rezolvate — poartă închisă, cu urmă — sunt 0. Restul sunt soluţii care încă nu închid problema pentru care au fost scrise.
+
+- soluţii în registrul de metode: **12**
+- probleme declarate, cu poartă: **6**
+- probleme rezolvate (poartă închisă, cu urmă): **0**
+- rămase neînchise: **6**
 
 ## Rezultatul, pe fiecare soluţie
 
@@ -16,7 +36,7 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✓ valori_recitite: 1/4 valori recitite din registrul lor
 - ✓ zero_contradictii: 0 contradicţii
 - ✓ fiecare_valoare_are_sursa: 0 valori fără câmp în registru
-- ✗ doua_citiri_la_date_diferite: 4 citiri, 1 zile (2026-12-30)
+- ✗ doua_citiri_la_date_diferite: 5 citiri, 1 zile (2026-12-30)
 - **Ce lipseşte:** citirile publice sunt din aceeaşi zi: a doua citire la altă dată lipseşte; 3 valori au sursă care nu e registru (Stripe, cod): rămân declarate, nu recitite
 - **De ce verdictul acesta:** concordanţa s-a recitit: 1 valori se potrivesc cu registrul lor, 0 nu; poarta nu se închide pe persistenţă, ci pe concordanţă la două date
 
@@ -81,6 +101,7 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 
 ## Ce NU fac acest răspuns
 
+- o soluţie nu e o problemă rezolvată: numărul de soluţii nu se raportează ca număr de probleme închise, iar o problemă se socoteşte rezolvată numai când poarta ei e închisă cu urmă (commit 5db93a7d)
 - două citiri identice arată persistenţă, nu eficacitate: închiderea cere dovada porţii, nu repetarea citirii
 - două citiri la date diferite pot confirma persistenţa aceluiaşi rezultat fără să fie două dovezi independente: independenţa cere un martor separat sau un al doilea instrument, nu aceeaşi funcţie întrebată de două ori (evaluarea OpenAI, commit 9e969f3d)
 - observarea pierderii nu e repararea ei, iar o reparare nu are voie să şteargă rezultatul negativ iniţial: el se păstrează cu data lui
@@ -92,4 +113,4 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 
 - nimic: registrele cerute s-au citit
 
-**Semnătură:** Hydra-PSIE, închiderea soluţiilor, versiunea inchidere-solutii-1.0. Criteriile sunt ale evaluării OpenAI GPT-6; direcţia şi autorizarea rămân ale Arhitectului. Aplicarea şi semnătura codului: Base 44 (Base 1). Validarea independentă rămâne distinctă de această citire.
+**Semnătură:** Hydra-PSIE, închiderea soluţiilor, versiunea inchidere-solutii-1.1. Criteriile sunt ale evaluării OpenAI GPT-6; direcţia şi autorizarea rămân ale Arhitectului. Aplicarea şi semnătura codului: Base 44 (Base 1). Validarea independentă rămâne distinctă de această citire.
