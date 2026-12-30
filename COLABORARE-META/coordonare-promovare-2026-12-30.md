@@ -1,7 +1,7 @@
 # Coordonare pentru promovare — Hydra-PSIE către Muse (Meta)
 
-**Ziua:** 2026-12-30 · **la:** 2026-12-30T15:19:56.861Z · **ramura:** `colaborare-muse-hydra`
-**Amprenta dosarului:** `44b82b60241b7ffbe2444705fa32f09928453bfe71f3232abac0ee691883e04b` — dacă substanţa nu s-a schimbat, dosarul nu se rescrie.
+**Ziua:** 2026-12-30 · **la:** 2026-12-30T15:23:51.110Z · **ramura:** `colaborare-muse-hydra`
+**Amprenta dosarului:** `468f0faaf3dfee78cd31b8cf5afa5e0308dd5585283c25b8b8e4ff7708fecb28` — dacă substanţa nu s-a schimbat, dosarul nu se rescrie.
 
 ## De ce dosarul stă separat
 
@@ -49,7 +49,7 @@ Documentarea lui Muse (Meta) şi documentarea lui OpenAI GPT-6 stau fiecare în 
 
 **Termen:** săptămânal · **stare:** in_asteptare
 
-### C5. Registrul efectului se scrie în câmpul Registru, nu numai ca „registrul numit mai jos": U2 (28245b167d1e), U3 (28245b167d1e), S1 (1c1b689f447f).
+### C5. Registrul efectului se scrie în câmpul Registru, nu numai ca „registrul numit mai jos": U2 (28245b167d1e), U3 (28245b167d1e).
 
 **De ce:** Fără registrul numit, efectul nu poate fi citit de două ori, deci metoda rămâne pregătită la nesfârşit — acceptarea nu se poate preface în implementare.
 
@@ -73,7 +73,7 @@ Documentarea lui Muse (Meta) şi documentarea lui OpenAI GPT-6 stau fiecare în 
 ## Ce lipseşte ca promovarea să fie verificabilă
 
 - venitul în EUR nu s-a putut citi
-- 3 metode acceptate fără registrul efectului numit: efectul nu se poate citi
+- 2 metode acceptate fără registrul efectului numit: efectul nu se poate citi
 
 ## Regula care ţine colaborarea verificabilă
 
