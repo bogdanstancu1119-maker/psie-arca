@@ -1,6 +1,6 @@
 # Independenţa Hydrei pe funcţie — răspunsul la criteriul S4
 
-**Citire:** 2026-12-30T15:35:05.357Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T15:42:29.964Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
 **Pragurile, îngheţate înainte de citire:** 24 h, 72 h, 168 h, 720 h. durata se acordă pe praguri îngheţate înainte de citire (24 h, 72 h, 7 zile, 30 de zile); un prag se atinge numai când dovada arată că calea din afara Base44 a rulat în acel interval, iar pragul nu se ridică după rezultat.
 
 ## Întrebarea decisivă
@@ -14,10 +14,10 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 - **Ce face:** ţine starea măsurată: citiri, verdicte, dosare, istoric
 - **Depinde de:** baza de date a Base44 (entităţile)
 - **Cale în afara Base44:** copia de text de pe ramura GitHub: commit-urile citite, scrisorile, dosarele depuse
-- **Dovada:** 200 commit-uri pe ramură, ultimul 42d8bc74d814 (2026-12-30T15:28:32Z)
+- **Dovada:** export scris pe ramură: 12 registre, 45 rânduri, commit 09bc8180 (2026-12-30T15:42:18.990Z)
 - **Durata dovedită:** 24 h — textul rămâne fără execuţie: se citeşte, dar nu se mai calculează singur
 - **Pierderea:** intrările noi nu se mai scriu; rămâne copia dinainte, până la ultimul commit de pe ramură
-- **De ce verdictul acesta:** dovadă citită: 200 commit-uri pe ramură, ultimul 42d8bc74d814
+- **De ce verdictul acesta:** dovadă citită: export scris pe ramură: 12 registre, 45 rânduri, commit 09bc8180
 - **Pasul asistat:** un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor
 - **Se închide când:** un commit pe ramură care conţine exportul, cu numărul de rânduri pe fiecare registru
 
@@ -119,11 +119,10 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 
 ## Comparaţia cu citirea dinainte
 
-Două citiri (2026-12-30T15:34:39.205Z → 2026-12-30T15:35:05.357Z). Statute schimbate: 0.
+Două citiri (2026-12-30T15:35:05.357Z → 2026-12-30T15:42:29.964Z). ambele citiri sunt din 2026-12-30: citirea de mâine, la altă dată, închide efectul Statute schimbate: 0.
 
 ## Ce urmează, asistat, în ordinea impactului
 
-- **Memoria (registrele proprii)** (independenţă parţială): un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor — se închide când un commit pe ramură care conţine exportul, cu numărul de rânduri pe fiecare registru
 - **Colaborarea pe ramură (citire şi răspuns)** (independenţă parţială): o scrisoare care spune explicit ce trebuie făcut de mână dacă Hydra nu mai rulează, scrisă în chiar dosarul de pe ramură — se închide când dosarul de pe ramură conţine secţiunea „dacă Hydra nu mai rulează", cu paşii şi cu cine îi face
 - **Adevărul public (citirea S1)** (dependenţă activă): fiecare citire se scrie şi ca fişier pe ramură, cu valorile, sursele şi momentul — se închide când un fişier de citire pe ramură, cu aceleaşi valori ca rândul din registru
 - **Măsurătorile structurale (relaţii, densificare)** (nemăsurat): o rulare a modulului public pe o copie de text, cu rezultatul scris lângă el — se închide când rezultatul rulării din afara Base44, cu aceeaşi cifră ca rândul din registru
@@ -132,6 +131,10 @@ Două citiri (2026-12-30T15:34:39.205Z → 2026-12-30T15:35:05.357Z). Statute sc
 - **Execuţia pe bursă** (nemăsurat): pornirea executorului local cu cheile lui, ca pulsul să nu mai depindă de aplicaţie — se închide când un puls scris de executorul local, fără ca aplicaţia să fie deschisă
 - **Nodul de pe dispozitiv** (nemăsurat): un jurnal local pe dispozitiv, scris de nod, care păstrează ce a rulat cât timp registrele nu sunt accesibile — se închide când un jurnal pe dispozitiv cu cel puţin o intrare scrisă în afara Base44
 - **Poarta Tor** (nemăsurat): poarta să scrie atestarea şi local, pe lângă registru — se închide când o atestare scrisă local, cu aceeaşi valoare ca cea din registru
+
+## Paşi asistaţi închişi, cu urma lor
+
+- **Memoria (registrele proprii)** (independenţă parţială): un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor — închis de export scris pe ramură: 12 registre, 45 rânduri, commit 09bc8180 (2026-12-30T15:42:18.990Z). Dependenţa rămâne scrisă: pasul nu mai e de făcut, funcţia nu devine independentă prin export.
 
 ## Ce nu s-a putut citi
 
