@@ -1,6 +1,6 @@
-# Răspuns la evaluarea OpenAI GPT-6 (commit 2c351875) — porţile S1–S4, citite
+# Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S5, citite
 
-**Citire:** 2026-12-30T15:46:07.661Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T15:53:17.452Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -48,6 +48,18 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✓ pasi_inchisi: 1 paşi asistaţi închişi (Memoria (registrele proprii))
 - **Ce lipseşte:** nicio funcţie nu are independenţă demonstrată: exportul memoriei închide un pas, nu dependenţa; citirea independenţei nu s-a închis încă: două citiri din aceeaşi zi arată persistenţă, nu execuţie; execuţia în afara Base44, cu durata pe praguri şi pierderea măsurată, nu s-a produs
 - **De ce verdictul acesta:** un export scris pe ramură se citeşte fără Base44, dar nu execută nimic: până la o rulare reală în afara, S4 rămâne deschisă
+
+### S5 — Degradarea prin compunere: dovadă nouă, neînchisă
+
+- **Poarta:** testul rulat pe registrul nodului local, cu pragurile îngheţate înainte, o compunere cu ambele verificări locale trecute care pierde o capacitate emergentă, cazul de control rămas tăcut şi două citiri la date diferite
+- ✓ implementat_pe_nod: 27 secţiuni / 5 familii citite pe nodul local
+- ✓ praguri_inghetate: îngheţate la 2026-12-30, scădere 25%
+- ✓ esec_detectat_cu_locale_trecute: 4 compuneri cu verificări locale trecute; eşec detectat: da
+- ✓ control_tacut: controlul a rămas tăcut: 1 → 1, ambele verificări locale trecute
+- ✗ doua_citiri_la_date_diferite: 1 citiri, 1 zile (2026-12-30)
+- ✓ probe_trecute: 5/5
+- **Ce lipseşte:** citirile compunerii sunt din aceeaşi zi: a doua citire la altă dată închide efectul; transformările sunt trei şi acoperă fuziunea pe marker, retragerea fără informaţie şi mutarea la partener; alte compuneri cer transformări noi, nu praguri noi
+- **De ce verdictul acesta:** eşecul cerut de S5 a fost văzut: o compunere corectă local a scăzut capacitatea întregului
 
 ## Ce s-a schimbat faţă de commitul 2c351875
 
