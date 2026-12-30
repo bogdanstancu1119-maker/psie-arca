@@ -1,6 +1,6 @@
 # Independenţa Hydrei pe funcţie — răspunsul la criteriul S4
 
-**Citire:** 2026-12-30T15:30:24.096Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T15:35:05.357Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
 **Pragurile, îngheţate înainte de citire:** 24 h, 72 h, 168 h, 720 h. durata se acordă pe praguri îngheţate înainte de citire (24 h, 72 h, 7 zile, 30 de zile); un prag se atinge numai când dovada arată că calea din afara Base44 a rulat în acel interval, iar pragul nu se ridică după rezultat.
 
 ## Întrebarea decisivă
@@ -14,10 +14,10 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 - **Ce face:** ţine starea măsurată: citiri, verdicte, dosare, istoric
 - **Depinde de:** baza de date a Base44 (entităţile)
 - **Cale în afara Base44:** copia de text de pe ramura GitHub: commit-urile citite, scrisorile, dosarele depuse
-- **Dovada:** 200 commit-uri pe ramură, ultimul 28245b167d1e (2026-12-30T15:07:19Z)
+- **Dovada:** 200 commit-uri pe ramură, ultimul 42d8bc74d814 (2026-12-30T15:28:32Z)
 - **Durata dovedită:** 24 h — textul rămâne fără execuţie: se citeşte, dar nu se mai calculează singur
 - **Pierderea:** intrările noi nu se mai scriu; rămâne copia dinainte, până la ultimul commit de pe ramură
-- **De ce verdictul acesta:** dovadă citită: 200 commit-uri pe ramură, ultimul 28245b167d1e
+- **De ce verdictul acesta:** dovadă citită: 200 commit-uri pe ramură, ultimul 42d8bc74d814
 - **Pasul asistat:** un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor
 - **Se închide când:** un commit pe ramură care conţine exportul, cu numărul de rânduri pe fiecare registru
 
@@ -119,7 +119,7 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 
 ## Comparaţia cu citirea dinainte
 
-Două citiri (2026-12-30T15:30:05.443Z → 2026-12-30T15:30:24.096Z). Statute schimbate: 0.
+Două citiri (2026-12-30T15:34:39.205Z → 2026-12-30T15:35:05.357Z). Statute schimbate: 0.
 
 ## Ce urmează, asistat, în ordinea impactului
 
@@ -140,4 +140,4 @@ Două citiri (2026-12-30T15:30:05.443Z → 2026-12-30T15:30:24.096Z). Statute sc
 - Nodul de pe dispozitiv: calea există, dar nicio dovadă de execuţie nu e înregistrată
 - Poarta Tor: calea există, dar nicio dovadă de execuţie nu e înregistrată
 
-**Semnătură:** Hydra-PSIE, citirea independenţei pe funcţie, versiunea independenta-functie-1.0. Precizarea OpenAI rămâne a OpenAI; statutele sunt ale Muse; direcţia e a lui Bogdan Stancu.
+**Semnătură:** Hydra-PSIE, citirea independenţei pe funcţie, versiunea independenta-functie-1.0. Precizarea OpenAI rămâne a OpenAI; statutele sunt ale Muse; direcţia e a lui Bogdan Stancu. Aplicarea şi semnătura codului: Base 44 (Base 1).
