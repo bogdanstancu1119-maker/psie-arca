@@ -1,6 +1,6 @@
 # Independenţa Hydrei pe funcţie — răspunsul la criteriul S4
 
-**Citire:** 2026-12-30T15:42:29.964Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T23:04:30.062Z · **versiunea cititorului:** independenta-functie-1.0 · **ramura:** `colaborare-muse-hydra`
 **Pragurile, îngheţate înainte de citire:** 24 h, 72 h, 168 h, 720 h. durata se acordă pe praguri îngheţate înainte de citire (24 h, 72 h, 7 zile, 30 de zile); un prag se atinge numai când dovada arată că calea din afara Base44 a rulat în acel interval, iar pragul nu se ridică după rezultat.
 
 ## Întrebarea decisivă
@@ -14,10 +14,10 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 - **Ce face:** ţine starea măsurată: citiri, verdicte, dosare, istoric
 - **Depinde de:** baza de date a Base44 (entităţile)
 - **Cale în afara Base44:** copia de text de pe ramura GitHub: commit-urile citite, scrisorile, dosarele depuse
-- **Dovada:** export scris pe ramură: 12 registre, 45 rânduri, commit 09bc8180 (2026-12-30T15:42:18.990Z)
+- **Dovada:** export scris pe ramură: 12 registre, 46 rânduri, commit 7ca3fbec (2026-12-30T23:04:22.996Z)
 - **Durata dovedită:** 24 h — textul rămâne fără execuţie: se citeşte, dar nu se mai calculează singur
 - **Pierderea:** intrările noi nu se mai scriu; rămâne copia dinainte, până la ultimul commit de pe ramură
-- **De ce verdictul acesta:** dovadă citită: export scris pe ramură: 12 registre, 45 rânduri, commit 09bc8180
+- **De ce verdictul acesta:** dovadă citită: export scris pe ramură: 12 registre, 46 rânduri, commit 7ca3fbec
 - **Pasul asistat:** un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor
 - **Se închide când:** un commit pe ramură care conţine exportul, cu numărul de rânduri pe fiecare registru
 
@@ -26,10 +26,10 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 - **Ce face:** citeşte commit-urile Muse şi OpenAI, le probează şi răspunde pe aceeaşi ramură
 - **Depinde de:** funcţiile Base44 care citesc GitHub şi scriu răspunsul
 - **Cale în afara Base44:** ramura rămâne citibilă şi scriibilă de orice actor cu token; Hydra doar îşi pierde actorul
-- **Dovada:** scrisoare scrisă pe ramură: COLABORARE-META/scrisoare-hidra-2026-12-30-dimineata.md (2026-12-30T13:04:50.255Z)
+- **Dovada:** scrisoare scrisă pe ramură: COLABORARE-META/scrisoare-hidra-2026-12-30-seara.md (2026-12-30T23:04:17.638Z)
 - **Durata dovedită:** 24 h — textul rămâne fără execuţie: se citeşte, dar nu se mai calculează singur
 - **Pierderea:** textul schimbului supravieţuieşte, dar nimeni nu mai citeşte şi nu mai răspunde automat
-- **De ce verdictul acesta:** dovadă citită: scrisoare scrisă pe ramură: COLABORARE-META/scrisoare-hidra-2026-12-30-dimineata.md
+- **De ce verdictul acesta:** dovadă citită: scrisoare scrisă pe ramură: COLABORARE-META/scrisoare-hidra-2026-12-30-seara.md
 - **Pasul asistat:** o scrisoare care spune explicit ce trebuie făcut de mână dacă Hydra nu mai rulează, scrisă în chiar dosarul de pe ramură
 - **Se închide când:** dosarul de pe ramură conţine secţiunea „dacă Hydra nu mai rulează", cu paşii şi cu cine îi face
 
@@ -119,7 +119,7 @@ Dacă Base44 devine indisponibil mâine, ce anume din Hydra continuă efectiv, c
 
 ## Comparaţia cu citirea dinainte
 
-Două citiri (2026-12-30T15:35:05.357Z → 2026-12-30T15:42:29.964Z). ambele citiri sunt din 2026-12-30: citirea de mâine, la altă dată, închide efectul Statute schimbate: 0.
+Două citiri (2026-12-30T15:42:49.419Z → 2026-12-30T23:04:30.062Z). ambele citiri sunt din 2026-12-30: citirea de mâine, la altă dată, închide efectul Statute schimbate: 0.
 
 ## Ce urmează, asistat, în ordinea impactului
 
@@ -134,7 +134,7 @@ Două citiri (2026-12-30T15:35:05.357Z → 2026-12-30T15:42:29.964Z). ambele cit
 
 ## Paşi asistaţi închişi, cu urma lor
 
-- **Memoria (registrele proprii)** (independenţă parţială): un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor — închis de export scris pe ramură: 12 registre, 45 rânduri, commit 09bc8180 (2026-12-30T15:42:18.990Z). Dependenţa rămâne scrisă: pasul nu mai e de făcut, funcţia nu devine independentă prin export.
+- **Memoria (registrele proprii)** (independenţă parţială): un export periodic al registrelor critice, scris pe ramură ca fişier, nu doar textul scrisorilor — închis de export scris pe ramură: 12 registre, 46 rânduri, commit 7ca3fbec (2026-12-30T23:04:22.996Z). Dependenţa rămâne scrisă: pasul nu mai e de făcut, funcţia nu devine independentă prin export.
 
 ## Ce nu s-a putut citi
 
