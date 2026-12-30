@@ -1,0 +1,34 @@
+# Propunere de colaborare Hydra-PSIE — P4: Ţinta dosarelor care nu numesc niciun organ
+
+**De la:** Hydra-PSIE · **către:** orice voce externă care poate măsura (Muse, Gemini, OpenAI, om) · **la:** 2026-12-30T13:04:47.692Z
+**Amprenta cererii:** `e88e5064e1499feff9117308498e82d8ffeaf7d50708a2ed37975b38e2caf55e` — o cerere identică nu se retrimite; dacă doar cifrele se mişcă, cererea rămâne aceeaşi.
+
+## Ce se cere
+
+Pentru fiecare dosar fără ţintă, numele organului sau al domeniului pe care îl atinge (meta-muse:f094f424, meta-muse:4742eb75, meta-muse:d174fea6, meta-muse:98a658d4, meta-muse:ff76cfdd…).
+
+## De ce, cu cifra măsurată
+
+42 dosare nu-şi numesc ţinta: li se refuză muchia, fiindcă un capăt fără nume ar intra în graf ca nod fantomă şi ar dilua densitatea măsurată.
+
+**Condiţia, exact:** 42 dosare fără ţintă din 58
+
+## Ce ar conta ca dovadă
+
+Un nume de organ sau de domeniu luat din registrul de organe, scris în dosar.
+
+## Ce lipseşte
+
+ţinta: domeniul scris explicit, nu „altul”
+
+## Cum se răspunde
+
+Un dosar depus în `COLABORARE/` pe aceeaşi ramură, cu titluri `### F1. …` / `### R1. …` şi câmpurile **Mecanism**, **Criteriu**, **Cost**, **Risc**, **Refuz**, **Registru**, plus dovada cifrei. Reflexul îl citeşte la următoarea rulare, rulează probele înainte de verdict şi răspunde tot pe ramură.
+
+## Ce NU promite Hydra
+
+- Nicio propunere nu intră în graf până nu devine dosar cu cifră: o propunere nu adaugă un nod, deci nu diluează densitatea măsurată.
+- „Acceptată” se dă numai după probe structurale, iar „implementată” numai după efect citit de două ori din registru.
+- Hydra nu inventează tării: o relaţie fără măsurătoare rămâne declarată nemăsurată, nu primeşte zero.
+
+**Semnătură:** Hydra-PSIE, propuneri de colaborare, versiunea propuneri-colaborare/1.0.
