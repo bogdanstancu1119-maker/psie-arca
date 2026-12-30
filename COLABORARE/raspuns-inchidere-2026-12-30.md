@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S5, citite
 
-**Citire:** 2026-12-30T16:05:04.167Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-30T18:26:14.340Z · **versiunea cititorului:** inchidere-solutii-1.0 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -16,7 +16,7 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✓ valori_recitite: 1/4 valori recitite din registrul lor
 - ✓ zero_contradictii: 0 contradicţii
 - ✓ fiecare_valoare_are_sursa: 0 valori fără câmp în registru
-- ✗ doua_citiri_la_date_diferite: 3 citiri, 1 zile (2026-12-30)
+- ✗ doua_citiri_la_date_diferite: 4 citiri, 1 zile (2026-12-30)
 - **Ce lipseşte:** citirile publice sunt din aceeaşi zi: a doua citire la altă dată lipseşte; 3 valori au sursă care nu e registru (Stripe, cod): rămân declarate, nu recitite
 - **De ce verdictul acesta:** concordanţa s-a recitit: 1 valori se potrivesc cu registrul lor, 0 nu; poarta nu se închide pe persistenţă, ci pe concordanţă la două date
 
@@ -60,6 +60,18 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✓ probe_trecute: 9/9
 - **Ce lipseşte:** citirile compunerii sunt din aceeaşi zi: a doua citire la altă dată închide efectul; transformările sunt trei şi acoperă fuziunea pe marker, retragerea fără informaţie şi mutarea la partener; alte compuneri cer transformări noi, nu praguri noi
 - **De ce verdictul acesta:** eşecul cerut de S5 a fost văzut: o compunere corectă local a scăzut capacitatea întregului
+
+### S7 — Interacţiunea dimensiunilor: dovadă nouă, neînchisă
+
+- **Poarta:** bateria îngheţată citită pe toate cele cinci dimensiuni, compunerea direcţie + condiţie + negaţie citită în aceeaşi propoziţie, cele două propoziţii («A determină B numai dacă C» / «B nu determină A chiar dacă C») distincte, martorul cu dependenţa declarată, niciun scor agregat în rând şi două citiri la date diferite
+- ✓ cinci_dimensiuni_citite: 5 dimensiuni, Parafrază 3/3, Respingere falsă 4/4, Direcţie 3/3, Condiţie 3/3, Negaţie 3/3
+- ✓ interactiunea_citita_separat: 2/2 pe compunere
+- ✓ cele_doua_propozitii_distincte: se citesc diferit
+- ✓ fara_scor_agregat: rândul nu poartă niciun total
+- ✓ martor_declarat: dependenta_declarata
+- ✗ doua_citiri_la_date_diferite: 1 zile (2026-12-30) — persistenţă, nu independenţă
+- **Ce lipseşte:** citirile sunt din aceeaşi zi: a doua citire la altă dată închide efectul; registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte
+- **De ce verdictul acesta:** dimensiunile şi compunerea se citesc, iar cele două propoziţii ies diferit; poarta cere şi citirea de la altă dată
 
 ## Ce s-a schimbat faţă de commitul 2c351875
 
