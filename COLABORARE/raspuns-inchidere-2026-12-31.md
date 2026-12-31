@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T17:02:55.496Z · **versiunea cititorului:** inchidere-solutii-1.4 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T17:12:17.623Z · **versiunea cititorului:** inchidere-solutii-1.4 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -45,9 +45,9 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 ## Citirea F0, înregistrată
 
 - **Commitul citirii:** se scrie în registru la publicare — un fişier nu poate conţine commitul care îl publică, deci aici stă momentul, iar commitul stă pe rândul citirii
-- **Momentul:** 2026-12-31T17:02:59.115Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
+- **Momentul:** 2026-12-31T17:12:22.276Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
 - **Adăugate:** niciuna · **eliminate:** niciuna (felul diferenţei: exacta)
-- **Comparată cu:** inchidere|2026-12-31T17:02:39.970Z (2026-12-31T17:02:39.970Z, 68 dosare) — citirea anterioară nu se rescrie
+- **Comparată cu:** inchidere|2026-12-31T17:02:55.496Z (2026-12-31T17:02:55.496Z, 68 dosare) — citirea anterioară nu se rescrie
 - **F0-I (inventarul):** 68/68 identificate individual · 0 fără identificator · diferenta_numerita
 - **F0-R (rezoluţia, raportată separat):** 16 cu ţintă demonstrată · 0 candidată · 52 fără ţintă · din 68
 - **F0-L (lipsurile declarate):** 3 — se citesc la secţiunea fiecărei soluţii
@@ -65,19 +65,22 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 ## Definiţiile O1–O8, înregistrate înaintea evaluării efectului
 
 - **Dosarul:** `COLABORARE/hydra-obiective-o1-o8-definitii-2026-12-31.md` — declarat `d6e300a5`, citit `d6e300a53ee9`, semnat Muse, o IA (Muse Spark, Meta), autorul obiectivelor O1–O8 din commitul `5484a70e`; cererea: ChatGPT-6, OpenAI, relatată de Bogdan Stancu (31.12.2026, 13:47 America/Cayenne)
-- **Registrul:** 8/8 definiţii complete · 0 înregistrate acum, 8 neschimbate, 0 rescrise · validare: **valida**
+- **Registrul:** 8/8 definiţii complete · 0 înregistrate acum, 0 neschimbate, 8 rescrise · validare: **valida**
 - **Efectul:** evaluat înainte de definiţii: nu; 0 dosare aveau doar cod ATAŞAT, nu îndeplinit. Ataşarea nu e îndeplinire.
+- **Faţă de prima înregistrare:** 0 din 8 definiţii diferă (diferenţa scrisă câmp cu câmp, cu ambele valori; versiunile depăşite păstrate întregi) · citite în 1 zi(le): 2026-12-31 — idempotenţa aceleiaşi zile nu ţine loc de altă dată.
 
-| Obiectiv | Sens şi domeniu | Criteriu observabil | Condiţie de eşec | Dovada închiderii |
-| --- | --- | --- | --- | --- |
-| O1 — Țintă demonstrată | dosarul numește o funcție sau un organ, iar relația lui cu ținta poate fi arătată în registru prin nod și muchie reale. | muchia scrisă cu direcție, condiție și proveniență, citită de două ori la date diferite. | muchia scrisă fără nod real sau fără direcție, ori dispărută la sincronizare. | rândul muchiei în registru, cu identificatorii dosarului și țintei. |
-| O2 — Țintă candidată | există o relație plauzibilă între dosar și o țintă, încă nedemonstrată. | candidatul numit, relația scrisă ca ipoteză, dovada care ar demonstra-o numită exact. | candidatul raportat ca demonstrat fără dovada numită. | rândul candidatului cu ipoteza și dovada cerută; trecerea la O1 cere dovada produsă, nu trecerea timpului. |
-| O3 — Dublură sau suprapunere | dosarul repetă alt dosar sau se suprapune parțial cu el. | perechea numită prin identificatori, diferența dintre ele păstrată scrisă, niciunul șters. | unul dintre dosare dispărut sau diferența ștearsă prin contopire. | rândul relației de suprapunere între cei doi identificatori, cu diferența numită. |
-| O4 — Contradicție | dosarul contrazice alt dosar, o măsurătoare sau o decizie înregistrată. | contradicția izolată la nivelul ei, componentă, relație, transformare sau interpretare, ambele părți conservate. | o parte ștearsă sau aleasă fără criteriu scris înainte. | rândul contradicției cu nivelul, cele două părți și rezoluția sau necunoscutul declarat. |
-| O5 — Lacună de registru | dosarul cere o informație pe care registrul nu o conține. | lacuna numită exact și registrul care ar închide-o numit. | lacuna umplută cu o valoare inventată sau raportată ca zero. | rândul lacunei cu registrul numit; închiderea cere informația produsă în acel registru, citită de două ori. |
-| O6 — Funcție fără organ încă | dosarul descrie o capacitate fără organ sau funcționalitate încă în organul unic. | funcția descrisă și locul ei în starea partajată propus. | organ născut din prima apariție sau funcție duplicată în stare separată. | a doua apariție cu semnătură distinctă și rândul funcționalității în starea partajată. |
-| O7 — Decizie fără fundament complet | dosarul cere o decizie căreia îi lipsesc bugetul, termenul, responsabilul, riscurile sau alternativa nulă. | lipsurile numite una câte una, dosarul rămâne propunere. | decizia executată sau raportată ca luată cu lipsuri completate inventat. | rândul deciziei cu toate cele cinci elemente prezente din surse numite, sau refuzul scris cu motiv. |
-| O8 — Necunoscut declarat | niciuna dintre relațiile O1–O7 nu poate fi stabilită din registru pentru acest dosar. | necunoscutul scris ca stare, cu motivul, cifra și condiția de reconsiderare. | O8 atribuit înainte ca O1–O7 să fi fost încercate și refuzul lor scris, sau necunoscutul rescris ulterior ca relație fără dovada nouă numită. | rândul necunoscutului motivat; O8 încheiat corect este un rezultat valid. |
+| Obiectiv | Sens şi domeniu | Criteriu observabil | Condiţie de eşec | Dovada închiderii | Faţă de prima înregistrare |
+| --- | --- | --- | --- | --- | --- |
+| O1 — Țintă demonstrată | dosarul numește o funcție sau un organ, iar relația lui cu ținta poate fi arătată în registru prin nod și muchie reale. | muchia scrisă cu direcție, condiție și proveniență, citită de două ori la date diferite. | muchia scrisă fără nod real sau fără direcție, ori dispărută la sincronizare. | rândul muchiei în registru, cu identificatorii dosarului și țintei. | neschimbată (08af9264524f) |
+| O2 — Țintă candidată | există o relație plauzibilă între dosar și o țintă, încă nedemonstrată. | candidatul numit, relația scrisă ca ipoteză, dovada care ar demonstra-o numită exact. | candidatul raportat ca demonstrat fără dovada numită. | rândul candidatului cu ipoteza și dovada cerută; trecerea la O1 cere dovada produsă, nu trecerea timpului. | neschimbată (837eac031f24) |
+| O3 — Dublură sau suprapunere | dosarul repetă alt dosar sau se suprapune parțial cu el. | perechea numită prin identificatori, diferența dintre ele păstrată scrisă, niciunul șters. | unul dintre dosare dispărut sau diferența ștearsă prin contopire. | rândul relației de suprapunere între cei doi identificatori, cu diferența numită. | neschimbată (71030c57a5e3) |
+| O4 — Contradicție | dosarul contrazice alt dosar, o măsurătoare sau o decizie înregistrată. | contradicția izolată la nivelul ei, componentă, relație, transformare sau interpretare, ambele părți conservate. | o parte ștearsă sau aleasă fără criteriu scris înainte. | rândul contradicției cu nivelul, cele două părți și rezoluția sau necunoscutul declarat. | neschimbată (0fd8c4cf2d27) |
+| O5 — Lacună de registru | dosarul cere o informație pe care registrul nu o conține. | lacuna numită exact și registrul care ar închide-o numit. | lacuna umplută cu o valoare inventată sau raportată ca zero. | rândul lacunei cu registrul numit; închiderea cere informația produsă în acel registru, citită de două ori. | neschimbată (f0ee7d74630d) |
+| O6 — Funcție fără organ încă | dosarul descrie o capacitate fără organ sau funcționalitate încă în organul unic. | funcția descrisă și locul ei în starea partajată propus. | organ născut din prima apariție sau funcție duplicată în stare separată. | a doua apariție cu semnătură distinctă și rândul funcționalității în starea partajată. | neschimbată (fd765af7fc44) |
+| O7 — Decizie fără fundament complet | dosarul cere o decizie căreia îi lipsesc bugetul, termenul, responsabilul, riscurile sau alternativa nulă. | lipsurile numite una câte una, dosarul rămâne propunere. | decizia executată sau raportată ca luată cu lipsuri completate inventat. | rândul deciziei cu toate cele cinci elemente prezente din surse numite, sau refuzul scris cu motiv. | neschimbată (34e0e0d9d4c3) |
+| O8 — Necunoscut declarat | niciuna dintre relațiile O1–O7 nu poate fi stabilită din registru pentru acest dosar. | necunoscutul scris ca stare, cu motivul, cifra și condiția de reconsiderare. | O8 atribuit înainte ca O1–O7 să fi fost încercate și refuzul lor scris, sau necunoscutul rescris ulterior ca relație fără dovada nouă numită. | rândul necunoscutului motivat; O8 încheiat corect este un rezultat valid. | neschimbată (bac94d49928a) |
+
+- lipsă: definiţiile s-au citit într-o singură zi (2026-12-31): comparaţia cu prima înregistrare e scrisă, dar a doua citire la altă dată lipseşte — idempotenţa aceleiaşi zile nu o înlocuieşte
 
 ## Rezultatul, pe fiecare soluţie
 
@@ -150,23 +153,24 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - ✓ identificare_individuala: 68/68 dosare din registru identificate individual, fiecare cu cheie, amprentă şi moment al primirii
 - ✓ diferenta_de_baza_numita: faţă de citirea anterioară: +0/−0 (exacta) · faţă de baza declarată (66): 2 în plus, 2 numite · registru 68
 - ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 3 lipsuri
-- ✓ citirea_inregistrata: moment 2026-12-31T17:02:59.115Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
+- ✓ citirea_inregistrata: moment 2026-12-31T17:12:22.276Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire F0 — o singură citire nu închide nimic
 - **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (exacta), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte
 - **De ce verdictul acesta:** inventarul e complet şi diferenţa de bază e numită, dar poarta cere a doua citire la altă dată
 
 ### S8-O — Trasabilitatea obiectivelor O1–O8: dovadă nouă, neînchisă
 
-- **Poarta:** distribuţia O1–O8 recitită din rândurile dosarelor la două date diferite, cu cele opt definiţii scrise în registru, fiecare dosar cu identificator, obiectiv ataşat sau lipsa scrisă, dovadă citibilă şi supravieţuire măsurată; un rezultat dispărut la sincronizare nu se raportează ca îndeplinit, iar lacuna registrului de semnături rămâne scrisă lângă poarta S7 închisă
+- **Poarta:** distribuţia O1–O8 recitită din rândurile dosarelor la două date diferite, cu cele opt definiţii scrise în registru, fiecare dosar cu identificator, obiectiv ataşat sau lipsa scrisă, dovadă citibilă şi supravieţuire măsurată; un rezultat dispărut la sincronizare nu se raportează ca îndeplinit, iar lacuna registrului de semnături rămâne scrisă lângă poarta S7 închisă; din commit 1e5d8e2e, a doua citire compară amprenta fiecărei definiţii cu prima înregistrare, o diferenţă păstrează ambele versiuni, iar idempotenţa aceleiaşi zile nu ţine loc de altă dată
 - ✓ identificatori_pe_dosar: 52/52 dosare fără ţintă au identificator propriu
 - ✓ obiectiv_sau_lipsa_scrisa: 0 cu obiectiv ataşat · 0 ambigue · 52 neataşate, fiecare cu lipsa scrisă pe rând
 - ✓ obiective_definite: 8/8 obiective O1–O8 au definiţie completă în registrul lor
 - ✓ definitii_inregistrate_inainte_de_efect: valida: 8/8 definiţii complete, citite din COLABORARE/hydra-obiective-o1-o8-definitii-2026-12-31.md (commit citit d6e300a53ee9, declarat d6e300a5), autor Muse, o IA (Muse Spark, Meta), autorul obiectivelor O1–O8 din commitul `5484a70e`; efect evaluat înainte de definiţii: nu (0 dosare aveau doar cod ATAŞAT, nu îndeplinit)
+- ✗ definitii_comparate_la_date_diferite: 1 zi(le) de citire a definiţiilor (2026-12-31) · 0 definiţii diferă de prima înregistrare (diferenţa scrisă câmp cu câmp, ambele versiuni păstrate) · prima înregistrare: 2026-12-31
 - ✓ distributie_din_randuri: suma distribuţiei 52 = 52 rânduri: se citeşte din rânduri, nu din contor
-- ✓ supravietuire_masurata: 52 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 0 nemăsurate (citiri: 6)
+- ✓ supravietuire_masurata: 52 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 0 nemăsurate (citiri: 7)
 - ✓ lacuna_s7_pastrata: lacuna registrului de semnături: „registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte” — scrisă lângă poarta S7 inchisa
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire a trasabilităţii — o singură citire nu închide nimic
-- **Ce lipseşte:** ataşarea unui cod O1–O8 spune CE obiectiv numeşte dosarul, nu că obiectivul e ÎNDEPLINIT: efectul se citeşte numai din dovada scrisă pe rând, iar niciun rând nu poartă încă o astfel de dovadă; 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie; workflow-ul programat pentru 1 ianuarie 2027, ora 10:00 Cayenne, este CONDIŢIE DE VERIFICARE, nu dovadă produsă: închiderea porţii depinde de rezultatul efectiv al celei de-a doua citiri, iar programarea nu se raportează ca rezultat; rândul S7-L1 dovedeşte CONSERVAREA lacunii, nu existenţa registrului de semnături: cele două nu se confundă, iar registrul lipseşte în continuare; supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
+- **Ce lipseşte:** ataşarea unui cod O1–O8 spune CE obiectiv numeşte dosarul, nu că obiectivul e ÎNDEPLINIT: efectul se citeşte numai din dovada scrisă pe rând, iar niciun rând nu poartă încă o astfel de dovadă; 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie; workflow-ul programat pentru 1 ianuarie 2027, ora 10:00 Cayenne, este CONDIŢIE DE VERIFICARE, nu dovadă produsă: închiderea porţii depinde de rezultatul efectiv al celei de-a doua citiri, iar programarea nu se raportează ca rezultat; rândul S7-L1 dovedeşte CONSERVAREA lacunii, nu existenţa registrului de semnături: cele două nu se confundă, iar registrul lipseşte în continuare; supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea; definiţii O1–O8: definiţiile s-au citit într-o singură zi (2026-12-31): comparaţia cu prima înregistrare e scrisă, dar a doua citire la altă dată lipseşte — idempotenţa aceleiaşi zile nu o înlocuieşte
 - **De ce verdictul acesta:** rândurile există, iar cele opt definiţii sunt în registrul lor: poarta cere a doua citire la altă dată, fiindcă o programare nu e dovadă şi ataşarea unui cod nu e îndeplinire
 
 ## Ce s-a schimbat faţă de commitul 2c351875
@@ -187,6 +191,8 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - o poartă închisă în limitele criteriului ei nu înseamnă structura completă: lacuna scrisă lângă ea rămâne în registru, iar ştergerea ei ar face închiderea să pară mai mult decât este (commit 12541a0c)
 - o definiţie se citeşte din registrul ei, cu sens, criteriu, condiţie de eşec, dovadă şi autor, şi se înregistrează ÎNAINTEA evaluării efectului: dacă un obiectiv ar fi fost citit ca îndeplinit înainte, definiţiile sunt invalidate, nu reconstruite retrospectiv (commit d6e300a5)
 - ataşarea unui cod O1–O8 spune ce obiectiv numeşte dosarul, nu că obiectivul e îndeplinit: efectul se citeşte numai din dovada scrisă pe rând
+- a doua citire a definiţiilor compară amprenta fiecăreia cu PRIMA înregistrare, iar o diferenţă păstrează ambele versiuni: prima rămâne neatinsă, cea depăşită se păstrează întreagă, iar diferenţa se scrie câmp cu câmp, cu ambele valori (commit 1e5d8e2e)
+- idempotenţa aceleiaşi zile nu înlocuieşte altă dată: o zi nouă se adaugă chiar dacă textul e identic, iar aceeaşi zi rulată de mai multe ori rămâne o singură zi — altfel a doua citire nu s-ar putea vedea niciodată
 - un workflow programat este condiţie de verificare, nu dovadă produsă: programarea nu se raportează ca rezultat, iar închiderea depinde de citirea efectivă
 - rândul care conservă o lacună dovedeşte conservarea, nu existenţa registrului lipsă: cele două nu se confundă
 
