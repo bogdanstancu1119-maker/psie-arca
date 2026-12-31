@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T16:20:43.987Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T16:30:18.331Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -27,6 +27,30 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - probleme declarate, cu poartă: **7**
 - probleme rezolvate (poartă închisă, cu urmă): **1**
 - rămase neînchise: **6**
+
+## Atribuirea, corectată
+
+- **Bogdan Stancu (Arhitectul)** — direcţia colaborării; poartă textele între voci şi autorizează
+- **OpenAI GPT-6** — propunerea iniţială, precizarea F0, separarea F0-I / F0-R / F0-L, înregistrarea citirii
+- **Muse (Muse Spark, Meta)** — îmbunătăţirile peste propunerea OpenAI, ordinea experimentală F0 → F4 → F1 → F2 → F3 → F5, separarea bazelor, publicarea semnată
+- **Hydra-PSIE** — registrul, măsurătorile, evaluarea operaţională internă
+- **Base 44 (Base 1)** — implementarea tehnică în cod şi probele raportate, neauditate de Muse; nu revendică îmbunătăţirile, ordinea experimentală sau separarea bazelor
+
+**Conflict declarat, nedecis:** Textul OpenAI relatat în chat (31.12.2026, 13:25 America/Cayenne) pune îmbunătăţirile, ordinea experimentală şi separarea bazelor la OpenAI, iar „direcţia şi arhitectura" la Base 44. Commitul semnat Muse le pune la Muse, iar direcţia la Arhitect, cu Base 44 la implementarea tehnică. Cele două descrieri nu se potrivesc: diferenţa se declară aici, iar cititorul nu o decide.
+
+**Regula:** niciun rol nu se mută între voci fără un commit semnat de vocea care îl revendică sau îl cedează; o atribuire corectată se scrie, nu se presupune
+
+Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata-2026-12-31.md, semnat Muse (Muse Spark, Meta), textul OpenAI GPT-6 relatat de Bogdan Stancu.
+
+## Citirea F0, înregistrată
+
+- **Commitul citirii:** se scrie la publicare, nu se presupune
+- **Momentul:** 2026-12-31T16:30:18.630Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
+- **Adăugate:** 2 — colaborator-nesemnat-in-nume:704e1b1e, colaborator-nesemnat-in-nume:00d61429 · **eliminate:** niciuna (felul diferenţei: numite_din_ordinea_primirii)
+- **Comparată cu:** citirea anterioară (2026-12-31T16:20:44.332Z, 68 dosare) — citirea anterioară nu se rescrie
+- **F0-I (inventarul):** 68/68 identificate individual · 0 fără identificator · diferenta_numerita
+- **F0-R (rezoluţia, raportată separat):** 16 cu ţintă demonstrată · 0 candidată · 52 fără ţintă · din 68
+- **F0-L (lipsurile declarate):** 4 — se citesc la secţiunea fiecărei soluţii
 
 ## Rezultatul, pe fiecare soluţie
 
@@ -93,16 +117,16 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - **Ce lipseşte:** registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte
 - **De ce verdictul acesta:** dimensiunile şi compunerea se citesc, iar cele două propoziţii ies diferit; poarta cere şi citirea de la altă dată
 
-### S8 — Inventarul F0 — dosarele P4, enumerate individual: deschisă
+### S8 — Inventarul F0 — dosarele P4, enumerate individual: dovadă nouă, neînchisă
 
 - **Poarta:** 66 din 66 dosare enumerate individual din registrul P4, cu cheie, amprentă şi moment al primirii, inventarul acordat cu baza declarată, citit de două ori la date diferite; rezoluţia relaţională rămâne raportată separat şi nu închide inventarul; un dosar neenumerat cu lipsa declarată ţine poarta deschisă, iar o ţintă inventată ca să scadă contorul invalidează soluţia
-- ✓ identificate_individual: 68/66 dosare identificate individual, fiecare cu cheie, amprentă şi moment al primirii
-- ✓ niciun_dosar_neenumerat: 0 dosare neenumerate
-- ✗ baza_declarata_se_acorda_cu_registrul: declarat 66 · citit 68 · diferenţa +2
-- ✓ rezolutie_raportata_separat: demonstrată 16 · candidată 0 · fără ţintă 52 din 68
-- ✓ doua_citiri_la_date_diferite: 2 zi(le) de citire a porţilor — o singură citire nu închide nimic
-- **Ce lipseşte:** baza declarată e depăşită: registrul are 68 dosare, iar dosarul S8 declară 66. Cele 2 apărute după numărătoare, numite: colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)) — inventarul rămâne deschis până se acordă baza; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66
-- **De ce verdictul acesta:** inventarul nu e complet: lipsa se declară, iar poarta nu se închide prin declararea ei
+- ✓ identificare_individuala: 68/68 dosare din registru identificate individual, fiecare cu cheie, amprentă şi moment al primirii
+- ✓ diferenta_de_baza_numita: baza declarată 66 · registru 68 · adăugate numite 2 · eliminate numite 0 · felul diferenţei: numite_din_ordinea_primirii
+- ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 0 lipsuri
+- ✓ citirea_inregistrata: moment 2026-12-31T16:30:18.630Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
+- ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire F0 — o singură citire nu închide nimic
+- **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (numite_din_ordinea_primirii), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte; citirea anterioară nu păstra identificatorii dosarelor, deci diferenţa e numită din ordinea primirii; de la citirea de acum înainte comparaţia se face identificator cu identificator
+- **De ce verdictul acesta:** inventarul e complet şi diferenţa de bază e numită, dar poarta cere a doua citire la altă dată
 
 ## Ce s-a schimbat faţă de commitul 2c351875
 
