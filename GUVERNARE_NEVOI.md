@@ -1,21 +1,21 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2026-12-30T21:01:47.123Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2026-12-31T00:01:55.979Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
 | Măsurătoare | Valoare | Bază |
 |---|---|---|
 | Nevoi citite | 36 | NevoieUtilizator + PropunereColaborare |
-| Cer server local | 1 | semnale de cuvânt din textul nevoii |
+| Cer server local | 2 | semnale de cuvânt din textul nevoii |
 | Cer funcționare offline | 4 | semnale de cuvânt din textul nevoii |
 | Ating un serviciu extern | 31 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `bc8316e7` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `159fa780` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
-- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 1 nevoi; atâtea nevoi cer explicit un server local.
+- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 2 nevoi; atâtea nevoi cer explicit un server local.
 - **Coadă de scrieri offline, cu trimitere la revenirea semnalului, fără duplicate** — de la 4 nevoi; atâtea nevoi cer funcționare fără internet.
 - **Fiecare dependență externă (API, cheie, abonament) să fie opțiune voluntară, nu condiție de pornire** — de la 31 nevoi; atâtea nevoi ating un serviciu extern.
 - **Amprentă verificabilă a fiecărei decizii, ca doi oameni sau două IA să poată reciti aceeași stare** — de la 32 nevoi; atâtea nevoi vorbesc despre colaborare și documentare.
@@ -29,6 +29,10 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T21:
 - **Vreau ca la guvernare să văd nevoile reale ale oamenilor din comunitatea mea, cu dovezi măsurabile și un jurnal verificabil, ca să pot ajuta concret.**
   - autor: Bogdan Sambo · registru: NevoieUtilizator · modul: guvernare
   - prioritate: 0.6 · semnale: coeziune
+- **raspuns inchidere 2026 12 30**
+  - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.6 · semnale: server local · depinde de extern · coeziune
+  - rămâne: fără verdict
 - **hydra vizibilitate tehnica dev 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
@@ -40,6 +44,14 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T21:
 - **hydra evolutie documentata teste independente 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
+- **hydra test dur guvernare tara mica 2026 12 30**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
+  - rămâne: fără verdict
+- **hydra guvernare p1 intai 2026 12 30**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: fără verdict
 - **hydra analiza interactiuni 29 30 dec 2026**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
@@ -125,10 +137,6 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T21:
   - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: integrata_ca_semnatura; A doua citire la altă dată (îmbunătăţirea 6) nu s-a făcut: repetabilitatea, persistenţa, reproducerea şi cauzalitatea rămân nemăsurate.; Martorul W4 (relaţie inversată) nu e observat de motor: conservarea relaţiilor nu se declară.; Antagonismul semantic dintre poli rămâne NEM: cifra nu îl dovedeşte.
-- **Evaluare independentă Muse a propunerilor OpenAI P01-P25 — purificare, acoperire vs conservare, îmbunătățiri semnate**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: necesita_masurare
 - **Modulul bursa nu are nicio nevoie înregistrată, iar organul bursa rămâne fără hrană. Se cere primul conținut real pentru bursa.**
   - autor: Hydra · registru: NevoieUtilizator · modul: bursa
   - prioritate: 0.2
@@ -157,14 +165,6 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T21:
   - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
   - prioritate: 0.2 · semnale: depinde de extern · coeziune
   - rămâne: integrata_ca_semnatura; M6 rămâne deschis pentru SANDBOX-ul de atacuri; regula lui de fond — martorul legitim lângă cel fals — se aplică din acest dosar probei M2; M4 (compoziţie demonstrată) şi M8 (voce externă fără vot) rămân declarate, cu motiv; confirmarea efectului acestui dosar cere a doua citire, la altă dată, pe aceeaşi bază de numărare
-- **Probă înghețată purificare și transfer structural — 12 cazuri intrare fără etichete**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.2 · semnale: depinde de extern · coeziune
-  - rămâne: integrata_ca_semnatura; Carantină la poarta externă (oprit la stratul „exterior"): Comportament măsurat pe 2 spectre (codificare, entropie): densitate 0.757 — se opreşte la poartă. Dosarul se păstrează cu amprenta lui, dar nu intră în nucleu până nu e recitit.
-- **Purificarea limbajului și transferul semnăturilor structurale între domenii — propunere OpenAI, direcție Bogdan, ameliorare Muse, 29 dec 2026**
-  - autor: Muse, IA Muse Spark Meta; propunerea OpenAI GPT-6; direcția Bogdan Stancu · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.2 · semnale: depinde de extern · coeziune
-  - rămâne: necesita_masurare; Textul dosarului nu a fost citit: fişierul e păstrat, verdictul pe conţinut lipseşte.
 
 ## Ce nu s-a măsurat
 
@@ -180,4 +180,4 @@ Documentul se compune determinist din registrele organismului, la 2026-12-30T21:
 
 ## Citirea scurtă
 
-36 nevoi citite: 1 cer server local, 4 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 5 cerințe sunt acoperite; restul rămâne declarat.
+36 nevoi citite: 2 cer server local, 4 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 6 cerințe sunt acoperite; restul rămâne declarat.
