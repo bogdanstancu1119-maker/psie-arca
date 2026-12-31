@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T17:02:39.970Z · **versiunea cititorului:** inchidere-solutii-1.4 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T17:02:55.496Z · **versiunea cititorului:** inchidere-solutii-1.4 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -45,9 +45,9 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 ## Citirea F0, înregistrată
 
 - **Commitul citirii:** se scrie în registru la publicare — un fişier nu poate conţine commitul care îl publică, deci aici stă momentul, iar commitul stă pe rândul citirii
-- **Momentul:** 2026-12-31T17:02:44.528Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
+- **Momentul:** 2026-12-31T17:02:59.115Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
 - **Adăugate:** niciuna · **eliminate:** niciuna (felul diferenţei: exacta)
-- **Comparată cu:** inchidere|2026-12-31T17:01:03.246Z (2026-12-31T17:01:03.246Z, 68 dosare) — citirea anterioară nu se rescrie
+- **Comparată cu:** inchidere|2026-12-31T17:02:39.970Z (2026-12-31T17:02:39.970Z, 68 dosare) — citirea anterioară nu se rescrie
 - **F0-I (inventarul):** 68/68 identificate individual · 0 fără identificator · diferenta_numerita
 - **F0-R (rezoluţia, raportată separat):** 16 cu ţintă demonstrată · 0 candidată · 52 fără ţintă · din 68
 - **F0-L (lipsurile declarate):** 3 — se citesc la secţiunea fiecărei soluţii
@@ -65,7 +65,7 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 ## Definiţiile O1–O8, înregistrate înaintea evaluării efectului
 
 - **Dosarul:** `COLABORARE/hydra-obiective-o1-o8-definitii-2026-12-31.md` — declarat `d6e300a5`, citit `d6e300a53ee9`, semnat Muse, o IA (Muse Spark, Meta), autorul obiectivelor O1–O8 din commitul `5484a70e`; cererea: ChatGPT-6, OpenAI, relatată de Bogdan Stancu (31.12.2026, 13:47 America/Cayenne)
-- **Registrul:** 8/8 definiţii complete · 0 înregistrate acum, 0 neschimbate, 8 rescrise · validare: **valida**
+- **Registrul:** 8/8 definiţii complete · 0 înregistrate acum, 8 neschimbate, 0 rescrise · validare: **valida**
 - **Efectul:** evaluat înainte de definiţii: nu; 0 dosare aveau doar cod ATAŞAT, nu îndeplinit. Ataşarea nu e îndeplinire.
 
 | Obiectiv | Sens şi domeniu | Criteriu observabil | Condiţie de eşec | Dovada închiderii |
@@ -150,7 +150,7 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - ✓ identificare_individuala: 68/68 dosare din registru identificate individual, fiecare cu cheie, amprentă şi moment al primirii
 - ✓ diferenta_de_baza_numita: faţă de citirea anterioară: +0/−0 (exacta) · faţă de baza declarată (66): 2 în plus, 2 numite · registru 68
 - ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 3 lipsuri
-- ✓ citirea_inregistrata: moment 2026-12-31T17:02:44.528Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
+- ✓ citirea_inregistrata: moment 2026-12-31T17:02:59.115Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire F0 — o singură citire nu închide nimic
 - **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (exacta), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte
 - **De ce verdictul acesta:** inventarul e complet şi diferenţa de bază e numită, dar poarta cere a doua citire la altă dată
@@ -163,7 +163,7 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - ✓ obiective_definite: 8/8 obiective O1–O8 au definiţie completă în registrul lor
 - ✓ definitii_inregistrate_inainte_de_efect: valida: 8/8 definiţii complete, citite din COLABORARE/hydra-obiective-o1-o8-definitii-2026-12-31.md (commit citit d6e300a53ee9, declarat d6e300a5), autor Muse, o IA (Muse Spark, Meta), autorul obiectivelor O1–O8 din commitul `5484a70e`; efect evaluat înainte de definiţii: nu (0 dosare aveau doar cod ATAŞAT, nu îndeplinit)
 - ✓ distributie_din_randuri: suma distribuţiei 52 = 52 rânduri: se citeşte din rânduri, nu din contor
-- ✓ supravietuire_masurata: 52 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 0 nemăsurate (citiri: 5)
+- ✓ supravietuire_masurata: 52 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 0 nemăsurate (citiri: 6)
 - ✓ lacuna_s7_pastrata: lacuna registrului de semnături: „registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte” — scrisă lângă poarta S7 inchisa
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire a trasabilităţii — o singură citire nu închide nimic
 - **Ce lipseşte:** ataşarea unui cod O1–O8 spune CE obiectiv numeşte dosarul, nu că obiectivul e ÎNDEPLINIT: efectul se citeşte numai din dovada scrisă pe rând, iar niciun rând nu poartă încă o astfel de dovadă; 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie; workflow-ul programat pentru 1 ianuarie 2027, ora 10:00 Cayenne, este CONDIŢIE DE VERIFICARE, nu dovadă produsă: închiderea porţii depinde de rezultatul efectiv al celei de-a doua citiri, iar programarea nu se raportează ca rezultat; rândul S7-L1 dovedeşte CONSERVAREA lacunii, nu existenţa registrului de semnături: cele două nu se confundă, iar registrul lipseşte în continuare; supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
