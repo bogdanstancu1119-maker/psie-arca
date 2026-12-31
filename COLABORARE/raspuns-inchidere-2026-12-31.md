@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T16:30:18.331Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T16:30:54.889Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -44,13 +44,13 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 
 ## Citirea F0, înregistrată
 
-- **Commitul citirii:** se scrie la publicare, nu se presupune
-- **Momentul:** 2026-12-31T16:30:18.630Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
-- **Adăugate:** 2 — colaborator-nesemnat-in-nume:704e1b1e, colaborator-nesemnat-in-nume:00d61429 · **eliminate:** niciuna (felul diferenţei: numite_din_ordinea_primirii)
-- **Comparată cu:** citirea anterioară (2026-12-31T16:20:44.332Z, 68 dosare) — citirea anterioară nu se rescrie
+- **Commitul citirii:** se scrie în registru la publicare — un fişier nu poate conţine commitul care îl publică, deci aici stă momentul, iar commitul stă pe rândul citirii
+- **Momentul:** 2026-12-31T16:30:55.180Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
+- **Adăugate:** niciuna · **eliminate:** niciuna (felul diferenţei: exacta)
+- **Comparată cu:** inchidere|2026-12-31T16:30:18.331Z (2026-12-31T16:30:18.331Z, 68 dosare) — citirea anterioară nu se rescrie
 - **F0-I (inventarul):** 68/68 identificate individual · 0 fără identificator · diferenta_numerita
 - **F0-R (rezoluţia, raportată separat):** 16 cu ţintă demonstrată · 0 candidată · 52 fără ţintă · din 68
-- **F0-L (lipsurile declarate):** 4 — se citesc la secţiunea fiecărei soluţii
+- **F0-L (lipsurile declarate):** 3 — se citesc la secţiunea fiecărei soluţii
 
 ## Rezultatul, pe fiecare soluţie
 
@@ -121,11 +121,11 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 
 - **Poarta:** 66 din 66 dosare enumerate individual din registrul P4, cu cheie, amprentă şi moment al primirii, inventarul acordat cu baza declarată, citit de două ori la date diferite; rezoluţia relaţională rămâne raportată separat şi nu închide inventarul; un dosar neenumerat cu lipsa declarată ţine poarta deschisă, iar o ţintă inventată ca să scadă contorul invalidează soluţia
 - ✓ identificare_individuala: 68/68 dosare din registru identificate individual, fiecare cu cheie, amprentă şi moment al primirii
-- ✓ diferenta_de_baza_numita: baza declarată 66 · registru 68 · adăugate numite 2 · eliminate numite 0 · felul diferenţei: numite_din_ordinea_primirii
-- ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 0 lipsuri
-- ✓ citirea_inregistrata: moment 2026-12-31T16:30:18.630Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
+- ✓ diferenta_de_baza_numita: baza declarată 66 · registru 68 · adăugate numite 0 · eliminate numite 0 · felul diferenţei: exacta
+- ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 3 lipsuri
+- ✓ citirea_inregistrata: moment 2026-12-31T16:30:55.180Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire F0 — o singură citire nu închide nimic
-- **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (numite_din_ordinea_primirii), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte; citirea anterioară nu păstra identificatorii dosarelor, deci diferenţa e numită din ordinea primirii; de la citirea de acum înainte comparaţia se face identificator cu identificator
+- **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (exacta), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte
 - **De ce verdictul acesta:** inventarul e complet şi diferenţa de bază e numită, dar poarta cere a doua citire la altă dată
 
 ## Ce s-a schimbat faţă de commitul 2c351875
