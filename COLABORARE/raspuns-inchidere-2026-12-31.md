@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T16:20:12.124Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T16:20:43.987Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -101,7 +101,7 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - ✗ baza_declarata_se_acorda_cu_registrul: declarat 66 · citit 68 · diferenţa +2
 - ✓ rezolutie_raportata_separat: demonstrată 16 · candidată 0 · fără ţintă 52 din 68
 - ✓ doua_citiri_la_date_diferite: 2 zi(le) de citire a porţilor — o singură citire nu închide nimic
-- **Ce lipseşte:** baza declarată e depăşită: registrul are 68 dosare, iar dosarul S8 declară 66. Cele 2 apărute după numărătoare trebuie numite, nu topite — inventarul rămâne deschis până se acordă baza; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66
+- **Ce lipseşte:** baza declarată e depăşită: registrul are 68 dosare, iar dosarul S8 declară 66. Cele 2 apărute după numărătoare, numite: colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)) — inventarul rămâne deschis până se acordă baza; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66
 - **De ce verdictul acesta:** inventarul nu e complet: lipsa se declară, iar poarta nu se închide prin declararea ei
 
 ## Ce s-a schimbat faţă de commitul 2c351875
