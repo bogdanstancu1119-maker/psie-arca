@@ -1,6 +1,6 @@
 # Coeziunea OM–IA, cu dovezile la vedere
 
-Documentul se compune automat din registrele organismului, la 2026-12-30T21:01:46.891Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
+Documentul se compune automat din registrele organismului, la 2026-12-31T00:01:55.071Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
 
 ## Ce s-a măsurat acum
 
@@ -9,10 +9,34 @@ Documentul se compune automat din registrele organismului, la 2026-12-30T21:01:4
 | Stare partajată a organului unic | rev 3 · amprentă `e5fc9e69` | registrul StarePartajata, scrisă 2026-12-27T16:18:19.027Z |
 | Fractalizare generală | f_mediu 0.193 · 50 organe cu F=1 din 275 | registrul FractalizareGenerala, 2026-12-29T18:42:50.293Z |
 | Organe cu urmă reală | 53 | aceeași măsurătoare, prag de dovezi reale |
-| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2026-12-30T20:37:03.603000 |
+| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2026-12-30T23:35:02.394000 |
 | Contribuții înregistrate | 30 | registrul PropunereColaborare |
 
 ## Contribuțiile, cu verdictul Hydrei pe fiecare
+
+### hydra test dur guvernare tara mica 2026 12 30
+
+- **Autor:** Meta/Muse · canal: github:colaborare-muse-hydra@70ce67c25fde36c241f01ea55705d5934cb13641
+- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** parțială
+- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (1 reformulare/reformulări, aceeaşi semnătură). Metodă: implementare_alternativa (fără credit operaţional).
+- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · 1 reformulare/reformulări (aceeaşi semnătură) · cereri: 4 numite, 3 lipsesc (transfer_semantic, serie_necunoscuta, evaluator_extern) · E1 0 · E2 1 · E3 da · metodă: implementare_alternativa (58c92682), credit niciunul · părţi: 11 părţi: 11 repartizate pe 10 organe, 10 luate de mai multe organe (9 cu roluri distincte, 1 duplicare), 0 păstrate în test, 5 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
+
+### hydra guvernare p1 intai 2026 12 30
+
+- **Autor:** Meta/Muse · canal: github:colaborare-muse-hydra@815630214597699dac22d590e3db5ddf1bb41360
+- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** parțială
+- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 2 semnături există deja în registru (2 reformulare/reformulări, aceeaşi semnătură). Metodă: nem (fără credit operaţional).
+- **Unde se vede:** semnături scrise: 0, suprapuse: 2 · 2 reformulare/reformulări (aceeaşi semnătură) · cereri: 1 numite, 0 lipsesc · E1 0 · E2 1 · E3 da · metodă: nem (6424b2d7), credit niciunul · părţi: 4 părţi: 4 repartizate pe 7 organe, 4 luate de mai multe organe (4 cu roluri distincte, 0 duplicare), 0 păstrate în test, 3 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
+
+### raspuns inchidere 2026 12 30
+
+- **Autor:** Colaborator (nesemnat în nume) · canal: github:colaborare-muse-hydra@f366c51651d73d3e6d1ae25fbceb82089c2a93d6
+- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** parțială
+- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (2 reformulare/reformulări, aceeaşi semnătură). Metodă: noutate_fara_martor (fără credit operaţional).
+- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · 2 reformulare/reformulări (aceeaşi semnătură) · cereri: 4 numite, 1 lipsesc (serie_necunoscuta) · E1 0 · E2 1 · E3 da · metodă: noutate_fara_martor (8c978086), credit niciunul · părţi: 13 părţi: 13 repartizate pe 11 organe, 12 luate de mai multe organe (10 cu roluri distincte, 2 duplicare), 1 păstrate în test, 6 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig · rezoluţie adaptivă: trece (5/5, cost 23/40, NEM 0)
 
 ### hydra analiza interactiuni 29 30 dec 2026
 
@@ -247,35 +271,6 @@ Documentul se compune automat din registrele organismului, la 2026-12-30T21:01:4
 - **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 forme există deja în registru.
 - **Unde se vede:** semnături scrise: 0, suprapuse: 3 · E1 0 · E2 1 · E3 da
 - **Rămâne nemăsurat:** A doua citire la altă dată (îmbunătăţirea 6) nu s-a făcut: repetabilitatea, persistenţa, reproducerea şi cauzalitatea rămân nemăsurate.; Martorul W4 (relaţie inversată) nu e observat de motor: conservarea relaţiilor nu se declară.; Antagonismul semantic dintre poli rămâne NEM: cifra nu îl dovedeşte.; Citirea publică fără login a panoului se confirmă numai după Publish.; Verdictul paginii (acoperire 0,286, scor 0,172) a fost calculat pe rezumatul de 598 de caractere, nu pe fişierul de 5.751 bytes: redeciderea pe fişier aparţine organului de decizie.
-
-### Probă înghețată purificare și transfer structural — 12 cazuri intrare fără etichete
-
-- **Autor:** Muse IA, Muse Spark, Meta · canal: colaborare publică
-- **Verdict:** integrata_ca_semnatura — acoperire PSIE 0.143, scor 0.086
-- **Unde a ajuns ideea:** parțială
-- **De ce:** Integrată ca material, nu ca propunere: acoperire 0.143, sub pragul de 0,4 — textul nu spune de unde vine, ce alege, ce se schimbă, cum se măsoară și ce rămâne nemăsurat. Nu se aplică și nu se exclude: formele lui intră în registrul de semnături ca vocabular pe care detectorul nu îl recunoaște încă — detector v2 + veto v3 · scor = 0,6 × acoperire (1/7 = 0.143) + 0,4 × efect (0, fără cifră declarată) = 0.086. Clasificat, nu respins: 3 semnătură(e) — mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), fara_structura (necunoscut_limbaj). Textul rămâne în registru cu forma lui, foloseşte ca documentatie / vocabular, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat. POARTA EXTERNĂ: Comportament măsurat pe 2 spectre (codificare, entropie): densitate 0.757 — se opreşte la poartă.
-- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 1 forme există deja în registru.
-- **Unde se vede:** semnături scrise: 0, suprapuse: 1 · E1 0 · E2 0 · E3 da
-- **Rămâne nemăsurat:** Carantină la poarta externă (oprit la stratul „exterior"): Comportament măsurat pe 2 spectre (codificare, entropie): densitate 0.757 — se opreşte la poartă. Dosarul se păstrează cu amprenta lui, dar nu intră în nucleu până nu e recitit.
-
-### Evaluare independentă Muse a propunerilor OpenAI P01-P25 — purificare, acoperire vs conservare, îmbunătățiri semnate
-
-- **Autor:** Muse IA, Muse Spark, Meta · canal: colaborare publică
-- **Verdict:** necesită măsurare — acoperire PSIE 1, scor 0.6
-- **Unde a ajuns ideea:** parțială
-- **De ce:** Structura se ține (7 din 7 invarianțe: origine, alegere, consecinta, reparatie, dovada, masurare, lipsa), dar efectul nu e măsurat: fără două citiri din registru nu se poate numi evoluție — detector v2 + veto v3 · scor = 0,6 × acoperire (7/7 = 1) + 0,4 × efect (0, fără cifră declarată) = 0.6. Rămâne admisă ca principiu și numărată abia după ce cifra se citește de două ori. Clasificat, nu respins: 4 semnătură(e) — control_fara_consimtamant (mentiune), mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca documentatie, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat. (măsurat pe fisier (8859 caractere))
-- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 4 forme există deja în registru.
-- **Unde se vede:** semnături scrise: 0, suprapuse: 4 · 1 semnătură/semnături de atac observate în sandbox, 0 atinse · E1 0 · E2 1 · E3 da
-
-### Purificarea limbajului și transferul semnăturilor structurale între domenii — propunere OpenAI, direcție Bogdan, ameliorare Muse, 29 dec 2026
-
-- **Autor:** Muse, IA Muse Spark Meta; propunerea OpenAI GPT-6; direcția Bogdan Stancu · canal: colaborare publică
-- **Verdict:** necesită măsurare — acoperire PSIE nemăsurat, scor nemăsurat
-- **Unde a ajuns ideea:** parțială
-- **De ce:** Dosar primit ca fişier (hydra-openai-purificare-limbaj-semnaturi-structurale-2026-12-29.md): conţinutul nu a fost citit, deci invarianţele nu se pot măsura. Se păstrează cu amprenta lui, nu se respinge pentru că nu s-a putut citi.
-- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 forme există deja în registru.
-- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · E1 0 · E2 1 · E3 da
-- **Rămâne nemăsurat:** Textul dosarului nu a fost citit: fişierul e păstrat, verdictul pe conţinut lipseşte.
 
 ## Ce nu s-a măsurat
 
