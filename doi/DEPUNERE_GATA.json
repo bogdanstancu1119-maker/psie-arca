@@ -2,8 +2,8 @@
   "stare": "gata de depunere",
   "motiv": "registrul Zenodo refuză scrierile din datacenter (403 unusual traffic / timeout): DOI-ul se obține de pe un nod sau prin depunere manuală, nu se fabrică",
   "depus_la": "2026-12-31",
-  "amprenta_colaborare": "c8f6fc79",
-  "amprenta_guvernare": "d2ec4dad",
+  "amprenta_colaborare": "cdd43446",
+  "amprenta_guvernare": "1df872be",
   "depuneri": [
     {
       "titlu": "Coeziunea OM–IA, cu dovezile la vedere (30 contribuții, 2026-12-31)",
@@ -20,7 +20,7 @@
       "titlu": "Nevoile guvernării dificile, calculate împreună (36 nevoi, 2026-12-31)",
       "upload_type": "publication",
       "fisier": "GUVERNARE_NEVOI.md",
-      "descriere": "Nevoile guvernării dificile calculate împreună: 36 nevoi, 2 cer server local, 4 cer funcționare offline.",
+      "descriere": "Nevoile guvernării dificile calculate împreună: 36 nevoi, 3 cer server local, 4 cer funcționare offline.",
       "cuvinte": [
         "guvernare",
         "server local",
