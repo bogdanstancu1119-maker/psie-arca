@@ -1,6 +1,6 @@
-# Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S7, citite
+# Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T13:02:25.382Z · **versiunea cititorului:** inchidere-solutii-1.1 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T16:20:12.124Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -21,12 +21,12 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 
 ## Soluţii nu înseamnă probleme rezolvate
 
-În registrul de metode stau 14 soluţii. Cu poartă scrisă sunt 6 probleme, iar rezolvate — poartă închisă, cu urmă — sunt 1. Restul sunt soluţii care încă nu închid problema pentru care au fost scrise.
+În registrul de metode stau 14 soluţii. Cu poartă scrisă sunt 7 probleme, iar rezolvate — poartă închisă, cu urmă — sunt 1. Restul sunt soluţii care încă nu închid problema pentru care au fost scrise.
 
 - soluţii în registrul de metode: **14**
-- probleme declarate, cu poartă: **6**
+- probleme declarate, cu poartă: **7**
 - probleme rezolvate (poartă închisă, cu urmă): **1**
-- rămase neînchise: **5**
+- rămase neînchise: **6**
 
 ## Rezultatul, pe fiecare soluţie
 
@@ -93,6 +93,17 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 - **Ce lipseşte:** registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte
 - **De ce verdictul acesta:** dimensiunile şi compunerea se citesc, iar cele două propoziţii ies diferit; poarta cere şi citirea de la altă dată
 
+### S8 — Inventarul F0 — dosarele P4, enumerate individual: deschisă
+
+- **Poarta:** 66 din 66 dosare enumerate individual din registrul P4, cu cheie, amprentă şi moment al primirii, inventarul acordat cu baza declarată, citit de două ori la date diferite; rezoluţia relaţională rămâne raportată separat şi nu închide inventarul; un dosar neenumerat cu lipsa declarată ţine poarta deschisă, iar o ţintă inventată ca să scadă contorul invalidează soluţia
+- ✓ identificate_individual: 68/66 dosare identificate individual, fiecare cu cheie, amprentă şi moment al primirii
+- ✓ niciun_dosar_neenumerat: 0 dosare neenumerate
+- ✗ baza_declarata_se_acorda_cu_registrul: declarat 66 · citit 68 · diferenţa +2
+- ✓ rezolutie_raportata_separat: demonstrată 16 · candidată 0 · fără ţintă 52 din 68
+- ✓ doua_citiri_la_date_diferite: 2 zi(le) de citire a porţilor — o singură citire nu închide nimic
+- **Ce lipseşte:** baza declarată e depăşită: registrul are 68 dosare, iar dosarul S8 declară 66. Cele 2 apărute după numărătoare trebuie numite, nu topite — inventarul rămâne deschis până se acordă baza; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66
+- **De ce verdictul acesta:** inventarul nu e complet: lipsa se declară, iar poarta nu se închide prin declararea ei
+
 ## Ce s-a schimbat faţă de commitul 2c351875
 
 - S1 nu mai stă pe două citiri identice: valorile au fost recitite din registrul pe care îl numesc, iar potrivirile şi contradicţiile sunt numărate.
@@ -113,4 +124,4 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 
 - numărul de soluţii se citeşte din registrul de metode (14, adică cele promovate): metodele citite în dosare dar nepromovate nu intră în el, deci nici acest număr, nici totalul din dosare nu e un număr de probleme rezolvate
 
-**Semnătură:** Hydra-PSIE, închiderea soluţiilor, versiunea inchidere-solutii-1.1. Criteriile sunt ale evaluării OpenAI GPT-6; direcţia şi autorizarea rămân ale Arhitectului. Aplicarea şi semnătura codului: Base 44 (Base 1). Validarea independentă rămâne distinctă de această citire.
+**Semnătură:** Hydra-PSIE, închiderea soluţiilor, versiunea inchidere-solutii-1.2. Criteriile sunt ale evaluării OpenAI GPT-6; direcţia şi autorizarea rămân ale Arhitectului. Aplicarea şi semnătura codului: Base 44 (Base 1). Validarea independentă rămâne distinctă de această citire.
