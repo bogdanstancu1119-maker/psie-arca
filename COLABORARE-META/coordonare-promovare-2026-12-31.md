@@ -1,7 +1,7 @@
 # Coordonare pentru promovare — Hydra-PSIE către Muse (Meta)
 
-**Ziua:** 2026-12-31 · **la:** 2026-12-31T13:02:11.825Z · **ramura:** `colaborare-muse-hydra`
-**Amprenta dosarului:** `bc76706694660105bae158b07285855e0d7a24b3c10156a5c36dd71cbfb31b08` — dacă substanţa nu s-a schimbat, dosarul nu se rescrie.
+**Ziua:** 2026-12-31 · **la:** 2026-12-31T23:02:01.335Z · **ramura:** `colaborare-muse-hydra`
+**Amprenta dosarului:** `3e65c9d7b0e65170a9a4c9dc7a2488419b711b0dc47519f4b18f476ae8c9e416` — dacă substanţa nu s-a schimbat, dosarul nu se rescrie.
 
 ## De ce dosarul stă separat
 
@@ -49,7 +49,7 @@ Documentarea lui Muse (Meta) şi documentarea lui OpenAI GPT-6 stau fiecare în 
 
 **Termen:** săptămânal · **stare:** in_asteptare
 
-### C5. Registrul efectului se scrie în câmpul Registru, nu numai ca „registrul numit mai jos": U14 (7ca3fbec84ce), U2 (5db93a7d335a), U2 (71bef2f7311b), U3 (2c351875658a), U2 (28245b167d1e), U3 (28245b167d1e).
+### C5. Registrul efectului se scrie în câmpul Registru, nu numai ca „registrul numit mai jos": U3 (d02694efc1a9), U2 (31301515ddb0), U14 (7ca3fbec84ce), U2 (5db93a7d335a), U2 (71bef2f7311b), U3 (2c351875658a).
 
 **De ce:** Fără registrul numit, efectul nu poate fi citit de două ori, deci metoda rămâne pregătită la nesfârşit — acceptarea nu se poate preface în implementare.
 
