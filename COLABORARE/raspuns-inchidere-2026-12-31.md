@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T16:39:40.378Z · **versiunea cititorului:** inchidere-solutii-1.3 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T16:40:36.819Z · **versiunea cititorului:** inchidere-solutii-1.3 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -45,9 +45,9 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 ## Citirea F0, înregistrată
 
 - **Commitul citirii:** se scrie în registru la publicare — un fişier nu poate conţine commitul care îl publică, deci aici stă momentul, iar commitul stă pe rândul citirii
-- **Momentul:** 2026-12-31T16:39:40.951Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
+- **Momentul:** 2026-12-31T16:40:37.512Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
 - **Adăugate:** niciuna · **eliminate:** niciuna (felul diferenţei: exacta)
-- **Comparată cu:** inchidere|2026-12-31T16:31:24.059Z (2026-12-31T16:31:24.059Z, 68 dosare) — citirea anterioară nu se rescrie
+- **Comparată cu:** inchidere|2026-12-31T16:39:40.378Z (2026-12-31T16:39:40.378Z, 68 dosare) — citirea anterioară nu se rescrie
 - **F0-I (inventarul):** 68/68 identificate individual · 0 fără identificator · diferenta_numerita
 - **F0-R (rezoluţia, raportată separat):** 16 cu ţintă demonstrată · 0 candidată · 52 fără ţintă · din 68
 - **F0-L (lipsurile declarate):** 3 — se citesc la secţiunea fiecărei soluţii
@@ -58,7 +58,7 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - **Dosare fără ţintă:** 52 · cu identificator: 52 · cu obiectiv ataşat: 0 · ambigue: 0 · neataşate: 52
 - **Obiective cu definiţie în registru:** 0/8 — fără definiţie: O1, O2, O3, O4, O5, O6, O7, O8; cititorul nu inventează definiţii
 - **Distribuţia, citită din rânduri:** O1=0 · O2=0 · O3=0 · O4=0 · O5=0 · O6=0 · O7=0 · O8=0 (suma 52 = 52 rânduri)
-- **Supravieţuire după sincronizare:** 0 cu aceeaşi amprentă · 0 modificate · 0 dispărute · 0 noi · 52 nemăsurate
+- **Supravieţuire după sincronizare:** 52 cu aceeaşi amprentă · 0 modificate · 0 dispărute · 0 noi · 0 nemăsurate
 - **Înregistrarea citirii:** nescrisă — motivul lipseşte
 - **Lacuna registrului de semnături, păstrată:** registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte (poarta S7: inchisa)
 
@@ -133,7 +133,7 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - ✓ identificare_individuala: 68/68 dosare din registru identificate individual, fiecare cu cheie, amprentă şi moment al primirii
 - ✓ diferenta_de_baza_numita: faţă de citirea anterioară: +0/−0 (exacta) · faţă de baza declarată (66): 2 în plus, 2 numite · registru 68
 - ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 3 lipsuri
-- ✓ citirea_inregistrata: moment 2026-12-31T16:39:40.951Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
+- ✓ citirea_inregistrata: moment 2026-12-31T16:40:37.512Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire F0 — o singură citire nu închide nimic
 - **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (exacta), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte
 - **De ce verdictul acesta:** inventarul e complet şi diferenţa de bază e numită, dar poarta cere a doua citire la altă dată
@@ -145,10 +145,10 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - ✓ obiectiv_sau_lipsa_scrisa: 0 cu obiectiv ataşat · 0 ambigue · 52 neataşate, fiecare cu lipsa scrisă pe rând
 - ✗ obiective_definite: 0/8 obiective O1–O8 au definiţie scrisă în registru
 - ✓ distributie_din_randuri: suma distribuţiei 52 = 52 rânduri: se citeşte din rânduri, nu din contor
-- ✗ supravietuire_masurata: 0 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 52 nemăsurate (citiri: 1)
+- ✓ supravietuire_masurata: 52 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 0 nemăsurate (citiri: 2)
 - ✓ lacuna_s7_pastrata: lacuna registrului de semnături: „registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte” — scrisă lângă poarta S7 inchisa
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire a trasabilităţii — o singură citire nu închide nimic
-- **Ce lipseşte:** 8 din cele 8 obiective (O1–O8) nu au definiţie în registru: distribuţia se poate citi din rânduri, dar nu se poate spune ce anume a fost îndeplinit — lacuna se scrie, nu se acoperă; 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie; prima citire a trasabilităţii: supravieţuirea după sincronizare nu are cu ce se compara încă; supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
+- **Ce lipseşte:** 8 din cele 8 obiective (O1–O8) nu au definiţie în registru: distribuţia se poate citi din rânduri, dar nu se poate spune ce anume a fost îndeplinit — lacuna se scrie, nu se acoperă; 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie; supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
 - **De ce verdictul acesta:** rândurile există şi distribuţia se citeşte din ele, dar poarta cere definiţiile celor opt obiective în registru şi o a doua citire la altă dată
 
 ## Ce s-a schimbat faţă de commitul 2c351875
@@ -172,7 +172,6 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 
 - S8-O: 8 din cele 8 obiective (O1–O8) nu au definiţie în registru: distribuţia se poate citi din rânduri, dar nu se poate spune ce anume a fost îndeplinit — lacuna se scrie, nu se acoperă
 - S8-O: 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie
-- S8-O: prima citire a trasabilităţii: supravieţuirea după sincronizare nu are cu ce se compara încă
 - S8-O: supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
 - numărul de soluţii se citeşte din registrul de metode (14, adică cele promovate): metodele citite în dosare dar nepromovate nu intră în el, deci nici acest număr, nici totalul din dosare nu e un număr de probleme rezolvate
 
