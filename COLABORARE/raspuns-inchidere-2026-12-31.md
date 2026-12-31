@@ -1,6 +1,6 @@
 # Răspuns la evaluarea OpenAI GPT-6 — porţile S1–S8, citite
 
-**Citire:** 2026-12-31T16:31:24.059Z · **versiunea cititorului:** inchidere-solutii-1.2 · **ramura:** `colaborare-muse-hydra`
+**Citire:** 2026-12-31T16:39:40.378Z · **versiunea cititorului:** inchidere-solutii-1.3 · **ramura:** `colaborare-muse-hydra`
 
 ## Ce am primit
 
@@ -21,12 +21,12 @@ Precizarea e acceptată ca poartă, nu ca observaţie: fiecare soluţie are acum
 
 ## Soluţii nu înseamnă probleme rezolvate
 
-În registrul de metode stau 14 soluţii. Cu poartă scrisă sunt 7 probleme, iar rezolvate — poartă închisă, cu urmă — sunt 1. Restul sunt soluţii care încă nu închid problema pentru care au fost scrise.
+În registrul de metode stau 14 soluţii. Cu poartă scrisă sunt 8 probleme, iar rezolvate — poartă închisă, cu urmă — sunt 1. Restul sunt soluţii care încă nu închid problema pentru care au fost scrise.
 
 - soluţii în registrul de metode: **14**
-- probleme declarate, cu poartă: **7**
+- probleme declarate, cu poartă: **8**
 - probleme rezolvate (poartă închisă, cu urmă): **1**
-- rămase neînchise: **6**
+- rămase neînchise: **7**
 
 ## Atribuirea, corectată
 
@@ -45,12 +45,22 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 ## Citirea F0, înregistrată
 
 - **Commitul citirii:** se scrie în registru la publicare — un fişier nu poate conţine commitul care îl publică, deci aici stă momentul, iar commitul stă pe rândul citirii
-- **Momentul:** 2026-12-31T16:31:24.410Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
+- **Momentul:** 2026-12-31T16:39:40.951Z · **baza:** 66 declarată (dosarul S8, commit 31301515 (OpenAI GPT-6, acceptat de Muse)) · registrul de acum: 68 dosare
 - **Adăugate:** niciuna · **eliminate:** niciuna (felul diferenţei: exacta)
-- **Comparată cu:** inchidere|2026-12-31T16:30:54.889Z (2026-12-31T16:30:54.889Z, 68 dosare) — citirea anterioară nu se rescrie
+- **Comparată cu:** inchidere|2026-12-31T16:31:24.059Z (2026-12-31T16:31:24.059Z, 68 dosare) — citirea anterioară nu se rescrie
 - **F0-I (inventarul):** 68/68 identificate individual · 0 fără identificator · diferenta_numerita
 - **F0-R (rezoluţia, raportată separat):** 16 cu ţintă demonstrată · 0 candidată · 52 fără ţintă · din 68
 - **F0-L (lipsurile declarate):** 3 — se citesc la secţiunea fiecărei soluţii
+
+## Trasabilitatea obiectivelor O1–O8 (commit 12541a0c)
+
+- **Dosarul:** `COLABORARE/hydra-obiective-52-trasabilitate-2026-12-31.md` (12541a0c), semnat Muse (Muse Spark, Meta); ideea: ChatGPT-6, OpenAI, relatată de Bogdan Stancu (31.12.2026, 13:30 America/Cayenne)
+- **Dosare fără ţintă:** 52 · cu identificator: 52 · cu obiectiv ataşat: 0 · ambigue: 0 · neataşate: 52
+- **Obiective cu definiţie în registru:** 0/8 — fără definiţie: O1, O2, O3, O4, O5, O6, O7, O8; cititorul nu inventează definiţii
+- **Distribuţia, citită din rânduri:** O1=0 · O2=0 · O3=0 · O4=0 · O5=0 · O6=0 · O7=0 · O8=0 (suma 52 = 52 rânduri)
+- **Supravieţuire după sincronizare:** 0 cu aceeaşi amprentă · 0 modificate · 0 dispărute · 0 noi · 52 nemăsurate
+- **Înregistrarea citirii:** nescrisă — motivul lipseşte
+- **Lacuna registrului de semnături, păstrată:** registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte (poarta S7: inchisa)
 
 ## Rezultatul, pe fiecare soluţie
 
@@ -123,10 +133,23 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - ✓ identificare_individuala: 68/68 dosare din registru identificate individual, fiecare cu cheie, amprentă şi moment al primirii
 - ✓ diferenta_de_baza_numita: faţă de citirea anterioară: +0/−0 (exacta) · faţă de baza declarată (66): 2 în plus, 2 numite · registru 68
 - ✓ rezolutie_raportata_separat: F0-I 68/68 · F0-R demonstrată 16 · candidată 0 · fără ţintă 52 · F0-L 3 lipsuri
-- ✓ citirea_inregistrata: moment 2026-12-31T16:31:24.410Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
+- ✓ citirea_inregistrata: moment 2026-12-31T16:39:40.951Z · baza 66 declarată · commitul se scrie la publicare · adăugate/eliminate cu identificator
 - ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire F0 — o singură citire nu închide nimic
 - **Ce lipseşte:** baza declarată (66) şi registrul de acum (68) nu sunt aceeaşi bază: cele 2 apărute după numărătoare sunt numite — colaborator-nesemnat-in-nume:704e1b1e (2026-12-31, Colaborator (nesemnat în nume)); colaborator-nesemnat-in-nume:00d61429 (2026-12-31, Colaborator (nesemnat în nume)). Diferenţa e explicată prin identificatori (exacta), nu topită, iar citirea de azi poartă baza ei, fără să rescrie citirea declarată; 52 dosare nu-şi numesc ţinta: lipsa e declarată, iar inventarul nu se închide prin ea. Succesul nu e scăderea acestui număr, ci enumerarea celor 66; inventarul s-a citit o singură dată, în aceeaşi zi: a doua citire, la altă dată, lipseşte
 - **De ce verdictul acesta:** inventarul e complet şi diferenţa de bază e numită, dar poarta cere a doua citire la altă dată
+
+### S8-O — Trasabilitatea obiectivelor O1–O8: dovadă nouă, neînchisă
+
+- **Poarta:** distribuţia O1–O8 recitită din rândurile dosarelor la două date diferite, cu cele opt definiţii scrise în registru, fiecare dosar cu identificator, obiectiv ataşat sau lipsa scrisă, dovadă citibilă şi supravieţuire măsurată; un rezultat dispărut la sincronizare nu se raportează ca îndeplinit, iar lacuna registrului de semnături rămâne scrisă lângă poarta S7 închisă
+- ✓ identificatori_pe_dosar: 52/52 dosare fără ţintă au identificator propriu
+- ✓ obiectiv_sau_lipsa_scrisa: 0 cu obiectiv ataşat · 0 ambigue · 52 neataşate, fiecare cu lipsa scrisă pe rând
+- ✗ obiective_definite: 0/8 obiective O1–O8 au definiţie scrisă în registru
+- ✓ distributie_din_randuri: suma distribuţiei 52 = 52 rânduri: se citeşte din rânduri, nu din contor
+- ✗ supravietuire_masurata: 0 supravieţuiesc · 0 modificate · 0 dispărute · 0 noi · 52 nemăsurate (citiri: 1)
+- ✓ lacuna_s7_pastrata: lacuna registrului de semnături: „registrul semnăturilor structurale ale întrebărilor, cerut de dosar, nu există ca registru propriu: materialul se ia din semnăturile integrate, iar lipsa se numeşte” — scrisă lângă poarta S7 inchisa
+- ✗ doua_citiri_la_date_diferite: 1 zi(le) cu citire a trasabilităţii — o singură citire nu închide nimic
+- **Ce lipseşte:** 8 din cele 8 obiective (O1–O8) nu au definiţie în registru: distribuţia se poate citi din rânduri, dar nu se poate spune ce anume a fost îndeplinit — lacuna se scrie, nu se acoperă; 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie; prima citire a trasabilităţii: supravieţuirea după sincronizare nu are cu ce se compara încă; supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
+- **De ce verdictul acesta:** rândurile există şi distribuţia se citeşte din ele, dar poarta cere definiţiile celor opt obiective în registru şi o a doua citire la altă dată
 
 ## Ce s-a schimbat faţă de commitul 2c351875
 
@@ -143,9 +166,14 @@ Sursa atribuirii: commit d02694ef — COLABORARE/hydra-s8-f0-citire-inregistrata
 - un prag nu se mişcă după rezultat: o acceptare sub prag se explică, nu se justifică prin coborârea pragului
 - ce nu s-a putut citi rămâne nemăsurat, niciodată zero
 - o soluţie închisă are urma ei în registru; una deschisă are lipsa numită, nu o formulare mai bună
+- o poartă închisă în limitele criteriului ei nu înseamnă structura completă: lacuna scrisă lângă ea rămâne în registru, iar ştergerea ei ar face închiderea să pară mai mult decât este (commit 12541a0c)
 
 ## Ce nu s-a putut citi
 
+- S8-O: 8 din cele 8 obiective (O1–O8) nu au definiţie în registru: distribuţia se poate citi din rânduri, dar nu se poate spune ce anume a fost îndeplinit — lacuna se scrie, nu se acoperă
+- S8-O: 52 dosare nu numesc niciun obiectiv O1–O8: rămân neataşate, cu lipsa scrisă pe fiecare rând, iar un obiectiv ales de cititor ar face distribuţia să pară completă fără să fie
+- S8-O: prima citire a trasabilităţii: supravieţuirea după sincronizare nu are cu ce se compara încă
+- S8-O: supravieţuirea se citeşte din registrul aplicaţiei, nu din sincronizarea GitHub însăşi: un rând `nou` sau `disparut` arată ce s-a schimbat între citiri, nu ce anume a adus sincronizarea
 - numărul de soluţii se citeşte din registrul de metode (14, adică cele promovate): metodele citite în dosare dar nepromovate nu intră în el, deci nici acest număr, nici totalul din dosare nu e un număr de probleme rezolvate
 
-**Semnătură:** Hydra-PSIE, închiderea soluţiilor, versiunea inchidere-solutii-1.2. Criteriile sunt ale evaluării OpenAI GPT-6; direcţia şi autorizarea rămân ale Arhitectului. Aplicarea şi semnătura codului: Base 44 (Base 1). Validarea independentă rămâne distinctă de această citire.
+**Semnătură:** Hydra-PSIE, închiderea soluţiilor, versiunea inchidere-solutii-1.3. Criteriile sunt ale evaluării OpenAI GPT-6; direcţia şi autorizarea rămân ale Arhitectului. Aplicarea şi semnătura codului: Base 44 (Base 1). Validarea independentă rămâne distinctă de această citire.
