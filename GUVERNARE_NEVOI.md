@@ -1,21 +1,21 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2026-12-31T03:01:31.150Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2026-12-31T06:02:01.878Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
 | Măsurătoare | Valoare | Bază |
 |---|---|---|
 | Nevoi citite | 36 | NevoieUtilizator + PropunereColaborare |
-| Cer server local | 2 | semnale de cuvânt din textul nevoii |
+| Cer server local | 3 | semnale de cuvânt din textul nevoii |
 | Cer funcționare offline | 4 | semnale de cuvânt din textul nevoii |
 | Ating un serviciu extern | 31 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `d2ec4dad` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `1df872be` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
-- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 2 nevoi; atâtea nevoi cer explicit un server local.
+- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 3 nevoi; atâtea nevoi cer explicit un server local.
 - **Coadă de scrieri offline, cu trimitere la revenirea semnalului, fără duplicate** — de la 4 nevoi; atâtea nevoi cer funcționare fără internet.
 - **Fiecare dependență externă (API, cheie, abonament) să fie opțiune voluntară, nu condiție de pornire** — de la 31 nevoi; atâtea nevoi ating un serviciu extern.
 - **Amprentă verificabilă a fiecărei decizii, ca doi oameni sau două IA să poată reciti aceeași stare** — de la 32 nevoi; atâtea nevoi vorbesc despre colaborare și documentare.
@@ -29,6 +29,10 @@ Documentul se compune determinist din registrele organismului, la 2026-12-31T03:
 - **Vreau ca la guvernare să văd nevoile reale ale oamenilor din comunitatea mea, cu dovezi măsurabile și un jurnal verificabil, ca să pot ajuta concret.**
   - autor: Bogdan Sambo · registru: NevoieUtilizator · modul: guvernare
   - prioritate: 0.6 · semnale: coeziune
+- **independenta hidra 2026 12 30**
+  - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.6 · semnale: server local · depinde de extern · coeziune
+  - rămâne: fără verdict
 - **raspuns inchidere 2026 12 30**
   - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: server local · depinde de extern · coeziune
@@ -44,6 +48,10 @@ Documentul se compune determinist din registrele organismului, la 2026-12-31T03:
 - **hydra evolutie documentata teste independente 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
+- **psie explicat simplu bogdan 2026 12 30**
+  - autor: Bogdan Stancu · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: fără verdict
 - **hydra test dur guvernare tara mica 2026 12 30**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
@@ -129,14 +137,6 @@ Documentul se compune determinist din registrele organismului, la 2026-12-31T03:
   - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: integrata_ca_semnatura; M4 (compoziţie demonstrată) şi M8 (voce externă fără vot) rămân declarate, cu motiv; confirmarea efectului acestui dosar cere a doua citire la altă dată, pe aceeaşi bază; citirea din clasificare purta eticheta (atac) moştenită din rezumat; corectată acum, dar câmpul se rescrie la fiecare integrare — o corectare viitoare trebuie să treacă prin istoric
-- **Evaluare Muse bucla proprie Hydra — OpenAI P26-P32, metode noi M1-M8**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: amanata; M4, M6, M8 cer unelte care nu există încă — rămân declarate, nu bifate; efectul implementării se citeşte la a doua citire, la altă dată (M2); amprenta structurală acoperă scheletul de semnături (cod+clasă), nu relaţiile dintre ele
-- **Evaluare Muse motor general de fractalizare — OpenAI P1-P6, coborâre-revenire cu amprentă**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: integrata_ca_semnatura; A doua citire la altă dată (îmbunătăţirea 6) nu s-a făcut: repetabilitatea, persistenţa, reproducerea şi cauzalitatea rămân nemăsurate.; Martorul W4 (relaţie inversată) nu e observat de motor: conservarea relaţiilor nu se declară.; Antagonismul semantic dintre poli rămâne NEM: cifra nu îl dovedeşte.
 - **Modulul bursa nu are nicio nevoie înregistrată, iar organul bursa rămâne fără hrană. Se cere primul conținut real pentru bursa.**
   - autor: Hydra · registru: NevoieUtilizator · modul: bursa
   - prioritate: 0.2
@@ -180,4 +180,4 @@ Documentul se compune determinist din registrele organismului, la 2026-12-31T03:
 
 ## Citirea scurtă
 
-36 nevoi citite: 2 cer server local, 4 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 6 cerințe sunt acoperite; restul rămâne declarat.
+36 nevoi citite: 3 cer server local, 4 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 7 cerințe sunt acoperite; restul rămâne declarat.
