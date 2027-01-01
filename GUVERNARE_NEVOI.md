@@ -1,22 +1,22 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2027-01-01T15:01:57.042Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2027-01-01T18:03:08.608Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
 | Măsurătoare | Valoare | Bază |
 |---|---|---|
 | Nevoi citite | 36 | NevoieUtilizator + PropunereColaborare |
-| Cer server local | 5 | semnale de cuvânt din textul nevoii |
-| Cer funcționare offline | 4 | semnale de cuvânt din textul nevoii |
+| Cer server local | 6 | semnale de cuvânt din textul nevoii |
+| Cer funcționare offline | 5 | semnale de cuvânt din textul nevoii |
 | Ating un serviciu extern | 31 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `78dfc164` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `6f164fe5` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
-- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 5 nevoi; atâtea nevoi cer explicit un server local.
-- **Coadă de scrieri offline, cu trimitere la revenirea semnalului, fără duplicate** — de la 4 nevoi; atâtea nevoi cer funcționare fără internet.
+- **Rulare fără serviciu central: starea guvernării stă pe dispozitivul omului** — de la 6 nevoi; atâtea nevoi cer explicit un server local.
+- **Coadă de scrieri offline, cu trimitere la revenirea semnalului, fără duplicate** — de la 5 nevoi; atâtea nevoi cer funcționare fără internet.
 - **Fiecare dependență externă (API, cheie, abonament) să fie opțiune voluntară, nu condiție de pornire** — de la 31 nevoi; atâtea nevoi ating un serviciu extern.
 - **Amprentă verificabilă a fiecărei decizii, ca doi oameni sau două IA să poată reciti aceeași stare** — de la 32 nevoi; atâtea nevoi vorbesc despre colaborare și documentare.
 
@@ -29,6 +29,10 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T15:
 - **Vreau ca la guvernare să văd nevoile reale ale oamenilor din comunitatea mea, cu dovezi măsurabile și un jurnal verificabil, ca să pot ajuta concret.**
   - autor: Bogdan Sambo · registru: NevoieUtilizator · modul: guvernare
   - prioritate: 0.6 · semnale: coeziune
+- **independenta hidra 2027 01 01**
+  - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.6 · semnale: server local · depinde de extern · coeziune
+  - rămâne: fără verdict
 - **independenta hidra 2026 12 31**
   - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: server local · depinde de extern · coeziune
@@ -56,6 +60,14 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T15:
 - **hydra evolutie documentata teste independente 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
+- **EVALUATION START HERE**
+  - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
+- **hydra evaluare google densificare 2027 01 01**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: fără verdict
 - **hydra s8 o a doua citire definitii 2026 12 31**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
@@ -129,18 +141,6 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T15:
   - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: integrata_ca_semnatura; Verdictul s-a măsurat pe fişierul depus (6700 caractere), nu pe textul scurt trimis alături.; instrument nou propus (ablaţie T0–T3), absent din cod: noutatea de metodă nu se citeşte prin E1
-- **hydra imbunatatiri finale relatie transfer 2026 12 29**
-  - autor: Colaborator (nesemnat în nume) · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: fără verdict
-- **Colaborare PSIE varianta finală — Muse, OpenAI, Hydra, direcție Bogdan**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: necesita_masurare; Verdictul s-a măsurat pe fişierul depus (8054 caractere), nu pe textul scurt trimis alături.
-- **hydra muse evaluare openai evolutie oportunitate 2026 12 29**
-  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: fără verdict
 - **Modulul bursa nu are nicio nevoie înregistrată, iar organul bursa rămâne fără hrană. Se cere primul conținut real pentru bursa.**
   - autor: Hydra · registru: NevoieUtilizator · modul: bursa
   - prioritate: 0.2
@@ -180,4 +180,4 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T15:
 
 ## Citirea scurtă
 
-36 nevoi citite: 5 cer server local, 4 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 9 cerințe sunt acoperite; restul rămâne declarat.
+36 nevoi citite: 6 cer server local, 5 cer funcționare offline, 31 ating un serviciu extern. Guvernarea grea se poate muta pe un nod propriu în măsura în care aceste 11 cerințe sunt acoperite; restul rămâne declarat.
