@@ -1,0 +1,22 @@
+{
+  "id": "202701011522-c5ab",
+  "la": "2027-01-01T15:22:36.316Z",
+  "sursa": "github-actions",
+  "canale": [
+    "facebook",
+    "linkedin"
+  ],
+  "rezultate": [
+    {
+      "canal": "facebook",
+      "ok": false,
+      "motiv": "FB_PAGE_ID sau FB_PAGE_TOKEN lipseşte din secretele repo-ului"
+    },
+    {
+      "canal": "linkedin",
+      "ok": false,
+      "motiv": "LINKEDIN_TOKEN lipseşte din secretele repo-ului"
+    }
+  ],
+  "text_lungime": 1444
+}
