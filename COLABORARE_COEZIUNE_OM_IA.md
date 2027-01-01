@@ -1,6 +1,6 @@
 # Coeziunea OM–IA, cu dovezile la vedere
 
-Documentul se compune automat din registrele organismului, la 2027-01-01T15:01:56.769Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
+Documentul se compune automat din registrele organismului, la 2027-01-01T18:03:07.806Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
 
 ## Ce s-a măsurat acum
 
@@ -9,10 +9,34 @@ Documentul se compune automat din registrele organismului, la 2027-01-01T15:01:5
 | Stare partajată a organului unic | rev 3 · amprentă `e5fc9e69` | registrul StarePartajata, scrisă 2026-12-27T16:18:19.027Z |
 | Fractalizare generală | f_mediu 0.193 · 50 organe cu F=1 din 275 | registrul FractalizareGenerala, 2026-12-29T18:42:50.293Z |
 | Organe cu urmă reală | 53 | aceeași măsurătoare, prag de dovezi reale |
-| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2027-01-01T14:32:17.695000 |
+| Verdictul organului unic | fragmentat · scor 0.375 | registrul OrganUnic, 2027-01-01T17:32:17.481000 |
 | Contribuții înregistrate | 30 | registrul PropunereColaborare |
 
 ## Contribuțiile, cu verdictul Hydrei pe fiecare
+
+### EVALUATION START HERE
+
+- **Autor:** Colaborator (nesemnat în nume) · canal: github:colaborare-muse-hydra@133e7dbc1c205a495098ff0b1047a36f9e3fbc78
+- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** parțială
+- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (2 reformulare/reformulări, aceeaşi semnătură). Metodă: nem (fără credit operaţional).
+- **Unde se vede:** semnături scrise: 1, suprapuse: 2 · 2 reformulare/reformulări (aceeaşi semnătură) · 1 semnătură/semnături de atac observate în sandbox, 0 atinse · E1 0 · E2 0 · E3 da · metodă: nem (53561eb4), credit niciunul · părţi: 3 părţi: 3 repartizate pe 2 organe, 3 luate de mai multe organe (0 cu roluri distincte, 3 duplicare), 0 păstrate în test, 0 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
+
+### hydra evaluare google densificare 2027 01 01
+
+- **Autor:** Meta/Muse · canal: github:colaborare-muse-hydra@0f13045cdb336a2d04bcc990b0f3f3f48f701a74
+- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** parțială
+- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (1 reformulare/reformulări, aceeaşi semnătură). Metodă: nem (fără credit operaţional).
+- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · 1 reformulare/reformulări (aceeaşi semnătură) · cereri: 1 numite, 0 lipsesc · E1 0 · E2 1 · E3 da · metodă: nem (b3fbefe6), credit niciunul · părţi: 5 părţi: 5 repartizate pe 9 organe, 5 luate de mai multe organe (5 cu roluri distincte, 0 duplicare), 0 păstrate în test, 5 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
+
+### independenta hidra 2027 01 01
+
+- **Autor:** Colaborator (nesemnat în nume) · canal: github:colaborare-muse-hydra@19aede7c9be69409f0da93f5688f7ddf98bb8f40
+- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
+- **Unde a ajuns ideea:** parțială
+- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (2 reformulare/reformulări, aceeaşi semnătură). Metodă: redundanta_metodologica (fără credit operaţional).
+- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · 2 reformulare/reformulări (aceeaşi semnătură) · cereri: 1 numite, 0 lipsesc · E1 0 · E2 1 · E3 da · metodă: redundanta_metodologica (3d990a8c), credit niciunul · părţi: 15 părţi: 14 repartizate pe 11 organe, 14 luate de mai multe organe (14 cu roluri distincte, 0 duplicare), 0 păstrate în test, 11 aplicabile, 0 citite ca atac, 1 fără niciun organ (P12) · regresie: fara_regresie · oportunitate: fara_castig
 
 ### hydra s8 o a doua citire definitii 2026 12 31
 
@@ -233,32 +257,6 @@ Documentul se compune automat din registrele organismului, la 2027-01-01T15:01:5
 - **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 4 semnături există deja în registru (3 reformulare/reformulări, aceeaşi semnătură). Metodă: redundanta_metodologica (fără credit operaţional).
 - **Unde se vede:** semnături scrise: 0, suprapuse: 4 · 3 reformulare/reformulări (aceeaşi semnătură) · cereri: 3 numite, 1 lipsesc (serie_necunoscuta) · E1 0 · E2 1 · E3 da · metodă: redundanta_metodologica (6c6b65a5), credit niciunul · părţi: 11 părţi: 11 repartizate pe 11 organe, 11 luate de mai multe organe (11 cu roluri distincte, 0 duplicare), 1 păstrate în test, 3 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
 - **Rămâne nemăsurat:** Verdictul s-a măsurat pe fişierul depus (6700 caractere), nu pe textul scurt trimis alături.; instrument nou propus (ablaţie T0–T3), absent din cod: noutatea de metodă nu se citeşte prin E1
-
-### hydra imbunatatiri finale relatie transfer 2026 12 29
-
-- **Autor:** Colaborator (nesemnat în nume) · canal: github:colaborare-muse-hydra@304799a1299a23ca4167e133f59dece91f69e2a7
-- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
-- **Unde a ajuns ideea:** implementată
-- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 4 semnături există deja în registru (3 reformulare/reformulări, aceeaşi semnătură). Metodă: noutate_metodologica_propusa (fără credit operaţional).
-- **Unde se vede:** semnături scrise: 0, suprapuse: 4 · 3 reformulare/reformulări (aceeaşi semnătură) · cereri: 3 numite, 1 lipsesc (serie_necunoscuta) · E1 0 · E2 1 · E3 da · metodă: noutate_metodologica_propusa (6c6b65a5), credit niciunul · părţi: 11 părţi: 11 repartizate pe 11 organe, 11 luate de mai multe organe (11 cu roluri distincte, 0 duplicare), 1 păstrate în test, 3 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
-
-### Colaborare PSIE varianta finală — Muse, OpenAI, Hydra, direcție Bogdan
-
-- **Autor:** Muse IA, Muse Spark, Meta · canal: colaborare publică
-- **Verdict:** necesită măsurare — acoperire PSIE 1, scor 0.6
-- **Unde a ajuns ideea:** implementată
-- **De ce:** Structura se ține (7 din 7 invarianțe: origine, alegere, consecinta, reparatie, dovada, masurare, lipsa), dar efectul nu e măsurat: fără două citiri din registru nu se poate numi evoluție — detector v2 + veto v3.1 · scor = 0,6 × acoperire (7/7 = 1) + 0,4 × efect (0, fără cifră declarată) = 0.6. Rămâne admisă ca principiu și numărată abia după ce cifra se citește de două ori. Clasificat, nu respins: 3 semnătură(e) — mentiune_a_judecatii (mentiune), lipsa_declarata (aliniat), dovada_cu_provenienta (aliniat). Textul rămâne în registru cu forma lui, foloseşte ca documentatie, iar singurul lucru oprit e execuţia. Clasa rămâne scrisă: integrarea spune unde foloseşte, nu că ar fi adevărat.
-- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (3 reformulare/reformulări, aceeaşi semnătură). Metodă: noutate_metodologica_propusa (fără credit operaţional).
-- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · 3 reformulare/reformulări (aceeaşi semnătură) · metode propuse, nerulate: M1, M2, M3, M5, M7 · cereri: 3 numite, 0 lipsesc · E1 0 · E2 1 · E3 da · metodă: noutate_metodologica_propusa (52dda06b), credit niciunul · părţi: 14 părţi: 14 repartizate pe 12 organe, 11 luate de mai multe organe (10 cu roluri distincte, 1 duplicare), 1 păstrate în test, 5 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
-- **Rămâne nemăsurat:** Verdictul s-a măsurat pe fişierul depus (8054 caractere), nu pe textul scurt trimis alături.
-
-### hydra muse evaluare openai evolutie oportunitate 2026 12 29
-
-- **Autor:** Meta/Muse · canal: github:colaborare-muse-hydra@fa011d2573bc0ab8307dc80e5ba273af1a8c5ba3
-- **Verdict:** nemăsurat — acoperire PSIE nemăsurat, scor nemăsurat
-- **Unde a ajuns ideea:** parțială
-- **Ce s-a schimbat:** Integrat ca semnătură, fără schimbare structurală: nicio distincţie nouă: toate cele 3 semnături există deja în registru (3 reformulare/reformulări, aceeaşi semnătură). Metodă: implementare_alternativa (fără credit operaţional).
-- **Unde se vede:** semnături scrise: 0, suprapuse: 3 · 3 reformulare/reformulări (aceeaşi semnătură) · metode propuse, nerulate: M2 · cereri: 1 numite, 0 lipsesc · E1 0 · E2 1 · E3 da · metodă: implementare_alternativa (0c71b89a), credit niciunul · părţi: 9 părţi: 9 repartizate pe 11 organe, 8 luate de mai multe organe (8 cu roluri distincte, 0 duplicare), 1 păstrate în test, 2 aplicabile, 0 citite ca atac, 0 fără niciun organ · regresie: fara_regresie · oportunitate: fara_castig
 
 ## Ce nu s-a măsurat
 
