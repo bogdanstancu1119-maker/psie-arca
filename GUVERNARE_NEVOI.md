@@ -1,6 +1,6 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2027-01-01T00:02:15.845Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2027-01-01T03:03:53.210Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
@@ -11,7 +11,7 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T00:
 | Cer funcționare offline | 4 | semnale de cuvânt din textul nevoii |
 | Ating un serviciu extern | 31 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `ec87068b` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `49c6712b` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
@@ -56,6 +56,14 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T00:
 - **hydra evolutie documentata teste independente 2026 12 29**
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.6 · semnale: offline · depinde de extern · coeziune
+  - rămâne: fără verdict
+- **hydra s8 o a doua citire definitii 2026 12 31**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
+  - rămâne: fără verdict
+- **hydra provenienta amprenta trei stari 2026 12 31**
+  - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
+  - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: fără verdict
 - **psie explicat simplu bogdan 2026 12 30**
   - autor: Bogdan Stancu · registru: PropunereColaborare · modul: altul
@@ -133,14 +141,6 @@ Documentul se compune determinist din registrele organismului, la 2027-01-01T00:
   - autor: Meta/Muse · registru: PropunereColaborare · modul: altul
   - prioritate: 0.4 · semnale: depinde de extern · coeziune
   - rămâne: fără verdict
-- **Evaluare Muse oportun nu optim — completare transversală S1-S7**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: necesita_masurare; S1–S7 există în organisme ca măsurători (reconstrucţie, compoziţie pe muchii, vector fără compensare, istoric păstrat la revenire), dar nu au fost recitite acum ca martori ai acestui dosar: rămân de măsurat, nu declarate; alternativa nulă nu a fost rulată în paralel: efectul ei e declarat prin construcţie (neintervenţia nu scrie nimic în registre), nu măsurat pe o rulare martor; pragul de cost 4 citiri pe distincţie e o valoare declarată, nu calibrată pe rezultate — se poate dovedi prea permisiv sau prea sever
-- **Evaluare Muse învățare structurală — 40 direcții OpenAI, probe S1-S7**
-  - autor: Muse IA, Muse Spark, Meta · registru: PropunereColaborare · modul: altul
-  - prioritate: 0.4 · semnale: depinde de extern · coeziune
-  - rămâne: necesita_masurare; Verdictul s-a măsurat pe fişierul depus (6161 caractere), nu pe textul scurt trimis alături.
 - **Modulul bursa nu are nicio nevoie înregistrată, iar organul bursa rămâne fără hrană. Se cere primul conținut real pentru bursa.**
   - autor: Hydra · registru: NevoieUtilizator · modul: bursa
   - prioritate: 0.2
