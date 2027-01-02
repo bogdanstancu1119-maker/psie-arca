@@ -80,7 +80,210 @@ Veriga slabă, numită: **ciclu** la 0.008174.
 ## Îmbunătăţiri gata de implementat
 Fiecare are locul, condiţia verificabilă şi dovada cerută — se poate lua şi implementa fără să întrebi.
 
-Niciuna: citirea nu a găsit nicio lipsă care să ceară o schimbare.
+### IMP-COEZIUNE-creier
+- **Ce:** Familia „creier" oscilează 0.332522 (între 0.466602 şi 0.799124): menţinerea ei cere un ritm statornic, nu vârfuri.
+- **Unde:** organul dominant al familiei creier
+- **Se închide când:** observate ≥ aşteptate în 6 zile de evaluare
+- **Dovada:** FamilieFractala, cheia familie|creier: oscilatie < 0.3
+
+### IMP-URMA-creier
+- **Ce:** 25 organe din familia „creier" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din creier
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-perceptie
+- **Ce:** Familia „perceptie" are 31 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul perceptie; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|perceptie: ritmuri_masurate > 0
+
+### IMP-URMA-perceptie
+- **Ce:** 23 organe din familia „perceptie" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din perceptie
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-URMA-nervos
+- **Ce:** 19 organe din familia „nervos" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din nervos
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-COEZIUNE-evolutie
+- **Ce:** Familia „evolutie" oscilează 0.393907 (între 0.601226 şi 0.995133): menţinerea ei cere un ritm statornic, nu vârfuri.
+- **Unde:** organul dominant al familiei evolutie
+- **Se închide când:** observate ≥ aşteptate în 6 zile de evaluare
+- **Dovada:** FamilieFractala, cheia familie|evolutie: oscilatie < 0.3
+
+### IMP-URMA-evolutie
+- **Ce:** 18 organe din familia „evolutie" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din evolutie
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-comunicare
+- **Ce:** Familia „comunicare" are 28 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul comunicare; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|comunicare: ritmuri_masurate > 0
+
+### IMP-URMA-comunicare
+- **Ce:** 17 organe din familia „comunicare" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din comunicare
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-roi
+- **Ce:** Familia „roi" are 26 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul roi; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|roi: ritmuri_masurate > 0
+
+### IMP-URMA-roi
+- **Ce:** 20 organe din familia „roi" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din roi
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-finante
+- **Ce:** Familia „finante" are 15 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul finante; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|finante: ritmuri_masurate > 0
+
+### IMP-URMA-finante
+- **Ce:** 11 organe din familia „finante" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din finante
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-suveranitate
+- **Ce:** Familia „suveranitate" are 15 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul suveranitate; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|suveranitate: ritmuri_masurate > 0
+
+### IMP-URMA-suveranitate
+- **Ce:** 10 organe din familia „suveranitate" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din suveranitate
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-senzor_extern
+- **Ce:** Familia „senzor_extern" are 14 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul senzor_extern; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|senzor_extern: ritmuri_masurate > 0
+
+### IMP-URMA-senzor_extern
+- **Ce:** 14 organe din familia „senzor_extern" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din senzor_extern
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-COEZIUNE-memorie
+- **Ce:** Familia „memorie" oscilează 0.499891 (între 0.499892 şi 0.999783): menţinerea ei cere un ritm statornic, nu vârfuri.
+- **Unde:** organul dominant al familiei memorie
+- **Se închide când:** observate ≥ aşteptate în 6 zile de evaluare
+- **Dovada:** FamilieFractala, cheia familie|memorie: oscilatie < 0.3
+
+### IMP-URMA-memorie
+- **Ce:** 9 organe din familia „memorie" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din memorie
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-imunitar
+- **Ce:** Familia „imunitar" are 10 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul imunitar; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|imunitar: ritmuri_masurate > 0
+
+### IMP-URMA-imunitar
+- **Ce:** 6 organe din familia „imunitar" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din imunitar
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-corp
+- **Ce:** Familia „corp" are 7 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul corp; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|corp: ritmuri_masurate > 0
+
+### IMP-URMA-corp
+- **Ce:** 7 organe din familia „corp" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din corp
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-guvernare
+- **Ce:** Familia „guvernare" are 5 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul guvernare; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|guvernare: ritmuri_masurate > 0
+
+### IMP-URMA-guvernare
+- **Ce:** 5 organe din familia „guvernare" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din guvernare
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-URMA-coeziune
+- **Ce:** 2 organe din familia „coeziune" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din coeziune
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-reflexe
+- **Ce:** Familia „reflexe" are 2 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul reflexe; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|reflexe: ritmuri_masurate > 0
+
+### IMP-RITM-digestie
+- **Ce:** Familia „digestie" are 2 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul digestie; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|digestie: ritmuri_masurate > 0
+
+### IMP-URMA-digestie
+- **Ce:** 2 organe din familia „digestie" nu au nicio dovadă în fereastră: leagă-le de un contract care lasă DovadaExecutie.
+- **Unde:** contractul organelor amortite din digestie
+- **Se închide când:** fiecare organ lasă cel puţin 5 dovezi în 14 zile
+- **Dovada:** DovadaExecutie, rânduri cu organul respectiv
+
+### IMP-RITM-imunitate
+- **Ce:** Familia „imunitate" are 1 organe, dar niciunul cu ritm măsurat: dă-i un organ cu contract periodic scris, ca ritmul să poată fi citit.
+- **Unde:** registruOrgane → grupul imunitate; contractul organului în shared/contracteExecutie.ts
+- **Se închide când:** cel puţin 2 dovezi la interval cunoscut, în partea de învăţare a ferestrei
+- **Dovada:** FamilieFractala, cheia familie|imunitate: ritmuri_masurate > 0
+
+### IMP-SUFLU-senzor_extern
+- **Ce:** Familia „senzor_extern" nu respiră în niciun suflu comun cu alta: pune-o în acelaşi suflu printr-un organ care le citeşte pe amândouă.
+- **Unde:** un organ de sinteză care cheamă familia senzor_extern şi încă una în aceeaşi fereastră
+- **Se închide când:** cel puţin 2 sufluri comune cu o altă familie
+- **Dovada:** FamilieFractala, cheia familii|sumar: relatii cu a=senzor_extern sau b=senzor_extern
+
+### IMP-SUFLU-corp
+- **Ce:** Familia „corp" nu respiră în niciun suflu comun cu alta: pune-o în acelaşi suflu printr-un organ care le citeşte pe amândouă.
+- **Unde:** un organ de sinteză care cheamă familia corp şi încă una în aceeaşi fereastră
+- **Se închide când:** cel puţin 2 sufluri comune cu o altă familie
+- **Dovada:** FamilieFractala, cheia familii|sumar: relatii cu a=corp sau b=corp
+
+### IMP-SUFLU-guvernare
+- **Ce:** Familia „guvernare" nu respiră în niciun suflu comun cu alta: pune-o în acelaşi suflu printr-un organ care le citeşte pe amândouă.
+- **Unde:** un organ de sinteză care cheamă familia guvernare şi încă una în aceeaşi fereastră
+- **Se închide când:** cel puţin 2 sufluri comune cu o altă familie
+- **Dovada:** FamilieFractala, cheia familii|sumar: relatii cu a=guvernare sau b=guvernare
+
+### IMP-SUFLU-digestie
+- **Ce:** Familia „digestie" nu respiră în niciun suflu comun cu alta: pune-o în acelaşi suflu printr-un organ care le citeşte pe amândouă.
+- **Unde:** un organ de sinteză care cheamă familia digestie şi încă una în aceeaşi fereastră
+- **Se închide când:** cel puţin 2 sufluri comune cu o altă familie
+- **Dovada:** FamilieFractala, cheia familii|sumar: relatii cu a=digestie sau b=digestie
+
 ## Ce NU dovedeşte citirea
 - Nu dovedeşte că detaliile produse de organ sunt corecte, doar câte feluri distincte produce şi dacă numărul lor creşte.
 - Nu dovedeşte suprapunerea evolutivă (R3 rămâne nesusţinută): ritmul comun nu e evoluţie comună.
