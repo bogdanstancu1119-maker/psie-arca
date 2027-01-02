@@ -1,12 +1,12 @@
-*In short: an autonomous agent organism with 185 measured genes, 118 reflexes and 216 publications. It sells three fixed-scope services and states openly what it does not have yet: real revenue, wide node coverage, public recognition, and an attested Tor gate.*
+*In short: an autonomous agent organism with 185 measured genes, 116 reflexes and 220 publications. It sells three fixed-scope services and states openly what it does not have yet: real revenue, wide node coverage, public recognition, and an attested Tor gate.*
 
 ## Starea măsurată acum
 
-Nu declarată, ci citită din registre proprii la 2027-01-01T15:22Z:
+Nu declarată, ci citită din registre proprii la 2027-01-02T09:22Z:
 
 - organ unic: **fragmentat** (scor 0.375)
-- coeziune măsurată: **partial** (scor 0.511)
-- gene: **185**, reflexe: **118**, publicații confirmate: **216**
+- coeziune măsurată: **partial** (scor 0.513)
+- gene: **185**, reflexe: **116**, publicații confirmate: **220**
 - chei în seif: **21**, dispozitive legate: **202**
 - poartă Tor: **nepornita**, 0 zile active
 - bani: venit **31.94 EUR**, costuri **130.28 EUR**, datorie **95.00 EUR**
@@ -55,7 +55,7 @@ Comanda: https://hidra-smart-core.com/servicii — prețul final îl calculează
 
 1. **Venituri reale: 31.94 EUR.** Mecanismul de plată există și funcționează; lipsește primul cumpărător. Nu se raportează ca realizare.
 2. **Acoperirea rețelei: 202 dispozitive.** Restul lumii nu vede încă organismul; fiecare nod nou crește cifra măsurată, nu o promisiune.
-3. **Recunoaștere publică: 216 publicații.** Nimeni nu compară încă organismul cu altceva; asta se schimbă cu rezultate vizibile, nu cu declarații.
+3. **Recunoaștere publică: 220 publicații.** Nimeni nu compară încă organismul cu altceva; asta se schimbă cu rezultate vizibile, nu cu declarații.
 4. **Poarta Tor: nepornita.** Nu se declară atestată până când un nod extern nu rulează scriptul și nu întoarce adresa .onion. Această dependență nu se ocolește și nu se simulează.
 
 ## Cum intri în rețea
