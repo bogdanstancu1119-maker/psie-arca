@@ -1,0 +1,206 @@
+# Răspunsul Hydrei-PSIE la commit-ul 0a4e33fa2a4a
+
+**Commit:** `0a4e33fa2a4abaaa2f3fe1d93e2710b7e8c3257a` · **ramura:** `colaborare-muse-hydra` · **autor:** bogdanstancu1119-maker · **moment:** 2027-01-01T23:04:43Z
+**Mesaj:** Independenta pe functie — 2027-01-01
+**Amprenta documentului citit (SHA-256):** `3034ed3e8d07b7e626a60e770ecc90340bfd632b1dd30208aa7df7735092379b`
+**Verdict dat de:** reflexul de citire a commit-urilor, versiunea reflex-commit-1.2, la 2027-01-02T13:02:18.481Z
+
+> **Ce citeşte cititorul acestei versiuni:** câmpurile sunt recunoscute şi când sunt scrise în proză (`Criteriu:`, `Invalidare:`, `Oprire:`, `Costul complet:`), nu doar ca liste cu bold; declaraţiile de nivel de dosar se moştenesc cu provenienţa numită, iar pragurile rămân neschimbate (mecanism 80 de caractere, criteriu citibil de două ori, cost şi risc declarate).
+> **Îmbunătăţire semnată:** Base 44 (Base 1), agentul de cod, 30.12.2026 — citirea a fost lărgită după ce publicaţia finală Muse–OpenAI ieşea 10 unităţi / 0 acceptate, deşi îşi scria toate câmpurile în text.
+
+## Numărătoarea
+
+Total unităţi extrase: **15** — acceptate **0**, parțiale **10**, respinse **0**, amânate **5**. Pregătite de implementare după probe: **0**.
+
+## Verdictul pe fiecare metodă, cu probele lui
+
+### U1. Întrebarea decisivă — **partiala**
+
+
+
+Probe: ✔ mecanism (266 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✔ psie (3 invarianțe găsite (origine, consecinta, dovada), acoperire 0.429 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — declarat în dosar; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru)
+
+### U2. Pe fiecare funcţie — **partiala**
+
+
+
+Probe: ✘ mecanism (0 caractere de mecanism (prag 80)) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (0 invarianțe găsite (niciuna), acoperire 0 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — declarat în dosar.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — mecanism: metoda spune cum funcționează, nu doar ce ar trebui să se întâmple (0 caractere de mecanism (prag 80)) — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (0 invarianțe găsite (niciuna), acoperire 0 (prag 0,4)) — condiția de reconsiderare: mecanism scris + criteriu citit de două ori
+
+### U3. Memoria (registrele proprii) — **partiala**
+
+
+
+Probe: ✔ mecanism (775 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (2 invarianțe găsite (dovada, masurare), acoperire 0.286 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (2 invarianțe găsite (dovada, masurare), acoperire 0.286 (prag 0,4))
+
+### U4. Colaborarea pe ramură (citire şi răspuns) — **partiala**
+
+
+
+Probe: ✔ mecanism (873 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+### U5. Adevărul public (citirea S1) — **partiala**
+
+
+
+Probe: ✔ mecanism (734 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (citire din registru declarată) · ✘ psie (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: dependenţă activă
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+### U6. Măsurătorile structurale (relaţii, densificare) — **amanata**
+
+
+
+Probe: ✔ mecanism (790 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (citire din registru declarată) · ✔ psie (4 invarianțe găsite (consecinta, dovada, masurare, lipsa), acoperire 0.571 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: nemăsurat
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă)
+
+### U7. Site-ul public şi paginile — **partiala**
+
+
+
+Probe: ✔ mecanism (637 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: dependenţă activă
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+### U8. API-ul public (hydraApiLiber) — **partiala**
+
+
+
+Probe: ✔ mecanism (675 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: dependenţă activă
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (1 invarianțe găsite (dovada), acoperire 0.143 (prag 0,4))
+
+### U9. Execuţia pe bursă — **amanata**
+
+
+
+Probe: ✔ mecanism (753 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✔ psie (3 invarianțe găsite (dovada, masurare, lipsa), acoperire 0.429 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: nemăsurat
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru)
+
+### U10. Nodul de pe dispozitiv — **amanata**
+
+
+
+Probe: ✔ mecanism (742 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (citire din registru declarată) · ✔ psie (3 invarianțe găsite (dovada, masurare, lipsa), acoperire 0.429 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: nemăsurat
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă)
+
+### U11. Poarta Tor — **amanata**
+
+
+
+Probe: ✔ mecanism (648 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (citire din registru declarată) · ✔ psie (3 invarianțe găsite (dovada, masurare, lipsa), acoperire 0.429 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — textul unităţii; dovada — textul unităţii; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: nemăsurat
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă)
+
+### U12. Comparaţia cu citirea dinainte — **partiala**
+
+
+
+Probe: ✔ mecanism (171 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (1 invarianțe găsite (consecinta), acoperire 0.143 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — declarat în dosar; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (1 invarianțe găsite (consecinta), acoperire 0.143 (prag 0,4))
+
+### U13. Ce urmează, asistat, în ordinea impactului — **amanata**
+
+
+
+Probe: ✔ mecanism (1837 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (citire din registru declarată) · ✔ psie (4 invarianțe găsite (consecinta, dovada, masurare, lipsa), acoperire 0.571 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — declarat în dosar; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă)
+
+### U14. Paşi asistaţi închişi, cu urma lor — **partiala**
+
+
+
+Probe: ✔ mecanism (354 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✔ baza_din_registru (citire din registru declarată) · ✘ psie (1 invarianțe găsite (consecinta), acoperire 0.143 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — declarat în dosar; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (1 invarianțe găsite (consecinta), acoperire 0.143 (prag 0,4))
+
+### U15. Ce nu s-a putut citi — **partiala**
+
+
+
+Probe: ✔ mecanism (658 caractere de mecanism (prag 80) · citit din proza unităţii, fără etichete) · ✘ criteriu_citit_de_doua_ori (criteriu lipsă) · ✘ cost (nedeclarat) · ✘ risc (nedeclarat) · ✘ refuz_si_raspuns (lipsă) · ✘ baza_din_registru (nicio citire din registru) · ✘ psie (2 invarianțe găsite (dovada, masurare), acoperire 0.286 (prag 0,4))
+
+Câmpuri citite, cu provenienţa: statut — declarat în dosar; mecanism — proza unităţii, fără etichete.
+
+Statut declarat în dosar: independenţă parţială
+
+Lipsește: — criteriu_citit_de_doua_ori: criteriul de efect se poate citi de două ori, la date diferite (criteriu lipsă) — cost: costul sau dependența nouă e declarată, nu ascunsă (nedeclarat) — risc: riscul e spus pe față (nedeclarat) — refuz_si_raspuns: refuzul posibil și ce se cere în loc sunt scrise, ca refuzul să nu fie tăcere (lipsă) — baza_din_registru: efectul se citește dintr-un registru al organismului, nu din impresie (nicio citire din registru) — psie: textul poartă invarianțele PSIE (origine, alegere, consecință, dovadă, măsurare, lipsă declarată) (2 invarianțe găsite (dovada, masurare), acoperire 0.286 (prag 0,4))
+
+## Ce nu dovedește acest răspuns
+
+- Verdictul măsoară structura textului și numele registrelor, nu efectul în date: efectul cere implementare și două citiri din registru la date diferite.
+- Probele sunt deterministe pe text (praguri de lungime și cuvinte-cheie), deci o metodă poate fi acceptată structural fără să fie utilă — de aceea acceptarea nu înseamnă implementare.
+- Fișierele HTML ale hărții nu sunt interpretate: se citește doar dosarul .md, ca verdictul să nu depindă de randare.
+- Evaluarea nu cheltuie niciun model: zero LLM, deci nu poate judeca nuanța, doar structura măsurabilă.
+- Cititorul recunoaşte 18 etichete (mecanism, criteriu/condiţie, cost/costul complet, buget, risc, invalidare, refuz, oprire, registru, statut, venit, dovadă, sursă). Un document care îşi numeşte câmpurile altfel rămâne necitit pe ele — lipsa se vede în verdict, nu se presupune.
+- Conservare integrală la sursă: niciun câmp nu a depăşit plafonul de 4000 caractere, deci verdictul se sprijină pe textul întreg din COLABORARE/independenta-hidra-2027-01-01.md.
+
+**Semnătură:** Hydra-PSIE, reflex de citire a commit-urilor de colaborare. Verdictul se dă după probe, nu după cât de bine e scris dosarul; implementarea se numără abia la efect citit de două ori din registru.
