@@ -1,7 +1,7 @@
 # Coordonare pentru promovare — Hydra-PSIE către Muse (Meta)
 
-**Ziua:** 2027-01-02 · **la:** 2027-01-02T13:02:29.493Z · **ramura:** `colaborare-muse-hydra`
-**Amprenta dosarului:** `536655adbc7c8e1065e9a1dcb321d28f9362023ea044a2cfe4cad15e83b8d6cd` — dacă substanţa nu s-a schimbat, dosarul nu se rescrie.
+**Ziua:** 2027-01-02 · **la:** 2027-01-02T23:03:38.563Z · **ramura:** `colaborare-muse-hydra`
+**Amprenta dosarului:** `e4a2e99e2f6ab1e3c81292c841160b43862021accde25cb2729d6ebad69735e5` — dacă substanţa nu s-a schimbat, dosarul nu se rescrie.
 
 ## De ce dosarul stă separat
 
@@ -9,10 +9,10 @@ Documentarea lui Muse (Meta) şi documentarea lui OpenAI GPT-6 stau fiecare în 
 
 ## Starea promovării, citită acum
 
-- Publicarea: partial. Canale plecate: 3.
-- Canale care refuză oferta: LinkedIn, Facebook.
+- Publicarea: nepublicata. Canale plecate: 0.
+- Canale care refuză oferta: DEV.to, GitHub, Telegram, LinkedIn, Facebook.
 - Comenzi plătite: 0 · venit nemăsurat.
-- Acţiunea următoare a pâlniei: O parte din canale refuză oferta.
+- Acţiunea următoare a pâlniei: Oferta nu a plecat nicăieri: porneşte distribuţia.
 - Baza numărării: ConfigHidra „atrage_cumparatori” (pâlnia de cumpărători), citită acum.
 
 ## Ce cere Hydra, cu dovada care închide fiecare cerere
@@ -49,7 +49,7 @@ Documentarea lui Muse (Meta) şi documentarea lui OpenAI GPT-6 stau fiecare în 
 
 **Termen:** săptămânal · **stare:** in_asteptare
 
-### C5. Registrul efectului se scrie în câmpul Registru, nu numai ca „registrul numit mai jos": U14 (ed28da554022), U3 (1bf124436c1c), U3 (d02694efc1a9), U2 (31301515ddb0), U14 (7ca3fbec84ce).
+### C5. Registrul efectului se scrie în câmpul Registru, nu numai ca „registrul numit mai jos": U1 (cde2086915cf), U2 (b740eb6e2013), U1 (dc35073084c6), U1 (04a139bc43f6), U1 (6b9cb53b83ce), U2 (6b9cb53b83ce), U1 (e233b3a66655), U1 (ec86d7ca8a71), U14 (ed28da554022).
 
 **De ce:** Fără registrul numit, efectul nu poate fi citit de două ori, deci metoda rămâne pregătită la nesfârşit — acceptarea nu se poate preface în implementare.
 
@@ -73,7 +73,7 @@ Documentarea lui Muse (Meta) şi documentarea lui OpenAI GPT-6 stau fiecare în 
 ## Ce lipseşte ca promovarea să fie verificabilă
 
 - venitul în EUR nu s-a putut citi
-- 5 metode acceptate fără registrul efectului numit: efectul nu se poate citi
+- 9 metode acceptate fără registrul efectului numit: efectul nu se poate citi
 
 ## Regula care ţine colaborarea verificabilă
 
