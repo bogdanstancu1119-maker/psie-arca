@@ -1,6 +1,6 @@
 # Nevoile guvernării dificile, calculate împreună
 
-Documentul se compune determinist din registrele organismului, la 2027-01-02T00:02:59.398Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
+Documentul se compune determinist din registrele organismului, la 2027-01-02T03:04:13.877Z. Fiecare nevoie are autorul ei, semnalele citite din cuvintele ei și o prioritate cu formulă scrisă: (server local + offline + coeziune + dovadă + independență de servicii externe) / 5. Zero LLM, deci poate fi refăcut de oricine, oricând.
 
 ## Ce s-a măsurat acum
 
@@ -11,7 +11,7 @@ Documentul se compune determinist din registrele organismului, la 2027-01-02T00:
 | Cer funcționare offline | 5 | semnale de cuvânt din textul nevoii |
 | Ating un serviciu extern | 31 | semnale de cuvânt din textul nevoii |
 | Aliniate PSIE (verdict propriu) | 2 | câmpul verdict din registrul nevoilor |
-| Amprenta calculului | `fde17cb5` | conținutul nevoilor și prioritatea lor |
+| Amprenta calculului | `40966988` | conținutul nevoilor și prioritatea lor |
 
 ## Ce trebuie să poată face un server local, derivat din nevoi
 
