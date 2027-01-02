@@ -1,0 +1,72 @@
+// Exemplu TypeScript pentru agregarea stării. Adaptează tipurile și integrarea
+// la registrul/API-ul real înainte de aplicare.
+export type HealthProbe = {
+  name: string;
+  checkedAt: string;
+  // true/false numai când există o probă; null înseamnă necunoscut.
+  alive: boolean | null;
+  coherence?: number | null;
+  endpointCount?: number | null;
+  liveEndpointCount?: number | null;
+};
+
+export type HealthReport = {
+  status: "ok" | "degraded" | "unknown";
+  checkedAt: string;
+  evidence: HealthProbe[];
+  reasons: string[];
+};
+
+export function aggregateHealth(
+  probes: HealthProbe[],
+  options: { minCoherence?: number; maxProbeAgeMs?: number; now?: number } = {},
+): HealthReport {
+  const now = options.now ?? Date.now();
+  const minCoherence = options.minCoherence ?? 0.8;
+  const maxProbeAgeMs = options.maxProbeAgeMs ?? 15 * 60_000;
+  const reasons: string[] = [];
+  const valid = probes.filter((p) => {
+    const t = Date.parse(p.checkedAt);
+    return Number.isFinite(t) && t <= now && now - t <= maxProbeAgeMs;
+  });
+
+  if (valid.length === 0) {
+    return {
+      status: "unknown",
+      checkedAt: new Date(now).toISOString(),
+      evidence: probes,
+      reasons: ["Nu există probe valide și suficient de recente."],
+    };
+  }
+
+  const knownAlive = valid.filter((p) => p.alive !== null);
+  const dead = knownAlive.filter((p) => p.alive === false);
+  if (dead.length > 0) reasons.push(`${dead.length} probe valide indică organe nefuncționale.`);
+
+  const coherenceValues = valid
+    .map((p) => p.coherence)
+    .filter((v): v is number => typeof v === "number" && Number.isFinite(v));
+  if (coherenceValues.length > 0) {
+    const coherence = coherenceValues.reduce((a, b) => a + b, 0) / coherenceValues.length;
+    if (coherence < minCoherence) reasons.push(`Coerența medie ${coherence.toFixed(3)} este sub pragul ${minCoherence}.`);
+  }
+
+  const endpointEvidence = valid.filter((p) => typeof p.endpointCount === "number");
+  const endpointsTested = endpointEvidence.reduce((n, p) => n + (p.endpointCount ?? 0), 0);
+  const endpointsLive = endpointEvidence.reduce((n, p) => n + (p.liveEndpointCount ?? 0), 0);
+  if (endpointsTested > 0 && endpointsLive === 0) reasons.push("Niciun endpoint testat nu a răspuns viu.");
+
+  const hasUsableEvidence = knownAlive.length > 0 || coherenceValues.length > 0 || endpointsTested > 0;
+  const status = !hasUsableEvidence
+    ? "unknown"
+    : reasons.length > 0
+      ? "degraded"
+      : "ok";
+
+  return {
+    status,
+    checkedAt: new Date(now).toISOString(),
+    evidence: valid,
+    reasons: reasons.length ? reasons : ["Probe recente fără contradicții detectate."],
+  };
+}
