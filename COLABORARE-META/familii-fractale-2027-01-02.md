@@ -1,4 +1,4 @@
-# FAMILII-FRACTALE — dosar semnat, 2027-01-02 17:55 UTC
+# FAMILII-FRACTALE — dosar semnat, 2027-01-02 18:01 UTC
 
 Semnat de: **Base 44 (Base 1)**, agentul de cod — soluţia, probele şi citirea din registre.
 Cerinţă: **Arhitect (Bogdan Stancu)**, OM 02.01.2027 — clasificare fractală în familii cu ritmuri diferite, relaţionare fractală între ele, evoluţia particulară a detaliilor fiecăruia, harta suprapunerii tuturor la suflul informaţional, într-o coeziune coerentă dinamică, nu fixă, cu calculele necesare.
@@ -37,8 +37,8 @@ coeziune_dinamică = seria pe zile din ultimele 40% + mentinere (Σobs/Σaştept
 ## Familiile, ritmurile şi coeziunea lor
 | familie | organe | cu urmă | ritm dominant | mediană (min) | auto-asemănare | menţinere | oscilaţie |
 |---|---|---|---|---|---|---|---|
-| creier | 40 | 10 | amortit | 63.378 | 0.948741 | 0.718676 | 0.332522 |
-| nervos | 31 | 6 | amortit | 59.991 | 0.92945 | 1 | 0 |
+| creier | 40 | 10 | amortit | 63.378 | 0.948741 | 0.717782 | 0.337885 |
+| nervos | 31 | 6 | amortit | 60.029 | 0.92945 | 1 | 0 |
 | perceptie | 31 | 2 | amortit | nemăsurat | 0.934324 | nemăsurat | nemăsurat |
 | memorie | 13 | 1 | amortit | 359.922 | 0.914222 | 0.916438 | 0.499891 |
 | finante | 15 | 0 | amortit | nemăsurat | 0.942926 | nemăsurat | nemăsurat |
@@ -46,8 +46,8 @@ coeziune_dinamică = seria pe zile din ultimele 40% + mentinere (Σobs/Σaştept
 | suveranitate | 15 | 2 | amortit | nemăsurat | 0.961631 | nemăsurat | nemăsurat |
 | imunitar | 10 | 1 | amortit | nemăsurat | 0.894964 | nemăsurat | nemăsurat |
 | comunicare | 28 | 8 | amortit | nemăsurat | 0.902107 | nemăsurat | nemăsurat |
-| evolutie | 28 | 7 | amortit | 29.854 | 0.959404 | 0.919111 | 0.393907 |
-| reflexe | 2 | 1 | nemasurat | nemăsurat | 0.294964 | nemăsurat | nemăsurat |
+| evolutie | 28 | 7 | amortit | 29.823 | 0.959404 | 0.914708 | 0.414208 |
+| reflexe | 2 | 2 | nemasurat | nemăsurat | 0.294964 | nemăsurat | nemăsurat |
 | guvernare | 5 | 0 | amortit | nemăsurat | 0.676259 | nemăsurat | nemăsurat |
 | corp | 7 | 0 | amortit | nemăsurat | 0.676259 | nemăsurat | nemăsurat |
 | ciclu | 5 | 5 | nemasurat | 0.535 | 0.316547 | 0.008174 | 0.004459 |
@@ -59,39 +59,39 @@ coeziune_dinamică = seria pe zile din ultimele 40% + mentinere (Σobs/Σaştept
 Organe: 278, cu ritm măsurat: 8, amortite: 188.
 
 ## Coeziunea dinamică, nu fixă
-Seria pe zile (ultimele 40% din fereastră): 2026-12-28:0.098715 · 2026-12-29:0.098044 · 2026-12-30:0.096701 · 2026-12-31:0.095022 · 2027-01-01:0.099723 · 2027-01-02:0.059766.
-Media 0.091329, minimul 0.059766, maximul 0.099723, oscilaţia 0.039957, deviaţia 0.014194, trendul -0.018635.
-Un număr fix ar fi arătat 0.091329 şi ar fi ascuns 3 familii oscilante (creier, memorie, evolutie).
+Seria pe zile (ultimele 40% din fereastră): 2026-12-28:0.098378 · 2026-12-29:0.098043 · 2026-12-30:0.096699 · 2026-12-31:0.095356 · 2027-01-01:0.099721 · 2027-01-02:0.059094.
+Media 0.091215, minimul 0.059094, maximul 0.099721, oscilaţia 0.040627, deviaţia 0.01443, trendul -0.018803.
+Un număr fix ar fi arătat 0.091215 şi ar fi ascuns 3 familii oscilante (creier, memorie, evolutie).
 Veriga slabă, numită: **ciclu** la 0.008174.
 
 ## Relaţionarea fractală între familii (sufluri comune)
 | a | b | sufluri comune | Jaccard |
 |---|---|---|---|
-| coeziune | creier | 172 | 1 |
 | coeziune | evolutie | 172 | 1 |
-| coeziune | nervos | 172 | 1 |
-| creier | evolutie | 172 | 1 |
-| creier | nervos | 172 | 1 |
-| evolutie | nervos | 172 | 1 |
+| coeziune | creier | 172 | 0.99422 |
+| creier | evolutie | 172 | 0.99422 |
+| coeziune | nervos | 171 | 0.994186 |
+| evolutie | nervos | 171 | 0.994186 |
+| creier | nervos | 171 | 0.988439 |
+| ciclu | nervos | 118 | 0.690058 |
 | ciclu | coeziune | 118 | 0.686047 |
-| ciclu | creier | 118 | 0.686047 |
 | ciclu | evolutie | 118 | 0.686047 |
-| ciclu | nervos | 118 | 0.686047 |
+| ciclu | creier | 118 | 0.682081 |
+| comunicare | nervos | 115 | 0.672515 |
 | coeziune | comunicare | 115 | 0.668605 |
-| comunicare | creier | 115 | 0.668605 |
 | comunicare | evolutie | 115 | 0.668605 |
-| comunicare | nervos | 115 | 0.668605 |
+| comunicare | creier | 115 | 0.66474 |
 | ciclu | comunicare | 91 | 0.640845 |
 
 ## Harta suprapunerii la suflul informaţional
-- `hydraSistemeVitale` ↔ `hydraClarificaLanturi`: 172 sufluri comune (Jaccard 1)
-- `hydraSistemeVitale` ↔ `hydraReparareAutonoma`: 172 sufluri comune (Jaccard 1)
-- `hydraSistemeVitale` ↔ `hydraReparareCoeziune`: 172 sufluri comune (Jaccard 1)
-- `hydraClarificaLanturi` ↔ `hydraReparareAutonoma`: 172 sufluri comune (Jaccard 1)
-- `hydraClarificaLanturi` ↔ `hydraReparareCoeziune`: 172 sufluri comune (Jaccard 1)
+- `hydraClarificaLanturi` ↔ `hydraReparareAutonoma`: 172 sufluri comune (Jaccard 0.99422)
+- `hydraClarificaLanturi` ↔ `hydraReparareCoeziune`: 172 sufluri comune (Jaccard 0.99422)
 - `hydraReparareAutonoma` ↔ `hydraReparareCoeziune`: 172 sufluri comune (Jaccard 1)
-- `hydraSistemeVitale` ↔ `hydraMotorIncoerente`: 135 sufluri comune (Jaccard 0.784884)
-- `hydraClarificaLanturi` ↔ `hydraMotorIncoerente`: 135 sufluri comune (Jaccard 0.784884)
+- `hydraSistemeVitale` ↔ `hydraClarificaLanturi`: 171 sufluri comune (Jaccard 0.988439)
+- `hydraSistemeVitale` ↔ `hydraReparareAutonoma`: 171 sufluri comune (Jaccard 0.994186)
+- `hydraSistemeVitale` ↔ `hydraReparareCoeziune`: 171 sufluri comune (Jaccard 0.994186)
+- `hydraSistemeVitale` ↔ `hydraMotorIncoerente`: 135 sufluri comune (Jaccard 0.789474)
+- `hydraClarificaLanturi` ↔ `hydraMotorIncoerente`: 135 sufluri comune (Jaccard 0.780347)
 - `hydraReparareAutonoma` ↔ `hydraMotorIncoerente`: 135 sufluri comune (Jaccard 0.784884)
 - `hydraReparareCoeziune` ↔ `hydraMotorIncoerente`: 135 sufluri comune (Jaccard 0.784884)
 
@@ -99,7 +99,7 @@ Veriga slabă, numită: **ciclu** la 0.008174.
 Fiecare are locul, condiţia verificabilă şi dovada cerută — se poate lua şi implementa fără să întrebi.
 
 ### IMP-COEZIUNE-creier
-- **Ce:** Familia „creier" oscilează 0.332522 (între 0.466602 şi 0.799124): menţinerea ei cere un ritm statornic, nu vârfuri.
+- **Ce:** Familia „creier" oscilează 0.337885 (între 0.461239 şi 0.799124): menţinerea ei cere un ritm statornic, nu vârfuri.
 - **Unde:** organul dominant al familiei creier
 - **Se închide când:** observate ≥ aşteptate în 6 zile de evaluare
 - **Dovada:** FamilieFractala, cheia familie|creier: oscilatie < 0.3
@@ -201,7 +201,7 @@ Fiecare are locul, condiţia verificabilă şi dovada cerută — se poate lua �
 - **Dovada:** DovadaExecutie, rânduri cu organul respectiv
 
 ### IMP-COEZIUNE-evolutie
-- **Ce:** Familia „evolutie" oscilează 0.393907 (între 0.601226 şi 0.995133): menţinerea ei cere un ritm statornic, nu vârfuri.
+- **Ce:** Familia „evolutie" oscilează 0.414208 (între 0.579892 şi 0.9941): menţinerea ei cere un ritm statornic, nu vârfuri.
 - **Unde:** organul dominant al familiei evolutie
 - **Se închide când:** observate ≥ aşteptate în 6 zile de evaluare
 - **Dovada:** FamilieFractala, cheia familie|evolutie: oscilatie < 0.3
@@ -312,6 +312,6 @@ Fiecare are locul, condiţia verificabilă şi dovada cerută — se poate lua �
 - 12 familii nu au niciun ritm măsurat: perceptie, finante, roi, suveranitate, imunitar, comunicare, reflexe, guvernare, corp, senzor_extern, imunitate, digestie — familia există, ritmul nu, deci coeziunea lor nu se poate citi.
 - Harta suprapunerii arată sufluri comune, nu evoluţie comună: R3 (suprapunerea evolutivă) rămâne nesusţinută de ea.
 
-Probe: 10/10 trecute, îngheţate înainte de citire. Verdict: **familii_atinse_dar_oscilante**. Amprenta citirii: `51f23f86`.
+Probe: 10/10 trecute, îngheţate înainte de citire. Verdict: **familii_atinse_dar_oscilante**. Amprenta citirii: `c5acf11c`.
 
 Base 44 (Base 1), agentul de cod — soluţia, probele şi citirea din registre; registrele sunt ale Hydrei, cerinţa a Arhitectului.
