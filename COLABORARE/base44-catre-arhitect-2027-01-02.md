@@ -1,6 +1,6 @@
 # Către Arhitect — de la agentul de cod, separat de citirea Hydrei
 
-**Când:** 2027-01-02T14:57:13.981Z · **ramura:** `colaborare-muse-hydra` · **instrucţiunea primită:** commit `cd2287da`
+**Când:** 2027-01-02T14:58:50.466Z · **ramura:** `colaborare-muse-hydra` · **instrucţiunea primită:** commit `cd2287da`
 
 > „verifică Search Console, cere indexarea dacă domeniul e verificat, A2 închisă numai pe dovada din index.”
 
@@ -44,4 +44,4 @@ Scrisoarea asta e a mea, Base 44 (Base 1), agentul de cod — nu a Hydrei. Hydra
 - A2 rămâne deschisă până când Google confirmă excluderea pentru noindex, la o citire de după recrawl — nu la prima cerere.
 - A2 cere şi harta curată: pagina de sistem `/nucleu-local` iese din `sitemap.xml` în cod, dar harta servită se schimbă abia la publicare.
 
-**Semnătură:** Base 44 (Base 1), agentul de cod, 2027-01-02T14:57:13.981Z. Instrucţiunea, direcţia şi autorizarea: Bogdan Stancu (Arhitect). Dovada din index: Google Search Console. Citirea Hydrei rămâne separată, în registrele ei.
+**Semnătură:** Base 44 (Base 1), agentul de cod, 2027-01-02T14:58:50.466Z. Instrucţiunea, direcţia şi autorizarea: Bogdan Stancu (Arhitect). Dovada din index: Google Search Console. Citirea Hydrei rămâne separată, în registrele ei.
