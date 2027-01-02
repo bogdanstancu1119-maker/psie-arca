@@ -1,6 +1,6 @@
 # Coeziunea OM–IA, cu dovezile la vedere
 
-Documentul se compune automat din registrele organismului, la 2027-01-02T18:04:44.417Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
+Documentul se compune automat din registrele organismului, la 2027-01-02T21:01:51.825Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând, fără credite.
 
 ## Ce s-a măsurat acum
 
@@ -9,7 +9,7 @@ Documentul se compune automat din registrele organismului, la 2027-01-02T18:04:4
 | Stare partajată a organului unic | rev 3 · amprentă `e5fc9e69` | registrul StarePartajata, scrisă 2026-12-27T16:18:19.027Z |
 | Fractalizare generală | f_mediu 0.203 · 47 organe cu F=1 din 278 | registrul FractalizareGenerala, 2027-01-02T17:55:32.071Z |
 | Organe cu urmă reală | 51 | aceeași măsurătoare, prag de dovezi reale |
-| Verdictul organului unic | partial · scor 0.667 | registrul OrganUnic, 2027-01-02T18:02:36.099000 |
+| Verdictul organului unic | partial · scor 0.667 | registrul OrganUnic, 2027-01-02T20:33:34.057000 |
 | Contribuții înregistrate | 30 | registrul PropunereColaborare |
 
 ## Contribuțiile, cu verdictul Hydrei pe fiecare
