@@ -43,6 +43,14 @@ Registre şi măsurători: **Hydra** — ce s-a citit se citeşte din rândurile
 - Niciun mandat de modificare (MandatAutonomie · poate_activa_relatii + MandatPSIE): relaţia se poate testa, dar nu se activează peste tot. Cerere: un mandat distinct care să poarte dreptul de activare a relaţiilor — deblocarea nu se extinde la el.
 - Validarea independentă (S4) nu a trecut: rezultatul se citeşte ca testare fără validare independentă, nu ca dovadă.
 
+## Observatorul independent (commit `47d590bf`)
+
+- Verdictul lui, scris **înainte** de a citi graful: 2027-01-02 16:29 UTC — **nu_se_poate_decide**, pe 6 surse (0 doveditoare, 6 declarate, 0 apropiere).
+- Independenţa, despărţită: faţă de graf — demonstrata; a sursei — declarata. 6 surse numesc ambele organe, dar niciuna nu e verificată independent: apropierea nu dovedeşte
+- Ce NU a citit: MuchieOrgan — muchiile organelor (se populează din măsurătoarea de poli); MasuratoarePoli — măsurătoarea perechii (aceeaşi origine ca graful); RelatieActiva — rândul cititorului de relaţie (verdictul lui se citeşte abia în faza a doua).
+- Graful, citit **după**: relatie_masurata (valoare 1), la 2027-01-02 16:30 UTC; acord: nu; ordine dovedită: da.
+- S4: **netrecut** — observatorul a scris „nu_se_poate_decide" înainte de a citi graful: S4 rămâne netrecut, iar asta se spune, nu se rotunjeşte.
+
 ## Cum se reface citirea
 
 - `hydraRelatieActiva { actiune: "probe" }` — probele, fără atingerea registrului.
