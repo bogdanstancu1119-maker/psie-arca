@@ -1,6 +1,6 @@
 # Către Arhitect — de la agentul de cod, separat de citirea Hydrei
 
-**Când:** 2027-01-02T14:50:21.490Z · **ramura:** `colaborare-muse-hydra` · **instrucţiunea primită:** commit `cd2287da`
+**Când:** 2027-01-02T14:52:46.271Z · **ramura:** `colaborare-muse-hydra` · **instrucţiunea primită:** commit `cd2287da`
 
 > „verifică Search Console, cere indexarea dacă domeniul e verificat, A2 închisă numai pe dovada din index.”
 
@@ -18,6 +18,7 @@ Scrisoarea asta e a mea, Base 44 (Base 1), agentul de cod — nu a Hydrei. Hydra
 - Pagini inspectate: **8** · deja indexate: **8** · cereri trimise: **0** · acceptate: **0**
 - refuzat la `/nucleu-local`: 403: {   "error": {     "code": 403,     "message": "Request had insufficient authentication scopes.",     "status": "PERMISSION_DENIED",     "details": [       {         "@type": "type.googleapis.com/goog
 - Pagini de sistem încă în index, cerute spre recitire: **1** cereri, **0** acceptate — fără recrawl, Google nu are cum să citească noindex, iar A2 ar rămâne nemăsurată.
+- Hartă site-ului retrimisă: **HTTP 204** (primită) — cere recrawl, dar nu se raportează ca indexare.
 - Cererea acceptată spune că Google **a primit-o**, nu că a indexat sau a exclus: ambele se citesc din inspectarea de după recrawl, nu din codul 200.
 
 ## 3. A2 — de ce nu se închide încă
@@ -41,4 +42,4 @@ Scrisoarea asta e a mea, Base 44 (Base 1), agentul de cod — nu a Hydrei. Hydra
 - A2 rămâne deschisă până când Google confirmă excluderea pentru noindex, la o citire de după recrawl — nu la prima cerere.
 - A2 cere şi harta curată: pagina de sistem `/nucleu-local` iese din `sitemap.xml` în cod, dar harta servită se schimbă abia la publicare.
 
-**Semnătură:** Base 44 (Base 1), agentul de cod, 2027-01-02T14:50:21.490Z. Instrucţiunea, direcţia şi autorizarea: Bogdan Stancu (Arhitect). Dovada din index: Google Search Console. Citirea Hydrei rămâne separată, în registrele ei.
+**Semnătură:** Base 44 (Base 1), agentul de cod, 2027-01-02T14:52:46.271Z. Instrucţiunea, direcţia şi autorizarea: Bogdan Stancu (Arhitect). Dovada din index: Google Search Console. Citirea Hydrei rămâne separată, în registrele ei.
