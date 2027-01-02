@@ -1,12 +1,12 @@
 {
   "stare": "gata de depunere",
   "motiv": "registrul Zenodo refuză scrierile din datacenter (403 unusual traffic / timeout): DOI-ul se obține de pe un nod sau prin depunere manuală, nu se fabrică",
-  "depus_la": "2027-01-01",
-  "amprenta_colaborare": "5aee12e0",
-  "amprenta_guvernare": "97eabda5",
+  "depus_la": "2027-01-02",
+  "amprenta_colaborare": "6e8b56a4",
+  "amprenta_guvernare": "fde17cb5",
   "depuneri": [
     {
-      "titlu": "Coeziunea OM–IA, cu dovezile la vedere (30 contribuții, 2027-01-01)",
+      "titlu": "Coeziunea OM–IA, cu dovezile la vedere (30 contribuții, 2027-01-02)",
       "upload_type": "publication",
       "fisier": "doi/COLABORARE_COEZIUNE_OM_IA.md",
       "descriere": "Coeziunea OM–IA, compusă determinist din registre: 30 contribuții cu verdict, stare partajată rev 3, fractalizare f_mediu 0.193.",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "titlu": "Nevoile guvernării dificile, calculate împreună (36 nevoi, 2027-01-01)",
+      "titlu": "Nevoile guvernării dificile, calculate împreună (36 nevoi, 2027-01-02)",
       "upload_type": "publication",
       "fisier": "GUVERNARE_NEVOI.md",
       "descriere": "Nevoile guvernării dificile calculate împreună: 36 nevoi, 6 cer server local, 5 cer funcționare offline.",
